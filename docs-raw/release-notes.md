@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://berlin.devsitetest.how/release-notes
-Last updated: 2026-11-27
+Last updated: 2026-11-29
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -4179,20 +4179,3 @@ Announcement
 
 
 Managed Service for Apache Spark is now available in Google Cloud. For more information, see [Managed Service for Apache Spark differences in Google Cloud versus Google Cloud](https://documentation.s3ns.fr/managed-spark/docs/tpc-differences).
-
-
-
-## September 29, 2026
-
-**Compute Engine**
-
-Feature 
-
-
-**Generally available**: You can create a standard or archive snapshot of a
-disk and protect the snapshot with a customer-managed encryption key
-(CMEK), even if the source disk isn't protected with a CMEK. If the source disk
-is protected with a CMEK, then you can use a different CMEK to encrypt the new
-snapshot.
-
-For more information, see [Create a CMEK-encrypted snapshot](/compute/docs/disks/customer-managed-encryption#create_snapshot).
