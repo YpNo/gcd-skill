@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://berlin.devsitetest.how/release-notes
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -4156,26 +4156,3 @@ Change
 - 1.35 to [1.35.8-gke.1380001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-8-gke-1380001)
 
 - 1.36 to [1.36.4-gke.1247000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-4-gke-1247000)
-
-
-
-
-## September 30, 2026
-
-**Cloud Storage**
-
-Feature 
-
-
-Cloud Storage client libraries now provide automated, end-to-end checksumming by
-default for object read and write operations to help maintain data integrity
-from client to storage. For more information, see
-[data validation](/storage/docs/data-validation#client-validation-writes).
-
-
-**Managed Service for Apache Spark**
-
-Announcement 
-
-
-Managed Service for Apache Spark is now available in Google Cloud. For more information, see [Managed Service for Apache Spark differences in Google Cloud versus Google Cloud](https://documentation.s3ns.fr/managed-spark/docs/tpc-differences).
