@@ -1,7 +1,7 @@
 # Overview of Access Transparency
 
 Source: https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/overview
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 - 
 

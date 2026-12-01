@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://documentation.s3ns.fr/release-notes
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -116,6 +116,69 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 01, 2026
+
+**Virtual Private Cloud**
+
+Feature 
+
+
+**General Availability**: Service producers can [reserve static internal IPv4 or
+IPv6 addresses from a network attachment's
+subnet](/vpc/docs/about-private-service-connect-interfaces#static-ip-addresses)
+for Private Service Connect interfaces. Reserved addresses persist when
+producers delete or replace a VM or interface, keeping the IP address available
+for reuse.
+
+
+
+## November 30, 2026
+
+**Filestore**
+
+Change 
+
+
+Filestore enforces server-side validation for snapshot IDs on snapshot creation
+requests across all service tiers that support snapshots. Snapshot IDs must use
+allowed characters, be 1 to 64 characters long, and stay within the 77-character
+combined maximum with the file share name.
+
+For more information about snapshot ID naming requirements, see
+[Snapshots overview](/filestore/docs/snapshots) and
+[Create a snapshot](/filestore/docs/create-snapshots).
+
+
+**Google Kubernetes Engine**
+
+Change 
+
+
+No GKE 1.36 version is currently available in the Stable channel. The
+[2026-R46](#2026-r46-version-updates) and [2026-R47](#2026-r47-version-updates)
+version updates listed 1.36 versions, including 1.36.4-gke.2046003, for the
+Stable channel. These versions aren't available.
+
+To see the versions that are available, run the
+`gcloud container get-server-config` command. For more information, see
+[Check available and default versions](/kubernetes-engine/versioning#available_versions).
+
+
+
+Change 
+
+
+No GKE 1.36 version is currently available in the Stable channel. The
+[2026-R46](#2026-r46-version-updates) and [2026-R47](#2026-r47-version-updates)
+version updates listed 1.36 versions, including 1.36.4-gke.2046003, for the
+Stable channel. These versions aren't available.
+
+To see the versions that are available, run the
+`gcloud container get-server-config` command. For more information, see
+[Check available and default versions](/kubernetes-engine/versioning#available_versions).
 
 
 

@@ -1,7 +1,7 @@
 # Export asset metadata to Cloud Storage
 
 Source: https://documentation.s3ns.fr/asset-inventory/docs/export-cloud-storage
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 
@@ -1398,9 +1398,9 @@ import com.google.cloud.asset.v1.[ContentType](https://documentation.s3ns.fr/jav
 import com.google.cloud.asset.v1.[ExportAssetsRequest](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) ; 
 import com.google.cloud.asset.v1.[ExportAssetsRequest](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html).Builder ; 
 import com.google.cloud.asset.v1.[ExportAssetsResponse](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsResponse.html) ; 
-import com.google.cloud.asset.v1.[GcsDestination](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.GcsDestination.html) ; 
-import com.google.cloud.asset.v1.[OutputConfig](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) ; 
-import com.google.cloud.asset.v1.[ProjectName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) ; 
+import com.google.cloud.asset.v1.[GcsDestination](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.GcsDestination.html) ; 
+import com.google.cloud.asset.v1.[OutputConfig](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) ; 
+import com.google.cloud.asset.v1.[ProjectName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) ; 
 import java.io.IOException ; 
 import java.util.Arrays ; 
 import java.util.concurrent.ExecutionException ; 
@@ -1426,14 +1426,14 @@ InterruptedException ,
 ExecutionException , 
 TimeoutException { 
 try ( [ AssetServiceClient ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) client = [ AssetServiceClient ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) . create ()) { 
-[ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) parent = [ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) . of ( projectId ); 
-[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) outputConfig = 
-[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) . newBuilder () 
-. setGcsDestination ( [ GcsDestination ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.GcsDestination.html) . newBuilder (). setUri ( exportPath ). build ()) 
+[ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) parent = [ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) . of ( projectId ); 
+[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) outputConfig = 
+[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) . newBuilder () 
+. setGcsDestination ( [ GcsDestination ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.GcsDestination.html) . newBuilder (). setUri ( exportPath ). build ()) 
 . build (); 
 Builder exportAssetsRequestBuilder = 
 [ ExportAssetsRequest ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) . newBuilder () 
-. setParent ( [ parent ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html#com_google_cloud_asset_v1_ProjectName_toString__) ()) 
+. setParent ( [ parent ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html#com_google_cloud_accessapproval_v1_ProjectName_toString__) ()) 
 . setContentType ( contentType ) 
 . setOutputConfig ( outputConfig ); 
 if ( assetTypes . length > 0 ) { 
@@ -1818,14 +1818,14 @@ variable to `s3nsapis.fr`.
 
 
 ```
-from google.cloud import asset_v1 
+from google.cloud import [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest)
 
 # TODO project_id = 'Your Google Cloud Project ID' 
 # TODO dump_file_path = 'Your asset dump file path' 
 
-client = asset_v1 . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 parent = f "projects/ { project_id } " 
-output_config = asset_v1 . [ OutputConfig ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
+output_config = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ OutputConfig ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
 output_config . gcs_destination . uri = dump_file_path 
 request_options = { "parent" : parent , "output_config" : output_config } 
 
@@ -1937,7 +1937,7 @@ variable to `s3nsapis.fr`.
 ```
 require "google/cloud/asset" 
 
-asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
+asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
 # project_id = 'YOUR_PROJECT_ID' 
 formatted_parent = asset_service . [ project_path ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset-V1-AssetService-Paths.html) project : project_id 
 # Assets dump file path, e.g.: gs://[YOUR_BUCKET]/[YOUR_ASSETS_FILE] 

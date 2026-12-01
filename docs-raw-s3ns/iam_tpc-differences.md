@@ -1,7 +1,7 @@
 # IAM in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/iam/docs/tpc-differences
-Last updated: 2026-11-17
+Last updated: 2026-12-01
 
 - 
 
@@ -150,9 +150,8 @@ Some notable differences include the following:
 
 
 - 
-Only Workforce Identity Federation and Workload Identity Federation identities
-can be used as [principal
-identifiers](/iam/docs/principal-identifiers).
+Only service accounts, Workforce Identity Federation, and
+Workload Identity Federation identities can be used as [principal identifiers](/iam/docs/principal-identifiers).
 
 
 - 
@@ -230,6 +229,8 @@ supported when creating policies in Cloud de Confiance:
 
 
 - Individual service accounts
+
+- Service account principal sets
 
 - Workforce Identity Federation identities
 

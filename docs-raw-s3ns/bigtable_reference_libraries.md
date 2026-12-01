@@ -1,7 +1,7 @@
 # Bigtable client libraries
 
 Source: https://documentation.s3ns.fr/bigtable/docs/reference/libraries
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigtable/docs/tpc-differences) for more details.
 
@@ -1939,7 +1939,7 @@ main ( args . project_id , args . instance_id , args . table )
 require "google/cloud/bigtable" 
 
 # Instantiates a client 
-bigtable = Google :: Cloud :: [ Bigtable ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigtable-v2/latest/Google-Cloud-Bigtable.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigtable/latest/Google-Cloud-Bigtable.html)
+bigtable = Google :: Cloud :: [ Bigtable ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigtable-admin-v2/latest/Google-Cloud-Bigtable.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigtable/latest/Google-Cloud-Bigtable.html)
 
 # Your Cloud Bigtable instance ID 
 # instance_id = "my-instance" 

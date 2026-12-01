@@ -1,7 +1,7 @@
 # Cloud Quotas client libraries
 
 Source: https://berlin.devsitetest.how/docs/quotas/reference/libraries
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -621,6 +621,53 @@ gem install google-cloud-cloud_quotas
 For more information, see [Setting Up a Ruby Development Environment](/ruby/docs/setup).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Rust 
+
+
+
+
+
+```
+cargo add google-cloud-api-cloudquotas-v1
+```
+
+
+
+
+
+For more information, see [Get started with Rust](/rust/docs/quickstart).
 
 
 
@@ -2891,6 +2938,8 @@ end
 
 
 
+
+
 ## Additional resources
 
 
@@ -3290,4 +3339,55 @@ client library for Ruby:
 
 - [`google-cloud-quotas` on Stack Overflow](https://stackoverflow.com/search?q=%5Bgoogle-cloud-quotas%5D+%5Bruby%5D) 
 
-- [Source code](https://github.com/googleapis/google-cloud-ruby)
+- [Source code](https://github.com/googleapis/google-cloud-ruby) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Rust 
+
+
+
+
+
+
+The following list contains links to more resources related to the
+client library for Rust:
+
+- [API reference](https://docs.rs/google-cloud-api-cloudquotas-v1/latest) 
+
+- [Client libraries best practices](/apis/docs/client-libraries-best-practices) 
+
+- [Issue tracker](https://github.com/googleapis/google-cloud-rust/issues) 
+
+- [`google-cloud-quotas` on Stack Overflow](https://stackoverflow.com/search?q=%5Bgoogle-cloud-quotas%5D+%5Brust%5D) 
+
+- [Source code](https://github.com/googleapis/google-cloud-rust/tree/main/src/generated/api/cloudquotas/v1)

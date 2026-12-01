@@ -1,7 +1,7 @@
 # View your assets
 
 Source: https://berlin.devsitetest.how/asset-inventory/docs/view-assets
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 

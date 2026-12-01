@@ -1,7 +1,7 @@
 # Get asset histories
 
 Source: https://documentation.s3ns.fr/asset-inventory/docs/get-asset-history
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 
@@ -1575,16 +1575,16 @@ variable to `s3nsapis.fr`.
 
 
 ```
-from google.cloud import asset_v1 
+from google.cloud import [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest)
 
 # TODO project_id = 'Your Google Cloud Project ID' 
 # TODO asset_names = 'Your asset names list, e.g.: 
 # ["//storage.googleapis.com/[BUCKET_NAME]",]' 
 
-client = asset_v1 . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 parent = f "projects/ { project_id } " 
-content_type = asset_v1 . [ ContentType ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.ContentType.html) . RESOURCE 
-read_time_window = asset_v1 . [ TimeWindow ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.TimeWindow.html) () 
+content_type = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ ContentType ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.ContentType.html) . RESOURCE 
+read_time_window = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ TimeWindow ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.TimeWindow.html) () 
 response = client . [ batch_get_assets_history ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html#google_cloud_asset_v1_services_asset_service_AssetServiceClient_batch_get_assets_history) ( 
 request = { 
 "parent" : parent , 
@@ -1700,7 +1700,7 @@ require "google/cloud/asset"
 # project_id = 'YOUR_PROJECT_ID' 
 # asset names, e.g.: //storage.googleapis.com/[YOUR_BUCKET_NAME] 
 # asset_names = [ASSET_NAMES, COMMMA_DELIMTTED] 
-asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
+asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
 
 formatted_parent = asset_service . [ project_path ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset-V1-AssetService-Paths.html) project : project_id 
 

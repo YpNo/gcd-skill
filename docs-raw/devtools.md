@@ -1,7 +1,7 @@
 # Google Cloud Dedicated SDK, languages, frameworks, and tools
 
 Source: https://berlin.devsitetest.how/docs/devtools
-Last updated: 2026-11-13
+Last updated: 2026-12-01
 
 - 
 
@@ -459,15 +459,6 @@ Learn how to use Google Cloud Dedicated product libraries and frameworks to buil
 
 
 
-#### [
-Rust
-](/rust)
-
-
-Learn how to use Google Cloud Dedicated product libraries and frameworks to build and iterate Rust apps on Google Cloud Dedicated.
-
-
-
 
 
 
@@ -583,6 +574,15 @@ Google Cloud MCP servers
 
 
 Use Google and Google Cloud Dedicated in Germany services in your AI-powered applications with our remote Model Context Protocol servers.
+
+
+
+
+
+
+
+
+
 
 
 

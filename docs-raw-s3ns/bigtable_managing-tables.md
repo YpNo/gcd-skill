@@ -1,7 +1,7 @@
 # Create and manage tables
 
 Source: https://documentation.s3ns.fr/bigtable/docs/managing-tables
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigtable/docs/tpc-differences) for more details.
 
@@ -1524,6 +1524,117 @@ print($table->getName() . PHP_EOL);
 
 
 
+### Python asyncio
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+To learn how to install and use the client library for Bigtable, see
+[Bigtable client libraries](/bigtable/docs/reference/libraries).
+
+
+
+
+
+
+
+To authenticate to Bigtable, set up Application Default Credentials.
+For more information, see
+
+[Set up authentication for a local development environment](/docs/authentication/set-up-adc-local-dev-environment).
+
+
+
+
+
+Before running code samples, set the `GOOGLE_CLOUD_UNIVERSE_DOMAIN` environment
+variable to `s3nsapis.fr`.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
+from google.cloud import bigtable_admin_v2 
+
+async with bigtable_admin_v2 . [ BigtableTableAdminAsyncClient ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest/google.cloud.bigtable_admin_v2.overlay.services.bigtable_table_admin.BigtableTableAdminAsyncClient.html) () as client : 
+instance_path = client . instance_path ( project_id , instance_id ) 
+
+print ( "Listing tables in current project..." ) 
+tables = [ 
+tbl async for tbl in await client . list_tables ( parent = instance_path ) 
+] 
+if tables : 
+for tbl in tables : 
+print ( tbl . name . split ( "/" )[ - 1 ]) 
+else : 
+print ( "No table exists in current project..." ) 
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Python
 
 
@@ -1601,11 +1712,16 @@ variable to `s3nsapis.fr`.
 
 
 ```
-tables = instance . list_tables () 
+from google.cloud import bigtable_admin_v2 
+
+client = bigtable_admin_v2 . [ BigtableTableAdminClient ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest/google.cloud.bigtable_admin_v2.overlay.services.bigtable_table_admin.BigtableTableAdminClient.html) () 
+instance_path = client . [ instance_path ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest/google.cloud.bigtable_admin_v2.overlay.services.bigtable_table_admin.BigtableTableAdminClient.html#google_cloud_bigtable_admin_v2_overlay_services_bigtable_table_admin_BigtableTableAdminClient_instance_path) ( project_id , instance_id ) 
+
+tables = client . [ list_tables ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest/google.cloud.bigtable_admin_v2.overlay.services.bigtable_table_admin.BigtableTableAdminClient.html#google_cloud_bigtable_admin_v2_overlay_services_bigtable_table_admin_BigtableTableAdminClient_list_tables) ( parent = instance_path ) 
 print ( "Listing tables in current project..." ) 
-if tables != []: 
-for tbl in tables : 
-print ( tbl . table_id ) 
+if tables . tables : 
+for tbl in tables . tables : 
+print ( tbl . name . split ( "/" )[ - 1 ]) 
 else : 
 print ( "No table exists in current project..." ) 
 ```
@@ -2177,6 +2293,10 @@ least 30 days. Acceptable units are days (`d`), hours (`h`), minutes
 (`m`), and seconds (`s`)—for example, from `32d` previously to
 `33d`.
 
+If you're enabling tiered storage on an existing table where it isn't
+already enabled, include the `--ignore-warnings` flag. This flag
+acknowledges that read latency can increase for reads without a timestamp
+range filter.
 
 
 

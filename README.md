@@ -130,7 +130,7 @@ The skill's reference files are synthesized and automatically synchronized from 
 
 | Reference file | Content |
 |---|---|
-| `product-differences.md` | Per-product sovereign cloud vs GCP differences across all 40 product `tpc-differences` pages (Compute, BigQuery, Bigtable, Cloud Run, GKE, IAM, Secret Manager, Composer, Managed Spark, Filestore, Storage Transfer, Networking, etc.) |
+| `product-differences.md` | Per-product sovereign cloud vs GCP differences across all 41 product `tpc-differences` pages (Compute, BigQuery, Bigtable, Cloud Run, GKE, IAM, Secret Manager, Composer, Managed Spark, Filestore, Storage Transfer, Networking, etc.) |
 | `services.md` | Complete catalog of available and unavailable services by Technology Area, plus auto-synced documentation inventory |
 | `terraform.md` | Provider config, state storage, resources, best practices |
 | `quotas.md` | Quota management, monitoring, gcloud CLI examples |
@@ -165,7 +165,7 @@ Every item in the sovereign cloud docs "Technology Areas" menu is covered:
 Each available service has its `tpc-differences` page plus region-specific sub-pages scraped and synchronized into `references/product-differences.md`:
 
 <!-- AUTO-SYNC:COVERAGE-TABLE:START -->
-Total scraped pages: **468** in `docs-raw/` (Berlin GCD) and **467** in `docs-raw-s3ns/` (S3NS Cloud de Confiance).
+Total scraped pages: **491** in `docs-raw/` (Berlin GCD) and **490** in `docs-raw-s3ns/` (S3NS Cloud de Confiance).
 
 | Product | Berlin Pages | S3NS Pages | S3NS SecNumCloud 3.2 | Includes |
 |---|---:|---:|---|---|
@@ -207,6 +207,7 @@ Total scraped pages: **468** in `docs-raw/` (Berlin GCD) and **467** in `docs-ra
 | Resource Manager | 11 | 11 | Qualifié SecNumCloud 3.2 | Landing, differences, organizations, folders, projects, tags |
 | Secret Manager | 10 | 10 | Qualification en cours | Landing, differences, global & regional secrets, v1 API, CMEK |
 | Service Usage | 9 | 9 | Qualifié SecNumCloud 3.2 | Landing, differences, enabling/disabling services, REST reference |
+| Spanner | 23 | 23 | — | Landing, differences, guides, release notes |
 | Storage Transfer Service | 8 | 8 | Qualification en cours | Landing, differences, GCS transfers, agent-based S3 transfers |
 | Terraform | 32 | 32 | — | Landing, differences, provider universe_domain, GCS state backend |
 | VPC | 7 | 7 | Qualifié SecNumCloud 3.2 | Landing, differences, subnets, Private Google Access, Private Service Connect |

@@ -60,6 +60,7 @@ The following services have confirmed documentation and API availability in the 
 - Service Directory
 - Service Usage
 - Shielded VM
+- Spanner
 - Storage Transfer Service
 - Terraform
 - VPC
@@ -238,6 +239,7 @@ On **Cloud de Confiance by S3NS** (`u-france-east1`, PREMI3NS offering), service
 |---------|--------|----------------------|-------------|
 | Cloud Asset Inventory | Available | — | Landing, differences, guides, release notes |
 | Cloud Build | Available | — | Landing, differences, guides, release notes |
+| Spanner | Available | — | Landing, differences, guides, release notes |
 <!-- AUTO-SYNC:ADDITIONAL-CATEGORY-SERVICES:END -->
 
 ---
@@ -245,53 +247,54 @@ On **Cloud de Confiance by S3NS** (`u-france-east1`, PREMI3NS offering), service
 ## Discovered Documentation Inventory (Auto-Synced)
 
 <!-- AUTO-SYNC:DISCOVERED-PRODUCTS-TABLE:START -->
-Total scraped pages: **468** (Berlin GCD) / **467** (France S3NS).
+Total scraped pages: **491** (Berlin GCD) / **490** (France S3NS).
 
 | Service / Documentation Hub | Berlin Pages | S3NS Pages | S3NS SecNumCloud 3.2 | Differences Guide | Last Updated |
 |---|---:|---:|---|---|---|
-| Access Context Manager | 8 | 8 | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-11-13 |
-| Access Transparency | 7 | 7 | Qualification en cours | — | 2026-11-25 |
-| Agent Platform (Gemini Enterprise Agent Platform) | 7 | 7 | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-11-20 |
-| API Keys | 4 | 4 | — | — | 2026-11-13 |
-| Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-11-13 |
-| BigQuery | 16 | 16 | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-11-24 |
-| Bigtable | 14 | 14 | Qualification en cours | `bigtable_tpc-differences.md` | 2026-11-13 |
-| Cloud Armor | 3 | 3 | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-11-13 |
-| Cloud Asset Inventory | 17 | 17 | — | `asset-inventory_tpc-differences.md` | 2026-11-20 |
-| Cloud Billing | 7 | 7 | — | `billing_tpc-differences.md` | 2026-11-13 |
-| Cloud Build | 14 | 14 | — | `build_tpc-differences.md` | 2026-11-13 |
-| Cloud DNS | 8 | 8 | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-11-13 |
+| Access Context Manager | 8 | 8 | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-01 |
+| Access Transparency | 7 | 7 | Qualification en cours | — | 2026-12-01 |
+| Agent Platform (Gemini Enterprise Agent Platform) | 7 | 7 | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-01 |
+| API Keys | 4 | 4 | — | — | 2026-12-01 |
+| Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-01 |
+| BigQuery | 16 | 16 | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-01 |
+| Bigtable | 14 | 14 | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-01 |
+| Cloud Armor | 3 | 3 | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-01 |
+| Cloud Asset Inventory | 17 | 17 | — | `asset-inventory_tpc-differences.md` | 2026-12-01 |
+| Cloud Billing | 7 | 7 | — | `billing_tpc-differences.md` | 2026-12-01 |
+| Cloud Build | 14 | 14 | — | `build_tpc-differences.md` | 2026-12-01 |
+| Cloud DNS | 8 | 8 | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-01 |
 | Cloud Interconnect | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-11-13 |
 | Cloud KMS | 8 | 8 | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-11-18 |
 | Cloud Load Balancing | 3 | 3 | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-11-16 |
 | Cloud Logging | 10 | 10 | Qualifié SecNumCloud 3.2 | `logging_tpc-differences.md` | 2026-11-25 |
 | Cloud Monitoring | 4 | 4 | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-11-23 |
 | Cloud NAT | 3 | 3 | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-11-13 |
-| Cloud NGFW | 3 | 3 | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-11-13 |
-| Cloud Quotas | 29 | 29 | Qualification en cours | `quotas_tpc-differences.md` | 2026-11-25 |
+| Cloud NGFW | 3 | 3 | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-01 |
+| Cloud Quotas | 29 | 29 | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-01 |
 | Cloud Router | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-11-13 |
-| Cloud Run | 14 | 14 | Qualification en cours | `run_tpc-differences.md` | 2026-11-23 |
-| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-11-30 |
-| Cloud Storage | 10 | 10 | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-11-26 |
+| Cloud Run | 14 | 14 | Qualification en cours | `run_tpc-differences.md` | 2026-12-01 |
+| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-01 |
+| Cloud Storage | 10 | 10 | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-01 |
 | Cloud VPN | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-11-13 |
-| Compute Engine | 12 | 12 | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-11-25 |
-| Container-Optimized OS | 3 | 3 | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-11-13 |
-| Filestore | 16 | 16 | Qualification en cours | `filestore_tpc-differences.md` | 2026-11-23 |
+| Compute Engine | 12 | 12 | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-01 |
+| Container-Optimized OS | 3 | 3 | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-01 |
+| Filestore | 16 | 16 | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-01 |
 | Google Cloud CLI (gcloud SDK) | 2 | 2 | — | — | 2026-11-22 |
-| Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-11-26 |
-| IAM | 18 | 18 | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-11-24 |
-| Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | `composer_tpc-differences.md` | 2026-11-26 |
-| Managed Service for Apache Spark (Dataproc) | 10 | 10 | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-11-24 |
+| Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-01 |
+| IAM | 18 | 18 | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-01 |
+| Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | `composer_tpc-differences.md` | 2026-12-01 |
+| Managed Service for Apache Spark (Dataproc) | 10 | 10 | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-01 |
 | Network Service Tiers | 3 | 3 | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-11-13 |
 | Organization Policy | 3 | 3 | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-11-13 |
-| Pub/Sub | 11 | 11 | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-11-20 |
+| Pub/Sub | 11 | 11 | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-01 |
 | Resource Manager | 11 | 11 | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-11-24 |
-| Secret Manager | 10 | 10 | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-11-25 |
+| Secret Manager | 10 | 10 | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-12-01 |
 | Service Directory | 2 | 2 | Qualifié SecNumCloud 3.2 | — | 2026-11-13 |
 | Service Usage | 9 | 9 | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-11-13 |
+| Spanner | 23 | 23 | — | `spanner_tpc-differences.md` | 2026-11-30 |
 | Storage Transfer Service | 8 | 8 | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-11-26 |
-| Terraform | 32 | 32 | — | `terraform_tpc-differences.md` | 2026-11-13 |
-| VPC | 7 | 7 | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-11-13 |
+| Terraform | 32 | 32 | — | `terraform_tpc-differences.md` | 2026-12-01 |
+| VPC | 7 | 7 | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-01 |
 | VPC Service Controls | 3 | 3 | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-11-13 |
 <!-- AUTO-SYNC:DISCOVERED-PRODUCTS-TABLE:END -->
 
@@ -304,6 +307,9 @@ The following table summarizes the most recent sovereign cloud release notes ext
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:START -->
 | Date | Product | Type | Summary |
 |---|---|---|---|
+| December 01, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: Service producers can reserve static internal IPv4 or IPv6 addresses from a network attachment's subnet (`/vpc/docs/about-private-service-connect-interfaces#static-ip-addresses`) for Private Service Connect interfaces. Reserved addresses persist when producers delete or replace a VM or interface, keeping the IP address available for reuse. |
+| November 30, 2026 | **Filestore** | `Change` | Filestore enforces server-side validation for snapshot IDs on snapshot creation requests across all service tiers that support snapshots. Snapshot IDs must use allowed characters, be 1 to 64 characters long, and stay within the 77-character combined maximum with the file share name. |
+| November 30, 2026 | **Google Kubernetes Engine** | `Change` | No GKE 1.36 version is currently available in the Stable channel. The [2026-R46](#2026-r46-version-updates) and [2026-R47](#2026-r47-version-updates) version updates listed 1.36 versions, including 1.36.4-gke.2046003, for the Stable channel. These versions aren't available. |
 | November 23, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R49) Version updates:** GKE cluster versions have been updated. |
 | November 18, 2026 | **Google Kubernetes Engine** | `Issue` | In GKE versions 1.35, 1.36, and 1.37, enabling application-layer secrets encryption (`/kubernetes-engine/docs/how-to/encrypting-secrets`) on a new or existing cluster whose control plane stores cluster state in Spanner encrypts only Kubernetes Secrets (`ENCRYPTED`) instead of all Kubernetes API objects (`ALL_OBJECTS_ENCRYPTION_ENABLED`). |
 | November 17, 2026 | **Cloud SQL for MySQL** | `Feature` | Blue-green deployments for Cloud SQL for MySQL are [generally available](https://documentation.s3ns.fr/products#product-launch-stages). |
@@ -313,9 +319,6 @@ The following table summarizes the most recent sovereign cloud release notes ext
 | November 12, 2026 | **Google Kubernetes Engine** | `Change` | In GKE version 1.35.1-gke.1516000 or later, GKE Dataplane V2 clusters use a unified `cilium-cni` configuration instead of a chained CNI setup. With this change, Cilium configures the Pod default gateway by using its node-local virtual router interface (`cilium_host`), which has the statically assigned link-local IP address `169.254.4.6`. |
 | November 10, 2026 | **Compute Engine** | `Feature` | For your regional managed instance groups (MIGs), you can view planned instance allocations across zones and machine types, check the number of instances waiting for capacity, and configure alerts based on this data. Compute Engine records these details in instance distribution logs in Cloud Logging when you create a regional MIG or increase its target size. For more information, see View instance distribution logs (`/compute/docs/instance-groups/view-instance-distribution-logs`). |
 | November 10, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R47) Version updates:** GKE cluster versions have been updated. |
-| November 09, 2026 | **Google Kubernetes Engine** | `Feature` | GKE Gateway now supports Server Name Indication (SNI)-based routing with TLS passthrough. You can use TLS protocol-specific rules to route incoming TLS streams from the Gateway to Kubernetes Services based on SNI without terminating TLS at the GKE Gateway load balancer. Application developers can create TLSRoute resources to expose secure TLS traffic to applications that run in the GKE cluster. |
-| November 09, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: You can create an internal range with the `INTERNAL_ADDRESS` purpose to allocate global internal IPv4 addresses for Private Service Connect endpoints that access global Google APIs (`/vpc/docs/about-accessing-google-apis-endpoints`). |
-| November 04, 2026 | **Cloud Storage** | `Feature` | You can pause hard deletions for a bucket when you need more time to restore soft-deleted objects before they're permanently deleted. For more information, see Pause permanent (hard) deletions of soft-deleted objects (`/storage/docs/pause-hard-deletions`). |
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:END -->
 
 ---
@@ -326,7 +329,7 @@ The following commonly used Google Cloud services are **NOT** available in GCD o
 
 <!-- AUTO-SYNC:NOTABLE-UNAVAILABLE-SERVICES:START -->
 - **AI/ML:** Proprietary Gemini APIs, Vertex AI Training/Pipelines/AutoML, Vision AI, Natural Language AI, Translation AI
-- **Databases:** Spanner (`À venir` on S3NS roadmap), Firestore, Memorystore (Redis/Memcached), AlloyDB, Database Migration Service
+- **Databases:** Firestore, Memorystore (Redis/Memcached), AlloyDB, Database Migration Service
 - **Data:** Dataflow, Dataform, Data Fusion, Datastream, Analytics Hub, Serverless Spark
 - **Serverless:** App Engine, Cloud Run functions / Cloud Functions, Cloud Scheduler, Cloud Tasks, Eventarc
 - **CI/CD:** Cloud Deploy, Cloud Source Repositories

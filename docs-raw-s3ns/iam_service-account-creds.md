@@ -1,7 +1,7 @@
 # Service account credentials
 
 Source: https://documentation.s3ns.fr/iam/docs/service-account-creds
-Last updated: 2026-11-17
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -416,4 +416,9 @@ Expiry times are measured in hours. As a best practice, use short expiry times,
 such as 8 hours; 24 hours (1 day); or 168 hours (7 days). Short expiry times
 help ensure that your team has a well-tested process for updating keys. Start
 with the shortest expiry time that meets your needs, and increase it only if
-necessary.
+necessary. For more information about managing key expiry, see
+[Use expiry times to let keys expire automatically](/iam/docs/best-practices-for-managing-service-account-keys#key-expiry).
+
+After a key's expiry date passes, authentication with the expired key will
+gradually fail until it's blocked completely. This process might take several
+days.

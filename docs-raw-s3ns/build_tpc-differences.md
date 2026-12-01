@@ -1,7 +1,7 @@
 # Cloud Build in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/build/docs/tpc-differences
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 - 
 

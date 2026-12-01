@@ -1,7 +1,7 @@
 # Products and Services
 
 Source: https://documentation.s3ns.fr/products
-Last updated: 2026-11-16
+Last updated: 2026-12-01
 
 - 
 
@@ -158,6 +158,8 @@ see
 - [Service Directory](/service-directory/docs)
 
 - [Service Usage](/service-usage/docs)
+
+- [Spanner](/spanner/docs)
 
 - [Storage Transfer Service](/storage-transfer/docs)
 

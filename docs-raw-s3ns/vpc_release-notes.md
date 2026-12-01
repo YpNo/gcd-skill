@@ -1,7 +1,7 @@
 # VPC release notes
 
 Source: https://documentation.s3ns.fr/vpc/docs/release-notes
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/vpc/docs/tpc-differences) for more details.
 
@@ -178,6 +178,21 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 01, 2026
+
+
+Feature 
+
+
+**General Availability**: Service producers can [reserve static internal IPv4 or
+IPv6 addresses from a network attachment's
+subnet](/vpc/docs/about-private-service-connect-interfaces#static-ip-addresses)
+for Private Service Connect interfaces. Reserved addresses persist when
+producers delete or replace a VM or interface, keeping the IP address available
+for reuse.
 
 
 

@@ -10,42 +10,42 @@ All products share these platform-wide constraints:
 - **No Cloud Shell:** Install `gcloud` and CLI tools locally or on a sovereign cloud VM.
 
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:START -->
-> **Auto-synced coverage:** 40 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-11-26`.
+> **Auto-synced coverage:** 41 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-01`.
 
 <details>
-<summary>Tracked <code>tpc-differences</code> inventory (40 guides)</summary>
+<summary>Tracked <code>tpc-differences</code> inventory (41 guides)</summary>
 
 | Product | S3NS SecNumCloud 3.2 | Differences File | Last Updated | Digest |
 |---|---|---|---|---|
-| Access Context Manager | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-11-10 | `74571076b2` |
-| Agent Platform (Gemini Enterprise Agent Platform) | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-11-20 | `9cf6ccf3df` |
-| Artifact Registry | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-11-10 | `881c6a448e` |
-| BigQuery | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-11-10 | `40eb9066e7` |
-| Bigtable | Qualification en cours | `bigtable_tpc-differences.md` | 2026-11-10 | `8399e6dd61` |
-| Cloud Armor | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-11-10 | `82802e7d6b` |
-| Cloud Asset Inventory | — | `asset-inventory_tpc-differences.md` | 2026-11-10 | `8b17425588` |
-| Cloud Billing | — | `billing_tpc-differences.md` | 2026-11-10 | `c908f78403` |
-| Cloud Build | — | `build_tpc-differences.md` | 2026-11-10 | `e394f41ba4` |
-| Cloud DNS | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-11-10 | `fbb94d9e80` |
+| Access Context Manager | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-01 | `74571076b2` |
+| Agent Platform (Gemini Enterprise Agent Platform) | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-01 | `9cf6ccf3df` |
+| Artifact Registry | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-01 | `881c6a448e` |
+| BigQuery | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-01 | `40eb9066e7` |
+| Bigtable | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-01 | `8399e6dd61` |
+| Cloud Armor | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-01 | `82802e7d6b` |
+| Cloud Asset Inventory | — | `asset-inventory_tpc-differences.md` | 2026-12-01 | `8b17425588` |
+| Cloud Billing | — | `billing_tpc-differences.md` | 2026-12-01 | `c908f78403` |
+| Cloud Build | — | `build_tpc-differences.md` | 2026-12-01 | `e394f41ba4` |
+| Cloud DNS | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-01 | `fbb94d9e80` |
 | Cloud Interconnect | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-11-10 | `e8eefa543b` |
 | Cloud KMS | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-11-18 | `407d108d82` |
 | Cloud Load Balancing | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-11-10 | `0b3869431a` |
 | Cloud Logging | Qualifié SecNumCloud 3.2 | `logging_tpc-differences.md` | 2026-11-23 | `3c7ede3f89` |
 | Cloud Monitoring | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-11-23 | `64c4c68e30` |
 | Cloud NAT | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-11-10 | `355f0cd2d2` |
-| Cloud NGFW | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-11-10 | `b038ad3e50` |
-| Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-11-10 | `8ab8f5aa35` |
+| Cloud NGFW | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-01 | `b038ad3e50` |
+| Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-01 | `8ab8f5aa35` |
 | Cloud Router | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-11-10 | `539f8b73c2` |
 | Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-11-18 | `a9f3e4b762` |
 | Cloud SQL | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-11-24 | `7ceca2ae72` |
 | Cloud Storage | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-11-17 | `f5a3d260b4` |
 | Cloud VPN | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-11-10 | `09d1827aa5` |
-| Compute Engine | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-11-20 | `ce63190ccb` |
-| Container-Optimized OS | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-11-10 | `e4ae3ed663` |
-| Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-11-19 | `63ca06de02` |
+| Compute Engine | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-01 | `ce63190ccb` |
+| Container-Optimized OS | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-01 | `e4ae3ed663` |
+| Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-01 | `63ca06de02` |
 | Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-11-19 | `d79a61c00c` |
-| IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-11-17 | `bc966fb7ef` |
-| Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-11-10 | `8b00656c51` |
+| IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-01 | `b8139f9fcd` |
+| Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-01 | `8b00656c51` |
 | Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-11-24 | `4fd95170bf` |
 | Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-11-10 | `2dbc42433d` |
 | Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-11-10 | `4208565439` |
@@ -53,8 +53,9 @@ All products share these platform-wide constraints:
 | Resource Manager | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-11-10 | `4ae45cb244` |
 | Secret Manager | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-11-10 | `40aa632c10` |
 | Service Usage | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-11-10 | `c466abb91d` |
+| Spanner | — | `spanner_tpc-differences.md` | 2026-11-12 | `ce5a61820a` |
 | Storage Transfer Service | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-11-26 | `80ee70db02` |
-| Terraform | — | `terraform_tpc-differences.md` | 2026-11-10 | `bcb0fd2998` |
+| Terraform | — | `terraform_tpc-differences.md` | 2026-12-01 | `bcb0fd2998` |
 | VPC | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-11-10 | `06a8de4766` |
 | VPC Service Controls | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-11-10 | `1f38179c73` |
 
@@ -538,13 +539,13 @@ Google Accounts, Google Groups, and Cloud Identity are unavailable.
 - Service agents: `eu0-system.iam.gserviceaccount.com` / `eu0-system.system.gserviceaccount.com` (Berlin) or `s3ns-system.iam.gserviceaccount.com` / `s3ns-system.system.gserviceaccount.com` (S3NS)
 
 <!-- AUTO-SYNC:UPSTREAM-DIFFS:iam:START -->
-**Latest upstream documentation updates (`2026-11-12`):**
-- Only Workforce Identity Federation and Workload Identity Federation identities can be used as [principal identifiers](https://documentation.s3ns.fr/iam/docs/principal-identifiers).
+**Latest upstream documentation updates (`2026-12-01`):**
+- Only service accounts, Workforce Identity Federation, and Workload Identity Federation identities can be used as [principal identifiers](https://documentation.s3ns.fr/iam/docs/principal-identifiers).
 - Policy Intelligence capabilities are unavailable.
 - Principal Access Boundary (PAB) policies are unavailable.
 - Privileged Access Manager (PAM) is unavailable.
 - **Integrations — Organization Policy Service:** Organization Policy gives you centralized, programmatic control over your organization's resources. In Cloud de Confiance, predefined organization policies are provided and can be used; however, you can't do the following: - You can't create and use your own custom constraints. - You can't use managed constraints.
-- **Security and access control — Supported principal types:** Only the following types of [principal types](https://documentation.s3ns.fr/iam/docs/principals-overview) are supported when creating policies in Cloud de Confiance: - Individual service accounts - Workforce Identity Federation identities - Workload Identity Federation identities - GKE service accounts
+- **Security and access control — Supported principal types:** Only the following types of [principal types](https://documentation.s3ns.fr/iam/docs/principals-overview) are supported when creating policies in Cloud de Confiance: - Individual service accounts - Service account principal sets - Workforce Identity Federation identities - Workload Identity Federation identities - GKE service accounts
 - **Security and access control — SCIM provisioning for Workforce Identity Federation:** SCIM provisioning for Workforce Identity Federation is unavailable in Cloud de Confiance.
 - **Security and access control — Managed workload identities:** Managed workload identities let you bind strongly attested identities to your Compute Engine and GKE workloads. Managed workload identities are unavailable in Cloud de Confiance.
 - **Security and access control — Agent Identity:** Agent Identity provides strongly attested identities that are tied to the lifecycle of agentic workloads. Agent Identity is unavailable in Cloud de Confiance.
@@ -797,6 +798,39 @@ Features in preview are not available.
 - Only sovereign cloud APIs and services can be enabled. Private/third-party APIs created with Cloud Endpoints cannot be enabled.
 - Default enabled APIs for new projects include only services available in the sovereign cloud.
 
+---
+
+## Spanner
+<!-- AUTO-GENERATED-PRODUCT:spanner:START -->
+
+**Key differences:**
+- Spanner only supports single region, multi-zone setups in Cloud de Confiance. Therefore, multi-region features are unavailable, including cross-region backup and restore, custom instance configurations with optional read-only replicas, moving instances, asymmetric autoscaling, and the Enterprise Plus edition.
+- The following integrations with other Cloud de Confiance by S3NS services are unavailable in Cloud de Confiance: Knowledge Catalog, Datastream, Database Migration Service, and Gemini Enterprise Agent Platform.
+
+**Availability and disaster recovery:**
+- **Regional disaster recovery:** Spanner only supports single region, multi-zone setups in Cloud de Confiance. Cross-region backup and restore isn't available.
+- **Multi-region replication:** Spanner doesn't support multi-region configurations in Cloud de Confiance.
+- **Move instance:** Spanner doesn't support moving instances in Cloud de Confiance.
+
+**Cost management:**
+- **Cost saving features:** Committed use discounts (CUDs) aren't available in Cloud de Confiance.
+
+**Editions:**
+- **Spanner editions:** Spanner only supports Standard and Enterprise editions in Cloud de Confiance. The Enterprise Plus edition isn't available. For more information, see [Spanner editions](https://documentation.s3ns.fr/spanner/docs/editions-overview).
+
+**Integrations:**
+- **Knowledge Catalog:** Spanner doesn't support Knowledge Catalog integration in Cloud de Confiance.
+- **Datastream:** Spanner doesn't support Datastream integration in Cloud de Confiance.
+- **Database Migration Service:** Spanner doesn't support the Database Migration Service integration in Cloud de Confiance.
+- **Full-text search:** The enhanced query mode for full-text search isn't available in Cloud de Confiance.
+- **Agent Platform:** Agent Platform isn't available in Cloud de Confiance.
+- **Managed autoscaler:** Spanner doesn't support asymmetric autoscaling in Cloud de Confiance.
+
+**Security and access control:**
+- **Key Access Justifications:** Key Access Justifications aren't available in Cloud de Confiance.
+- **Cloud HSM:** Cloud HSM isn't available in Cloud de Confiance.
+
+<!-- AUTO-GENERATED-PRODUCT:spanner:END -->
 ---
 
 ## Storage Transfer Service
