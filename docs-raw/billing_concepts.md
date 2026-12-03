@@ -141,7 +141,7 @@ Not all Cloud Billing features
 that are available in Google Cloud can be used in
 Google Cloud Dedicated. See our [differences guide](/billing/docs/tpc-differences) for more details.
 
-Pricing and invoicing in Google Cloud Dedicated are handled by . If you have any questions about pricing or invoicing, contact [Google Cloud Dedicated in Germany billing support]().
+Pricing and invoicing in Google Cloud Dedicated are handled by S3NS. If you have any questions about pricing or invoicing, contact [Google Cloud Dedicated in Germany billing support]().
 
 ## About Cloud Billing accounts
 

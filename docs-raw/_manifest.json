@@ -184,7 +184,7 @@
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 98047,
+    "size": 98198,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-01"
   },
@@ -198,7 +198,7 @@
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 33193,
+    "size": 33274,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-01"
   },
@@ -268,37 +268,37 @@
   "/assured-workloads/access-transparency/docs": {
     "title": "Access Transparency documentation",
     "filename": "assured-workloads_access-transparency.md",
-    "size": 1799,
+    "size": 1820,
     "url": "https://berlin.devsitetest.how/assured-workloads/access-transparency/docs",
     "last_updated": "2026-12-01"
   },
   "/assured-workloads/access-transparency/docs/enable": {
-    "title": "Enabling Access Transparency",
+    "title": "Verify that Access Transparency is enabled",
     "filename": "assured-workloads_access-transparency_enable.md",
-    "size": 1579,
+    "size": 2233,
     "url": "https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/enable",
     "last_updated": "2026-12-01"
   },
   "/assured-workloads/access-transparency/docs/overview": {
     "title": "Overview of Access Transparency",
     "filename": "assured-workloads_access-transparency_overview.md",
-    "size": 4095,
+    "size": 4158,
     "url": "https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/overview",
     "last_updated": "2026-12-01"
   },
   "/assured-workloads/access-transparency/docs/privileged-access": {
     "title": "Privileged access at Google Cloud Dedicated in Germany",
     "filename": "assured-workloads_access-transparency_privileged-access.md",
-    "size": 3307,
+    "size": 3376,
     "url": "https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/privileged-access",
     "last_updated": "2026-12-01"
   },
   "/assured-workloads/access-transparency/docs/reading-logs": {
     "title": "Understanding and using Access Transparency logs",
     "filename": "assured-workloads_access-transparency_reading-logs.md",
-    "size": 13542,
+    "size": 13868,
     "url": "https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/reading-logs",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-02"
   },
   "/assured-workloads/access-transparency/docs/release-notes": {
     "title": "Access Transparency release notes",
@@ -310,7 +310,7 @@
   "/assured-workloads/access-transparency/docs/supported-services": {
     "title": "Supported services",
     "filename": "assured-workloads_access-transparency_supported-services.md",
-    "size": 18397,
+    "size": 18507,
     "url": "https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/supported-services",
     "last_updated": "2026-12-01"
   },
@@ -359,14 +359,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 71823,
+    "size": 80091,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-02"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 138033,
+    "size": 138030,
     "url": "https://berlin.devsitetest.how/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-01"
   },
@@ -387,7 +387,7 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42184,
+    "size": 42181,
     "url": "https://berlin.devsitetest.how/bigquery/docs/quickstarts/quickstart-client-libraries",
     "last_updated": "2026-12-01"
   },
@@ -408,9 +408,9 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 161156,
+    "size": 159561,
     "url": "https://berlin.devsitetest.how/bigquery/docs/tables",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-02"
   },
   "/bigquery/docs/tpc-differences": {
     "title": "BigQuery in Google Cloud Dedicated versus Google Cloud",
@@ -541,7 +541,7 @@
   "/billing/docs/concepts": {
     "title": "Cloud Billing overview",
     "filename": "billing_concepts.md",
-    "size": 8812,
+    "size": 8816,
     "url": "https://berlin.devsitetest.how/billing/docs/concepts",
     "last_updated": "2026-12-01"
   },
@@ -583,9 +583,9 @@
   "/build/docs/automate-builds": {
     "title": "Quickstart: Automate builds by using Cloud Build",
     "filename": "build_automate-builds.md",
-    "size": 11984,
+    "size": 11972,
     "url": "https://berlin.devsitetest.how/build/docs/automate-builds",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-02"
   },
   "/build/docs/build-push-docker-image": {
     "title": "Quickstart: Build and push a Docker image with Cloud Build",
@@ -1045,7 +1045,7 @@
   "/docs/authentication/get-id-token": {
     "title": "Get an ID token",
     "filename": "authentication_get-id-token.md",
-    "size": 17757,
+    "size": 17793,
     "url": "https://berlin.devsitetest.how/docs/authentication/get-id-token",
     "last_updated": "2026-12-01"
   },
@@ -1360,7 +1360,7 @@
   "/docs/get-started/interact-with-resources": {
     "title": "Ways to interact with Google Cloud Dedicated in Germany",
     "filename": "get-started_interact-with-resources.md",
-    "size": 10163,
+    "size": 10168,
     "url": "https://berlin.devsitetest.how/docs/get-started/interact-with-resources",
     "last_updated": "2026-12-01"
   },
@@ -2055,7 +2055,7 @@
     "filename": "gemini-enterprise-agent-platform_models_model-garden_explore-models.md",
     "size": 5351,
     "url": "https://berlin.devsitetest.how/gemini-enterprise-agent-platform/models/model-garden/explore-models",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-02"
   },
   "/gemini-enterprise-agent-platform/models/open-models/choose-serving-option": {
     "title": "Open models overview",
@@ -2116,7 +2116,7 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 90447,
+    "size": 90459,
     "url": "https://berlin.devsitetest.how/iam/docs/granting-changing-revoking-access",
     "last_updated": "2026-12-01"
   },
@@ -2314,7 +2314,7 @@
     "filename": "kubernetes-engine_release-notes.md",
     "size": 1528560,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/release-notes",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-02"
   },
   "/kubernetes-engine/docs/tpc-differences": {
     "title": "GKE in Google Cloud Dedicated versus Google Cloud",
@@ -2349,21 +2349,21 @@
     "filename": "logging.md",
     "size": 3354,
     "url": "https://berlin.devsitetest.how/logging/docs",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-03"
   },
   "/logging/docs/audit": {
     "title": "Cloud Audit Logs overview",
     "filename": "logging_audit.md",
     "size": 20390,
     "url": "https://berlin.devsitetest.how/logging/docs/audit",
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-12-03"
   },
   "/logging/docs/buckets": {
     "title": "Configure log buckets",
     "filename": "logging_buckets.md",
     "size": 26063,
     "url": "https://berlin.devsitetest.how/logging/docs/buckets",
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-12-03"
   },
   "/logging/docs/reference/libraries": {
     "title": "Logging client libraries",
@@ -2384,35 +2384,35 @@
     "filename": "logging_release-notes.md",
     "size": 3450,
     "url": "https://berlin.devsitetest.how/logging/docs/release-notes",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-03"
   },
   "/logging/docs/tpc-differences": {
     "title": "Logging in Google Cloud Dedicated versus Google Cloud",
     "filename": "logging_tpc-differences.md",
     "size": 5677,
     "url": "https://berlin.devsitetest.how/logging/docs/tpc-differences",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-03"
   },
   "/logging/docs/view/building-queries": {
     "title": "Build and save queries by using the Logging query language",
     "filename": "logging_view_building-queries.md",
     "size": 22944,
     "url": "https://berlin.devsitetest.how/logging/docs/view/building-queries",
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-12-03"
   },
   "/logging/docs/view/logs-viewer-interface": {
     "title": "View and analyze log entries",
     "filename": "logging_view_logs-viewer-interface.md",
     "size": 39608,
     "url": "https://berlin.devsitetest.how/logging/docs/view/logs-viewer-interface",
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-12-03"
   },
   "/logging/docs/write-query-log-entries-gcloud": {
     "title": "Quickstart: Write and query log entries with the gcloud CLI",
     "filename": "logging_write-query-log-entries-gcloud.md",
     "size": 11918,
     "url": "https://berlin.devsitetest.how/logging/docs/write-query-log-entries-gcloud",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-03"
   },
   "/managed-spark/docs": {
     "title": "Managed Service for Apache Spark documentation",
@@ -2454,7 +2454,7 @@
     "filename": "managed-spark_release-notes.md",
     "size": 2338,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/release-notes",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-02"
   },
   "/managed-spark/docs/support/diagnose-command": {
     "title": "View cluster diagnostic data",
@@ -2489,7 +2489,7 @@
     "filename": "monitoring.md",
     "size": 2733,
     "url": "https://berlin.devsitetest.how/monitoring/docs",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-03"
   },
   "/monitoring/docs/reference/libraries": {
     "title": "Monitoring client libraries",
@@ -2503,14 +2503,14 @@
     "filename": "monitoring_release-notes.md",
     "size": 3450,
     "url": "https://berlin.devsitetest.how/monitoring/docs/release-notes",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-03"
   },
   "/monitoring/docs/tpc-differences": {
     "title": "Monitoring in Google Cloud Dedicated versus Google Cloud",
     "filename": "monitoring_tpc-differences.md",
     "size": 4229,
     "url": "https://berlin.devsitetest.how/monitoring/docs/tpc-differences",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-03"
   },
   "/nat/docs": {
     "title": "Cloud NAT documentation",
@@ -2718,9 +2718,9 @@
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 218442,
+    "size": 183699,
     "url": "https://berlin.devsitetest.how/release-notes",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-03"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2783,7 +2783,7 @@
     "filename": "resource-manager_release-notes.md",
     "size": 2282,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/release-notes",
-    "last_updated": "2026-11-13"
+    "last_updated": "2026-12-02"
   },
   "/resource-manager/docs/tags/tags-creating-and-managing": {
     "title": "Create and manage tags",
@@ -3231,14 +3231,14 @@
     "filename": "sql_release-notes.md",
     "size": 65513,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-03"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
     "filename": "sql_tpc-differences.md",
     "size": 7616,
     "url": "https://berlin.devsitetest.how/sql/docs/tpc-differences",
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-12-02"
   },
   "/storage-transfer/docs": {
     "title": "Storage Transfer Service",

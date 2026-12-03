@@ -1,4 +1,4 @@
-# Enabling Access Transparency
+# Verify that Access Transparency is enabled
 
 Source: https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/enable
 Last updated: 2026-12-01
@@ -79,47 +79,106 @@ Guides
 
 
 
-# Enabling Access Transparency
+# Verify that Access Transparency is enabled
 
 
 
-## Requirements for enabling Access Transparency
+Access Transparency is a default security control for every Google Cloud Dedicated in Germany
+organization, so you don't need to enable it. You can confirm its status for
+your organization on the **Settings** page in
+**IAM & Admin** in the Google Cloud Dedicated console. You
+might need to confirm this status to provide evidence for an audit.
 
-## Configuring Access Transparency using the Google Cloud Dedicated console
+## Before you begin
 
-To verify that Access Transparency is enabled for audit purposes on any resource level within your organization:
 
-- 1. Verify that you have the IAM role Access Approval Viewer
-(`roles/accessapproval.viewer`) or **Access Transparency Admin** (`roles/axt.admin`). 
 
-- Go to **Security** > **Access Approval** in the Google Cloud Dedicated console.
 
-- Confirm that Access Transparency is enabled on the **Home** tab.
 
-or
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+To get the permissions that
+you need to verify that Access Transparency is enabled,
+
+ask your administrator to grant you the
+[Access Transparency Admin ](/iam/docs/roles-permissions/axt#axt.admin) (`roles/axt.admin`) IAM role on your organization.
+
+
+
+
+
+
+For more information about granting roles, see [Manage access to projects, folders, and organizations](/iam/docs/granting-changing-revoking-access).
+
+
+
+
+
+
+
+
+
+You might also be able to get
+the required permissions through [custom
+roles](/iam/docs/creating-custom-roles) or other [predefined
+roles](/iam/docs/roles-overview#predefined).
+
+
+
+
+
+
+
+
+
+To check which roles you have, go to the **IAM** page in the
+Google Cloud Dedicated console, select your organization in the resource selector, and
+find your principal in the list.
+
+[Go to IAM](https://console.cloud.berlin-build0.goog/iam-admin/iam) 
+
+## Check Access Transparency status
 
 - 
 
-Check the Organization-Level Access Transparency IAM Settings Page. 
+In the Google Cloud Dedicated console, go to the
+**IAM & Admin  > Settings** page.
+
+[Go to Settings](https://console.cloud.berlin-build0.goog/iam-admin/settings) 
 
 - 
 
-Go to the **Identity and Access Management** page on the
-Google Cloud Dedicated console.
+On the Google Cloud Dedicated console toolbar, click the resource selector, and then
+select your organization or any project in the organization.
 
 - 
 
-Verify that you have the IAM role
-**Access Transparency Admin** (`roles/axt.admin`) listed in the **Role**
-column for your **Principal** listing under the organization.
-
-- 
-
-Select any Google Cloud Dedicated organization or project within the organization using the
-selector menu.
-
-- 
-
-Go to the **IAM** > **Settings** page.
-
-- Verify that Access Transparency is enabled.
+In the **Access Transparency** section, confirm that Access Transparency is
+enabled for your organization.

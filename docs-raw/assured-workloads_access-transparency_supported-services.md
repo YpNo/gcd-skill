@@ -98,14 +98,14 @@ Guides
 
 
 
-This page lists all the Google Cloud Dedicated in Germany services that write Access Transparency logs.
+This document lists the Google Cloud Dedicated in Germany services that write Access Transparency logs.
+Access Transparency is enabled by default for every Google Cloud Dedicated
+organization. To check that it's enabled for your organization, see
+[Verify that Access Transparency is enabled](/assured-workloads/access-transparency/docs/enable).
 
-*GA* indicates that a log type is generally available for a
-service. *Preview* indicates that a log type is available, but might be changed in
+*GA* indicates that a log type is generally available for a service.
+*Preview* indicates that a log type is available, but might be changed in
 backward-incompatible ways and is not subject to any SLA or deprecation policy.
-
-If you want to enable Access Transparency logs, see
-[Enabling Access Transparency](/assured-workloads/access-transparency/docs/enable#enabling).
 
 ## Supported Google Cloud Dedicated in Germany services
 
@@ -272,7 +272,7 @@ GA
 
 
 
-Access to your data in Gemini Enterprise Agent Platform by personnel isn't always logged. See
+Access to your data in Gemini Enterprise Agent Platform by S3NS personnel isn't always logged. See
 [Limitations of Access Transparency in Agent Platform](/gemini-enterprise-agent-platform/machine-learning/general/access-transparency#limitations)
 for more information.
 
@@ -1927,7 +1927,7 @@ GA
 
 
 
-Access to your data in Gemini Enterprise Agent Platform by personnel isn't always logged. See
+Access to your data in Gemini Enterprise Agent Platform by S3NS personnel isn't always logged. See
 [Limitations of Access Transparency in Agent Platform](/gemini-enterprise-agent-platform/machine-learning/general/access-transparency#limitations)
 for more information.
 
@@ -3114,7 +3114,7 @@ GA
 
 
 
-(except for Vector Search 2.0) Access to your data in Gemini Enterprise Agent Platform by personnel isn't always logged. See
+(except for Vector Search 2.0) Access to your data in Gemini Enterprise Agent Platform by S3NS personnel isn't always logged. See
 [Limitations of Access Transparency in Agent Platform](/gemini-enterprise-agent-platform/machine-learning/general/access-transparency#limitations)
 for more information.
 

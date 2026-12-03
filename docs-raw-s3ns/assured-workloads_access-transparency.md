@@ -349,7 +349,7 @@ Supported services
 [
 
 
-Enable Access Transparency
+Verify that Access Transparency is enabled
 
 
 ](/assured-workloads/access-transparency/docs/enable)

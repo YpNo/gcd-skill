@@ -1,7 +1,7 @@
 # Quickstart: Automate builds by using Cloud Build
 
 Source: https://berlin.devsitetest.how/build/docs/automate-builds
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/build/docs/tpc-differences) for more details.
 
@@ -255,7 +255,8 @@ project, then you already have the required permissions.
 
 
 
-[Verify that billing is enabled for your Google Cloud Dedicated project](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project).
+Verify that
+[billing is enabled](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project) for your Google Cloud Dedicated project.
 
 
 
@@ -913,6 +914,6 @@ You have now deleted the trigger associated with your cloned repository.
 
 
 - Learn how to [create a basic build config
-file](/cloud-build/docs/configuring-builds/create-basic-configuration).
+file](/build/docs/configuring-builds/create-basic-configuration).
 
-- Learn how to [create and manage build triggers](/cloud-build/docs/automating-builds/create-manage-triggers).
+- Learn how to [create and manage build triggers](/build/docs/automating-builds/create-manage-triggers).

@@ -1,7 +1,7 @@
 # Understanding and using Access Transparency logs
 
 Source: https://documentation.s3ns.fr/assured-workloads/access-transparency/docs/reading-logs
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 - 
 
@@ -83,8 +83,12 @@ Guides
 
 
 
-This page describes the contents of Access Transparency log entries and how
-to view and use them.
+Access Transparency logs record the actions that S3NS personnel take when
+they access your content. You can view these logs in the Cloud de Confiance console, set
+up alerts on them, and integrate them with your security information and event
+management (SIEM) tools to audit that access. This document describes the
+fields in Access Transparency log entries, including the justification reason
+codes.
 
 ## Access Transparency logs in detail
 
@@ -105,15 +109,15 @@ case number associated with a customer support request).
 - Data about who is acting on the content (for example, the S3NS
 personnel's location).
 
-## Enabling Access Transparency
+## Verify that Access Transparency is enabled
 
-For information about enabling Access Transparency for your Cloud de Confiance by S3NS organization,
-see [Enabling Access Transparency](/assured-workloads/access-transparency/docs/enable).
+Access Transparency is enabled by default for every Cloud de Confiance by S3NS
+organization. To check that it's enabled for your organization, see
+[Verify that Access Transparency is enabled](/assured-workloads/access-transparency/docs/enable).
 
 ## Viewing Access Transparency logs
 
-After you've configured Access Transparency for your Cloud de Confiance
-organization, you can set controls for who can access the Access Transparency logs by
+You can control who can access the Access Transparency logs by
 assigning a user or group the **Private Logs Viewer** role.
 
 ## Sample Access Transparency log entry

@@ -1151,7 +1151,7 @@ the resource hierarchy](/iam/docs/allow-policies#inheritance).
 - 
 
 Optional: To view role grants for [service agents](/iam/docs/service-account-types#service-agents), select
-the **Include -provided role grants** checkbox.
+the **Include S3NS-provided role grants** checkbox.
 
 
 
@@ -2053,7 +2053,7 @@ edit **Edit principal** in that row,
 and click add **Add another role**.
 
 To grant a role to a [service agent](/iam/docs/service-account-types#service-agents), select the **Include
--provided role grants** checkbox to see its email address.
+S3NS-provided role grants** checkbox to see its email address.
 
 - 
 
@@ -2624,7 +2624,7 @@ resource, find a row containing the principal, click edit **Edit principal** in 
 click add **Add another role**.
 
 To modify roles for a [service agent](/iam/docs/service-account-types#service-agents), select the
-**Include -provided role grants** checkbox to see its
+**Include S3NS-provided role grants** checkbox to see its
 email address.
 
 - 

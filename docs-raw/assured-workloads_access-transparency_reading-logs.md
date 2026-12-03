@@ -1,7 +1,7 @@
 # Understanding and using Access Transparency logs
 
 Source: https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/reading-logs
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 - 
 
@@ -83,14 +83,18 @@ Guides
 
 
 
-This page describes the contents of Access Transparency log entries and how
-to view and use them.
+Access Transparency logs record the actions that S3NS personnel take when
+they access your content. You can view these logs in the Google Cloud Dedicated console, set
+up alerts on them, and integrate them with your security information and event
+management (SIEM) tools to audit that access. This document describes the
+fields in Access Transparency log entries, including the justification reason
+codes.
 
 ## Access Transparency logs in detail
 
 Access Transparency logs can be integrated with your existing
 security information and event management (SIEM) tools to automate your audits
-of personnel when they access your content. Access Transparency
+of S3NS personnel when they access your content. Access Transparency
 logs are available in the Google Cloud Dedicated console alongside your Cloud Audit Logs.
 
 Access Transparency log entries include the following types of details:
@@ -102,18 +106,18 @@ Access Transparency log entries include the following types of details:
 - The [reasons](#justification-reason-codes) for the action (for example, the
 case number associated with a customer support request).
 
-- Data about who is acting on the content (for example, the 
+- Data about who is acting on the content (for example, the S3NS
 personnel's location).
 
-## Enabling Access Transparency
+## Verify that Access Transparency is enabled
 
-For information about enabling Access Transparency for your Google Cloud Dedicated in Germany organization,
-see [Enabling Access Transparency](/assured-workloads/access-transparency/docs/enable).
+Access Transparency is enabled by default for every Google Cloud Dedicated in Germany
+organization. To check that it's enabled for your organization, see
+[Verify that Access Transparency is enabled](/assured-workloads/access-transparency/docs/enable).
 
 ## Viewing Access Transparency logs
 
-After you've configured Access Transparency for your Google Cloud Dedicated
-organization, you can set controls for who can access the Access Transparency logs by
+You can control who can access the Access Transparency logs by
 assigning a user or group the **Private Logs Viewer** role.
 
 ## Sample Access Transparency log entry
@@ -202,13 +206,13 @@ Access Transparency log identifier. |
 `principalOfficeCountry` | 
 ISO 3166-1 alpha-2 country code of country in which the accessor has
 a permanent desk, `??` if location not available, or
-3-character continent identifier where personnel are in a
+3-character continent identifier where S3NS personnel are in a
 low-population country. | 
 |
 
 | 
 `principalEmployingEntity` | 
-The entity that employs the personnel making the access
+The entity that employs the S3NS personnel making the access
 
 | 
 |
@@ -217,12 +221,12 @@ The entity that employs the personnel making the access
 `principalPhysicalLocationCountry` | 
 ISO 3166-1 alpha-2 country code of country from which access was made,
 `??` if location not available, or 3-character continent
-identifier where personnel are in a low-population country. | 
+identifier where S3NS personnel are in a low-population country. | 
 |
 
 | 
 `principalJobTitle` | 
-The job family of the identity making the access.
+The job family of the S3NS identity making the access.
 
 
 When the job title is `Support Agent`, the actor is an AI support agent, and `principalPhysicalLocationCountry` and `principalOfficeCountry` are not provided (`??`).
@@ -321,7 +325,7 @@ The following permission details are available in Access Transparency logs:
 
 **permissionType**: Indicates the
 [Identity and Access Management (IAM) Permission type](/logging/docs/audit/configure-data-access#permission-types)
-associated with the data access by the administrator.
+associated with the data access by the S3NS administrator.
 For example, permission types for each public API method for Cloud SQL can be
 found [in the SQL documentation](/sql/docs/mysql/audit-logging). Permission
 types indicate the maximum permission present, even if an access would have been
@@ -511,9 +515,9 @@ Customer-initiated support, for example, "Case Number: ####".
 | 
 `THIRD_PARTY_DATA_REQUEST`
 | 
--initiated access in response to a legal request or legal process,
+S3NS-initiated access in response to a legal request or legal process,
 including when responding to legal process from the customer that requires
-to access the customer's own data.
+S3NS to access the customer's own data.
 | 
 |
 
@@ -553,7 +557,7 @@ set up an
 [alerting policy](/logging/docs/logs-based-metrics/charts-and-alerts#alert-on-lbm)
 to give you timely awareness of issues surfaced by these logs.
 For example, you can create a logs-based metric that captures
-personnel accesses of your content and then create an alerting
+S3NS personnel accesses of your content and then create an alerting
 policy in Monitoring that lets you know if the number of
 accesses in a
 given period exceeds a specified threshold.
