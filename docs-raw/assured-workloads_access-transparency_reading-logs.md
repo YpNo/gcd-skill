@@ -1,7 +1,7 @@
 # Understanding and using Access Transparency logs
 
 Source: https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/reading-logs
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 

@@ -1,7 +1,7 @@
 # Cloud Billing access control and permissions
 
 Source: https://berlin.devsitetest.how/billing/docs/how-to/billing-access
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/billing/docs/tpc-differences) for more details.
 

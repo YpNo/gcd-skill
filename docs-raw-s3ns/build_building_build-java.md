@@ -1,7 +1,7 @@
 # Build and test Java applications
 
 Source: https://documentation.s3ns.fr/build/docs/building/build-java
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/build/docs/tpc-differences) for more details.
 

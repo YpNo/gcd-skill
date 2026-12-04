@@ -1,7 +1,7 @@
 # Create and manage foreign key relationships
 
 Source: https://documentation.s3ns.fr/spanner/docs/foreign-keys/how-to
-Last updated: 2026-11-12
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 

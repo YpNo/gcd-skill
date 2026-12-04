@@ -1,7 +1,7 @@
 # Export asset metadata to Cloud Storage
 
 Source: https://berlin.devsitetest.how/asset-inventory/docs/export-cloud-storage
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 
@@ -1818,14 +1818,14 @@ variable to `apis-berlin-build0.goog`.
 
 
 ```
-from google.cloud import [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest)
+from google.cloud import asset_v1 
 
 # TODO project_id = 'Your Google Cloud Project ID' 
 # TODO dump_file_path = 'Your asset dump file path' 
 
-client = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = asset_v1 . [ AssetServiceClient ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 parent = f "projects/ { project_id } " 
-output_config = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ OutputConfig ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
+output_config = asset_v1 . [ OutputConfig ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
 output_config . gcs_destination . uri = dump_file_path 
 request_options = { "parent" : parent , "output_config" : output_config } 
 
@@ -1937,7 +1937,7 @@ variable to `apis-berlin-build0.goog`.
 ```
 require "google/cloud/asset" 
 
-asset_service = Google :: Cloud :: [ Asset ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset.html) . [ asset_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
+asset_service = Google :: Cloud :: [ Asset ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html) . [ asset_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
 # project_id = 'YOUR_PROJECT_ID' 
 formatted_parent = asset_service . [ project_path ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset-V1-AssetService-Paths.html) project : project_id 
 # Assets dump file path, e.g.: gs://[YOUR_BUCKET]/[YOUR_ASSETS_FILE] 

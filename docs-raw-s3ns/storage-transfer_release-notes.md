@@ -1,7 +1,7 @@
 # Storage Transfer Service release notes
 
 Source: https://documentation.s3ns.fr/storage-transfer/docs/release-notes
-Last updated: 2026-11-19
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/storage-transfer/docs/overview/tpc-differences) for more details.
 
@@ -174,29 +174,3 @@ To get the latest product updates delivered to you, add the URL of this page to 
 [feed
 reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 [feed URL](https://documentation.s3ns.fr/feeds/storagetransfer-release-notes.xml) directly.
-
-
-
-
-
-
-
-
-
-## December 19, 2024
-
-
-Feature 
-
-
-When providing a URL list to transfer files, you can now host the list itself in an access-controlled Cloud Storage bucket. See [Transfer from public URLs](/storage-transfer/docs/create-url-list) for full details.
-
-
-
-## July 23, 2024
-
-
-Security 
-
-
-We've released a lighter weight (~50% reduction in image size) and more secure version of the transfer agent container image. If you're running agents that were installed on or before June 17th, 2024, we highly recommend that you delete those agents and [install new agents](/storage-transfer/docs/managing-on-prem-agents#install-agent) into your agent pool. Any existing transfers using that pool will resume once the new agents are installed.

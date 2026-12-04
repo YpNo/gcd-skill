@@ -1,7 +1,7 @@
 # Spanner release notes
 
 Source: https://berlin.devsitetest.how/spanner/docs/release-notes
-Last updated: 2026-11-13
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -179,6 +179,18 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 02, 2026
+
+
+Feature 
+
+
+Spanner is available in your Google Cloud Dedicated universe. For more
+information, see
+[Spanner differences in the Google Cloud Dedicated universe versus Google Cloud](/spanner/docs/tpc-differences).
 
 
 

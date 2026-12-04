@@ -1,7 +1,7 @@
 # Verify that Access Transparency is enabled
 
 Source: https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/enable
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 

@@ -1,7 +1,7 @@
 # Roles and permissions
 
 Source: https://documentation.s3ns.fr/asset-inventory/docs/roles-permissions
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 

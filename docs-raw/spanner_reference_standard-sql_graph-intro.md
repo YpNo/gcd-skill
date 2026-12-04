@@ -1,7 +1,7 @@
 # GQL overview
 
 Source: https://berlin.devsitetest.how/spanner/docs/reference/standard-sql/graph-intro
-Last updated: 2026-11-12
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 

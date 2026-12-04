@@ -1,7 +1,7 @@
 # Privileged access at Google Cloud Dedicated in Germany
 
 Source: https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/privileged-access
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 

@@ -1,7 +1,7 @@
 # Search for resources
 
 Source: https://documentation.s3ns.fr/asset-inventory/docs/search-resources
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 
@@ -1821,7 +1821,7 @@ variable to `s3nsapis.fr`.
 
 
 ```
-from google.cloud import [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest)
+from google.cloud import asset_v1 
 
 # TODO scope = 'Scope of the search' 
 # TODO query = 'Query statement' 
@@ -1829,7 +1829,7 @@ from google.cloud import [ asset_v1 ](https://documentation.s3ns.fr/python/docs/
 # TODO page_size = Size of each result page 
 # TODO order_by = 'Fields to sort the results' 
 
-client = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = asset_v1 . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 response = client . [ search_all_resources ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html#google_cloud_asset_v1_services_asset_service_AssetServiceClient_search_all_resources) ( 
 request = { 
 "scope" : scope , 
@@ -1950,7 +1950,7 @@ require "google/cloud/asset"
 # page_size = 'SIZE_OF_EACH_RESULT_PAGE' 
 # page_token = 'TOKEN_PRODUCED_BY_THE_PRECEDING_CALL' 
 # order_by = 'FIELDS_TO_SORT_THE RESULTS' 
-asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
+asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
 
 response = asset_service . search_all_resources ( 
 scope : scope , 

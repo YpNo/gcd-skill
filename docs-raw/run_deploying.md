@@ -1,7 +1,7 @@
 # Deploy container images to Cloud Run services
 
 Source: https://berlin.devsitetest.how/run/docs/deploying
-Last updated: 2026-11-18
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -706,6 +706,9 @@ Cloud Run is available in the following regions:
 #### Subject to [Tier 1 pricing](https://berlin.devsitetest.how/run/pricing#tables)
 
 
+- `africa-south1` (Johannesburg) 
+
+
 - `asia-east1` (Taiwan) 
 
 
@@ -786,9 +789,6 @@ Cloud Run is available in the following regions:
 [Low CO 2 ](https://berlin.devsitetest.how/sustainability/region-carbon#region-picker)
 
 #### Subject to [Tier 2 pricing](https://berlin.devsitetest.how/run/pricing#tables)
-
-
-- `africa-south1` (Johannesburg) 
 
 
 - `asia-east2` (Hong Kong) 
@@ -1178,6 +1178,9 @@ Cloud Run is available in the following regions:
 #### Subject to [Tier 1 pricing](https://berlin.devsitetest.how/run/pricing#tables)
 
 
+- `africa-south1` (Johannesburg) 
+
+
 - `asia-east1` (Taiwan) 
 
 
@@ -1258,9 +1261,6 @@ Cloud Run is available in the following regions:
 [Low CO 2 ](https://berlin.devsitetest.how/sustainability/region-carbon#region-picker)
 
 #### Subject to [Tier 2 pricing](https://berlin.devsitetest.how/run/pricing#tables)
-
-
-- `africa-south1` (Johannesburg) 
 
 
 - `asia-east2` (Hong Kong) 

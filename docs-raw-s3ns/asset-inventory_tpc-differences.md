@@ -1,7 +1,7 @@
 # Cloud Asset Inventory in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/asset-inventory/docs/tpc-differences
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 

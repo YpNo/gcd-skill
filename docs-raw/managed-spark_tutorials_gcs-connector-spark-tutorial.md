@@ -1,7 +1,7 @@
 # Use the Cloud Storage connector with Apache Spark
 
 Source: https://berlin.devsitetest.how/managed-spark/docs/tutorials/gcs-connector-spark-tutorial
-Last updated: 2026-11-10
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/managed-spark/docs/tpc-differences) for more details.
 
@@ -299,7 +299,8 @@ roles](/iam/docs/granting-changing-revoking-access).
 
 
 
-[Verify that billing is enabled for your Google Cloud Dedicated project](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project).
+Verify that
+[billing is enabled](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project) for your Google Cloud Dedicated project.
 
 
 

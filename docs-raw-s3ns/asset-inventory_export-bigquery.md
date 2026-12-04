@@ -1,7 +1,7 @@
 # Export asset metadata to BigQuery
 
 Source: https://documentation.s3ns.fr/asset-inventory/docs/export-bigquery
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 
@@ -3397,16 +3397,16 @@ variable to `s3nsapis.fr`.
 
 
 ```
-from google.cloud import [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest)
+from google.cloud import asset_v1 
 
 # TODO project_id = 'Your Google Cloud Project ID' 
 # TODO dataset = 'Your BigQuery dataset path' 
 # TODO table = 'Your BigQuery table name' 
 # TODO content_type ="Content type to export" 
 
-client = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = asset_v1 . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 parent = f "projects/ { project_id } " 
-output_config = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ OutputConfig ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
+output_config = asset_v1 . [ OutputConfig ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
 output_config . bigquery_destination . dataset = dataset 
 output_config . bigquery_destination . table = table 
 output_config . bigquery_destination . force = True 

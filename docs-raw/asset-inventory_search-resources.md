@@ -1,7 +1,7 @@
 # Search for resources
 
 Source: https://berlin.devsitetest.how/asset-inventory/docs/search-resources
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 
@@ -1821,7 +1821,7 @@ variable to `apis-berlin-build0.goog`.
 
 
 ```
-from google.cloud import [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest)
+from google.cloud import asset_v1 
 
 # TODO scope = 'Scope of the search' 
 # TODO query = 'Query statement' 
@@ -1829,7 +1829,7 @@ from google.cloud import [ asset_v1 ](https://berlin.devsitetest.how/python/docs
 # TODO page_size = Size of each result page 
 # TODO order_by = 'Fields to sort the results' 
 
-client = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = asset_v1 . [ AssetServiceClient ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 response = client . [ search_all_resources ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html#google_cloud_asset_v1_services_asset_service_AssetServiceClient_search_all_resources) ( 
 request = { 
 "scope" : scope , 
@@ -1950,7 +1950,7 @@ require "google/cloud/asset"
 # page_size = 'SIZE_OF_EACH_RESULT_PAGE' 
 # page_token = 'TOKEN_PRODUCED_BY_THE_PRECEDING_CALL' 
 # order_by = 'FIELDS_TO_SORT_THE RESULTS' 
-asset_service = Google :: Cloud :: [ Asset ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset.html) . [ asset_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
+asset_service = Google :: Cloud :: [ Asset ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html) . [ asset_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
 
 response = asset_service . search_all_resources ( 
 scope : scope , 

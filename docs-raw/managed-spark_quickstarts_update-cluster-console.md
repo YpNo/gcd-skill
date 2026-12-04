@@ -1,7 +1,7 @@
 # Quickstart: Create a cluster by using the Google Cloud Dedicated console
 
 Source: https://berlin.devsitetest.how/managed-spark/docs/quickstarts/update-cluster-console
-Last updated: 2026-11-24
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/managed-spark/docs/tpc-differences) for more details.
 
@@ -243,7 +243,8 @@ you have the permissions required to complete this guide](#required_roles).
 
 
 
-[Verify that billing is enabled for your Google Cloud Dedicated project](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project).
+Verify that
+[billing is enabled](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project) for your Google Cloud Dedicated project.
 
 
 

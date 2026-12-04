@@ -10,7 +10,7 @@ All products share these platform-wide constraints:
 - **No Cloud Shell:** Install `gcloud` and CLI tools locally or on a sovereign cloud VM.
 
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:START -->
-> **Auto-synced coverage:** 41 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-03`.
+> **Auto-synced coverage:** 41 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-04`.
 
 <details>
 <summary>Tracked <code>tpc-differences</code> inventory (41 guides)</summary>
@@ -18,46 +18,46 @@ All products share these platform-wide constraints:
 | Product | S3NS SecNumCloud 3.2 | Differences File | Last Updated | Digest |
 |---|---|---|---|---|
 | Access Context Manager | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-01 | `74571076b2` |
-| Agent Platform (Gemini Enterprise Agent Platform) | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-01 | `9cf6ccf3df` |
-| Artifact Registry | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-01 | `881c6a448e` |
-| BigQuery | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-01 | `40eb9066e7` |
-| Bigtable | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-01 | `8399e6dd61` |
-| Cloud Armor | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-01 | `82802e7d6b` |
-| Cloud Asset Inventory | — | `asset-inventory_tpc-differences.md` | 2026-12-01 | `8b17425588` |
-| Cloud Billing | — | `billing_tpc-differences.md` | 2026-12-01 | `c908f78403` |
-| Cloud Build | — | `build_tpc-differences.md` | 2026-12-01 | `e394f41ba4` |
+| Agent Platform (Gemini Enterprise Agent Platform) | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-04 | `9cf6ccf3df` |
+| Artifact Registry | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-03 | `881c6a448e` |
+| BigQuery | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-03 | `40eb9066e7` |
+| Bigtable | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-03 | `8399e6dd61` |
+| Cloud Armor | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-03 | `82802e7d6b` |
+| Cloud Asset Inventory | — | `asset-inventory_tpc-differences.md` | 2026-12-03 | `8b17425588` |
+| Cloud Billing | — | `billing_tpc-differences.md` | 2026-12-03 | `c908f78403` |
+| Cloud Build | — | `build_tpc-differences.md` | 2026-12-03 | `e394f41ba4` |
 | Cloud DNS | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-01 | `fbb94d9e80` |
-| Cloud Interconnect | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-11-10 | `e8eefa543b` |
-| Cloud KMS | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-11-18 | `407d108d82` |
-| Cloud Load Balancing | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-11-10 | `0b3869431a` |
+| Cloud Interconnect | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-12-02 | `e8eefa543b` |
+| Cloud KMS | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-12-02 | `407d108d82` |
+| Cloud Load Balancing | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-12-02 | `0b3869431a` |
 | Cloud Logging | Qualifié SecNumCloud 3.2 | `logging_tpc-differences.md` | 2026-12-03 | `3c7ede3f89` |
 | Cloud Monitoring | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-12-03 | `64c4c68e30` |
-| Cloud NAT | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-11-10 | `355f0cd2d2` |
+| Cloud NAT | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-12-02 | `355f0cd2d2` |
 | Cloud NGFW | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-01 | `b038ad3e50` |
 | Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-01 | `8ab8f5aa35` |
-| Cloud Router | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-11-10 | `539f8b73c2` |
-| Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-11-18 | `a9f3e4b762` |
+| Cloud Router | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-02 | `539f8b73c2` |
+| Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-12-02 | `a9f3e4b762` |
 | Cloud SQL | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-02 | `7ceca2ae72` |
-| Cloud Storage | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-11-17 | `f5a3d260b4` |
-| Cloud VPN | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-11-10 | `09d1827aa5` |
-| Compute Engine | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-01 | `ce63190ccb` |
-| Container-Optimized OS | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-01 | `e4ae3ed663` |
+| Cloud Storage | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-02 | `f5a3d260b4` |
+| Cloud VPN | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-02 | `09d1827aa5` |
+| Compute Engine | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-03 | `ce63190ccb` |
+| Container-Optimized OS | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-03 | `e4ae3ed663` |
 | Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-01 | `63ca06de02` |
-| Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-11-19 | `d79a61c00c` |
+| Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-02 | `d79a61c00c` |
 | IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-01 | `b8139f9fcd` |
-| Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-01 | `8b00656c51` |
-| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-11-24 | `4fd95170bf` |
-| Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-11-10 | `2dbc42433d` |
-| Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-11-10 | `4208565439` |
-| Pub/Sub | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-11-10 | `d649238759` |
-| Resource Manager | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-11-10 | `4ae45cb244` |
-| Secret Manager | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-11-10 | `40aa632c10` |
-| Service Usage | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-11-10 | `c466abb91d` |
-| Spanner | — | `spanner_tpc-differences.md` | 2026-11-12 | `ce5a61820a` |
-| Storage Transfer Service | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-11-26 | `80ee70db02` |
+| Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-03 | `8b00656c51` |
+| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-02 | `4fd95170bf` |
+| Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-02 | `2dbc42433d` |
+| Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-02 | `4208565439` |
+| Pub/Sub | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-02 | `d649238759` |
+| Resource Manager | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-12-02 | `4ae45cb244` |
+| Secret Manager | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-12-02 | `40aa632c10` |
+| Service Usage | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-02 | `c466abb91d` |
+| Spanner | — | `spanner_tpc-differences.md` | 2026-12-02 | `ce5a61820a` |
+| Storage Transfer Service | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-02 | `80ee70db02` |
 | Terraform | — | `terraform_tpc-differences.md` | 2026-12-01 | `bcb0fd2998` |
-| VPC | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-11-10 | `06a8de4766` |
-| VPC Service Controls | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-11-10 | `1f38179c73` |
+| VPC | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-02 | `06a8de4766` |
+| VPC Service Controls | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-12-02 | `1f38179c73` |
 
 </details>
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:END -->

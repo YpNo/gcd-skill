@@ -1,7 +1,7 @@
 # Create transfers
 
 Source: https://berlin.devsitetest.how/storage-transfer/docs/create-transfers
-Last updated: 2026-11-26
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/storage-transfer/docs/overview/tpc-differences) for more details.
 

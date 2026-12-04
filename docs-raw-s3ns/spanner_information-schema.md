@@ -1,7 +1,7 @@
 # Information schema for GoogleSQL-dialect databases
 
 Source: https://documentation.s3ns.fr/spanner/docs/information-schema
-Last updated: 2026-11-16
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 

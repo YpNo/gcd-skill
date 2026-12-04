@@ -1,7 +1,7 @@
 # Lexical structure and syntax in GoogleSQL
 
 Source: https://documentation.s3ns.fr/spanner/docs/reference/standard-sql/lexical
-Last updated: 2026-11-12
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -737,10 +737,10 @@ TIMESTAMP '2014-09-27 12:30:00.45-08'
 
 
 If this suffix is absent, the default time zone,
-America/Los_Angeles, is used.
+which is America/Los_Angeles unless you set a different time zone for the database, is used.
 
 For example, the following timestamp represents 12:30 p.m. on September 27,
-2014 in the default time zone, America/Los_Angeles:
+2014 in the default time zone, which is America/Los_Angeles unless you set a different time zone for the database:
 
 
 ```

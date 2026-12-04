@@ -1,7 +1,7 @@
 # Supported services
 
 Source: https://documentation.s3ns.fr/assured-workloads/access-transparency/docs/supported-services
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/assured-workloads/access-transparency/docs/tpc-differences) for more details.
 
@@ -1996,7 +1996,7 @@ None
 | 
 
 
-[Gemini Enterprise for Customer Experience](/customer-engagement-ai)
+[Gemini for customer experience](/customer-engagement-ai)
 | 
 
 

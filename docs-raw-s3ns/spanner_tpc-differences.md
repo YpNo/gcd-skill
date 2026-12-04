@@ -1,7 +1,7 @@
 # Spanner in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/spanner/docs/tpc-differences
-Last updated: 2026-11-12
+Last updated: 2026-12-02
 
 - 
 

@@ -1,7 +1,7 @@
 # Estimate and control costs
 
 Source: https://documentation.s3ns.fr/bigquery/docs/controlling-costs
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -1001,7 +1001,7 @@ job_config = job_config ,
 ) # Make an API request. 
 
 # A dry run query completes immediately. 
-print ( "This query will process {} bytes." . format ( [ query_job ](https://documentation.s3ns.fr/python/docs/reference/bigquery/latest/google.cloud.bigquery.dbapi.Cursor.html#google_cloud_bigquery_dbapi_Cursor_query_job) . total_bytes_processed )) 
+print ( "This query will process {} bytes." . [ format ](https://documentation.s3ns.fr/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( [ query_job ](https://documentation.s3ns.fr/python/docs/reference/bigquery/latest/google.cloud.bigquery.dbapi.Cursor.html#google_cloud_bigquery_dbapi_Cursor_query_job) . total_bytes_processed )) 
 ```
 
 

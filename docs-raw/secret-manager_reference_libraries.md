@@ -1,7 +1,7 @@
 # Secret Manager client libraries
 
 Source: https://berlin.devsitetest.how/secret-manager/docs/reference/libraries
-Last updated: 2026-11-25
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/secret-manager/docs/tpc-differences) for more details.
 
@@ -445,7 +445,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-secretmanager" % "2.102.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-secretmanager" % "2.103.0" 
 ```
 
 
