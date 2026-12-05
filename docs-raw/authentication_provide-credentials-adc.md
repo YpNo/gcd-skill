@@ -156,6 +156,8 @@ Guides
 
 
 
+
+
 How you set up Application Default Credentials (ADC) for use by Cloud Client Libraries,
 Google API Client Libraries, and the REST and RPC APIs depends on the environment
 where your code is running.

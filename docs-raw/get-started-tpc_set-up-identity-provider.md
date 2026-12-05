@@ -81,6 +81,8 @@ Get started
 
 
 
+
+
 An important first step in setting up Google Cloud Dedicated in Germany is
 setting up an identity provider (IdP), so that members of your organization can
 sign in to Google Cloud Dedicated, and be authorized

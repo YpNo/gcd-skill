@@ -122,6 +122,8 @@ Guides
 
 
 
+
+
 BigQuery is a fully managed, serverless data warehouse that enables scalable analysis over petabytes of data. BigQuery provides features such as built-in machine learning, geospatial analysis, and business intelligence.
 This page describes the differences between the
 Cloud de Confiance and Google Cloud versions of BigQuery.

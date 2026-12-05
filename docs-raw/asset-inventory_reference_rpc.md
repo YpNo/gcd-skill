@@ -140,6 +140,8 @@ Reference
 
 
 
+
+
 The Cloud Asset API manages the history and inventory of Google Cloud Dedicated resources.
 
 

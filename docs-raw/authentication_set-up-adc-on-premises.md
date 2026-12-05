@@ -156,6 +156,8 @@ Guides
 
 
 
+
+
 If you are running your application outside of Google Cloud Dedicated, you need to
 provide credentials that are recognized by Google Cloud Dedicated to
 use Google Cloud Dedicated services.

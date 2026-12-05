@@ -99,6 +99,8 @@ Get started
 
 
 
+
+
 Before you can interact with Google Cloud Dedicated in Germany APIs and services, you need to prove
 that you are who you say you are. This process of proving your identity is known
 as authentication.

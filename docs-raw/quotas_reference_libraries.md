@@ -1,7 +1,7 @@
 # Cloud Quotas client libraries
 
 Source: https://berlin.devsitetest.how/docs/quotas/reference/libraries
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -102,6 +102,8 @@ Reference
 
 
 # Cloud Quotas client libraries 
+
+
 
 
 
@@ -408,7 +410,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-cloudquotas" % "0.70.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-cloudquotas" % "0.71.0" 
 ```
 
 

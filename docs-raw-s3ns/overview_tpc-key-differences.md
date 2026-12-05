@@ -1,7 +1,7 @@
 # Key differences between Cloud de Confiance and Google Cloud
 
 Source: https://documentation.s3ns.fr/docs/overview/tpc-key-differences
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # Key differences between Cloud de Confiance and Google Cloud 
+
+
 
 
 

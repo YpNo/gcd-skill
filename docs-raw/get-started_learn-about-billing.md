@@ -131,6 +131,8 @@ Get started
 
 
 
+
+
 Cloud Billing is a collection of services and tools that helps you track,
 understand, pay for, and optimize your costs on Google Cloud Dedicated in Germany and
 Google Maps Platform.

@@ -1,7 +1,7 @@
 # Add a secret version
 
 Source: https://documentation.s3ns.fr/secret-manager/docs/add-secret-version
-Last updated: 2026-12-02
+Last updated: 2026-12-05
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/secret-manager/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # Add a secret version 
+
+
 
 
 
@@ -988,7 +990,7 @@ client , err := secretmanager . [ NewClient ](https://documentation.s3ns.fr/go/d
 if err != nil { 
 return fmt . Errorf ( "failed to create secretmanager client: %w" , err ) 
 } 
-defer client . [ Close ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/secretmanager/latest/apiv1.html#cloud_google_com_go_secretmanager_apiv1_Client_Close) () 
+defer client . Close () 
 
 // Build the request. 
 req := & secretmanagerpb . AddSecretVersionRequest { 

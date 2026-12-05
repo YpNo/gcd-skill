@@ -139,6 +139,8 @@ Reference
 
 
 
+
+
 This page shows how to get started with the Cloud Client Libraries for the
 Cloud Asset Inventory API. Client libraries make it easier to access
 Google Cloud Dedicated in Germany APIs from a supported language. Although you can use

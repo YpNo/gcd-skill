@@ -137,6 +137,8 @@ Guides
 
 
 
+
+
 Best practices for provisioning Google Cloud Dedicated resources with Terraform, are
 integrated into the [Cloud Foundation Toolkit](/foundation-toolkit) modules that
 Google maintains. This document reiterates some of these best practices.

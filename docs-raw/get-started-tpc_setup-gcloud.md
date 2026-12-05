@@ -85,6 +85,8 @@ Get started
 
 
 
+
+
 This guide provides instructions for setting up the Google Cloud CLI
 (gcloud CLI) for use with
 Google Cloud Dedicated. The gcloud CLI

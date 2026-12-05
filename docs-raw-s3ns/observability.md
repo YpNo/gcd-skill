@@ -1,7 +1,7 @@
 # Observability and monitoring
 
 Source: https://documentation.s3ns.fr/docs/observability
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -54,6 +54,8 @@ Documentation
 Observability
 
 ](https://documentation.s3ns.fr/docs/observability)
+
+
 
 
 

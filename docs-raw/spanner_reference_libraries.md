@@ -1,7 +1,7 @@
 # Spanner client libraries
 
 Source: https://berlin.devsitetest.how/spanner/docs/reference/libraries
-Last updated: 2026-12-02
+Last updated: 2026-12-05
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Reference
 
 
 # Spanner client libraries 
+
+
 
 
 
@@ -1572,7 +1574,7 @@ require "google/cloud/spanner"
 project_id = "YOUR_PROJECT_ID" 
 
 # Instantiates a client 
-spanner = Google :: Cloud :: [ Spanner ](https://berlin.devsitetest.how/ruby/docs/reference/activerecord-spanner-adapter/latest/Google-Cloud-Spanner.html) . new project : project_id 
+spanner = Google :: Cloud :: [ Spanner ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-spanner-admin-instance-v1/latest/Google-Cloud-Spanner.html) . new project : project_id 
 
 # Your Cloud Spanner instance ID 
 instance_id = "my-instance" 

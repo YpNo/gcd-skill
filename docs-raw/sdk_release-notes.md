@@ -1,7 +1,7 @@
 # Google Cloud CLI - Release Notes
 
 Source: https://berlin.devsitetest.how/sdk/docs/release-notes
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/sdk/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Resources
 
 
 # Google Cloud CLI - Release Notes 
+
+
 
 
 

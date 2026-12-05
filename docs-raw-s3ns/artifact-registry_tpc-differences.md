@@ -122,6 +122,8 @@ Guides
 
 
 
+
+
 Artifact Registry lets you centrally store artifacts and build
 dependencies as part of an integrated Cloud de Confiance by S3NS experience.
 This page describes the differences between the

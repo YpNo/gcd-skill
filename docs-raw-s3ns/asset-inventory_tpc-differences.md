@@ -122,6 +122,8 @@ Guides
 
 
 
+
+
 Cloud Asset Inventory is a global metadata inventory service that lets you view, search,
 export, monitor, and analyze your Cloud de Confiance by S3NS
 asset metadata. It can be used for tasks such as discovering, managing, and

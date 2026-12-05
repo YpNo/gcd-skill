@@ -81,6 +81,8 @@ Get started
 
 
 
+
+
 The following are some suggestions for first quickstarts (basic tutorials) and
 tutorials to follow when getting started with
 Google Cloud Dedicated in Germany. Or go exploring!

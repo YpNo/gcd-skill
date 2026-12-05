@@ -1,7 +1,7 @@
 # Application hosting
 
 Source: https://documentation.s3ns.fr/docs/application-hosting
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -54,6 +54,8 @@ Documentation
 Application hosting
 
 ](https://documentation.s3ns.fr/docs/application-hosting)
+
+
 
 
 

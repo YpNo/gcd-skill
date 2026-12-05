@@ -137,6 +137,8 @@ Guides
 
 
 
+
+
 You can retrieve up to 35 days of create, update, and delete history for your
 assets in Google Cloud Dedicated in Germany projects or organizations. Assets that haven't changed in
 the past 35 days report their latest status.

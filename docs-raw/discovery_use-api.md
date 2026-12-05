@@ -97,6 +97,8 @@ Google APIs Discovery Service
 
 
 
+
+
 This document is intended for developers who want to write client libraries, IDE plugins, and
 other tools for interacting with Google APIs. The Google APIs Discovery Service allows you to do all of the
 above by exposing machine readable metadata about other Google APIs through a simple API. This

@@ -1,7 +1,7 @@
 # Compare global and regional service
 
 Source: https://berlin.devsitetest.how/secret-manager/docs/secret-manager-secrets-comparison
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/secret-manager/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # Compare global and regional service 
+
+
 
 
 

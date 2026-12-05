@@ -117,6 +117,8 @@ Gemini Enterprise Agent Platform
 
 
 
+
+
 Gemini Enterprise Agent Platform is a platform that supports the machine learning lifecycle by providing
 tools to discover, manage, and deploy open models from Model Garden.
 

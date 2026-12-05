@@ -143,6 +143,8 @@ Gen 3 Guides
 
 
 
+
+
 This page explains how scheduling and DAG triggering works in Airflow, how to
 define a schedule for a DAG, and how to trigger a DAG manually or pause it.
 

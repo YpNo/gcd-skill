@@ -98,6 +98,8 @@ Get started
 
 
 
+
+
 If you or your company uses a local networking configuration that denies access
 to particular URLs, such as a firewall or proxy server, you might encounter
 errors when accessing or using Google Cloud Dedicated in Germany. This document lists the domains and

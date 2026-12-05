@@ -1,7 +1,7 @@
 # Choosing the Right Dialect for Your Spanner Database
 
 Source: https://berlin.devsitetest.how/spanner/docs/choose-googlesql-or-postgres
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # Choosing the Right Dialect for Your Spanner Database 
+
+
 
 
 

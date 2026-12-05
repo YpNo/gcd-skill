@@ -1,7 +1,7 @@
 # Open-source software (OSS)-based monitoring
 
 Source: https://documentation.s3ns.fr/docs/gcd-solutions/sovereign-monitoring
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # Open-source software (OSS)-based monitoring 
+
+
 
 
 

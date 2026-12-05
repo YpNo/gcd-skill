@@ -140,6 +140,8 @@ Reference
 
 
 
+
+
 Manages identity and access control for Cloud de Confiance Platform resources, including the creation of service accounts, which you can use to authenticate to Cloud de Confiance and make API calls.
 
 

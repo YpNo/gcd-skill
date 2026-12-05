@@ -1,7 +1,7 @@
 # Secret Manager overview
 
 Source: https://berlin.devsitetest.how/secret-manager/docs/overview
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 
@@ -107,6 +107,8 @@ Guides
 
 
 # Secret Manager overview 
+
+
 
 
 

@@ -144,6 +144,8 @@ Gen 3 Guides
 
 
 
+
+
 This page explains how to create a Managed Airflow environment.
 
 - For more information about environments, see [Environment architecture](/composer/docs/composer-3/environment-architecture).

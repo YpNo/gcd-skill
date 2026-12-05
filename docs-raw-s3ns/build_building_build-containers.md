@@ -136,6 +136,8 @@ Guides
 
 
 
+
+
 This page describes how to configure Cloud Build to build and store
 Docker images. If you're new to Cloud Build, read the
 [quickstarts](/build/docs/quickstarts) and the [build configuration

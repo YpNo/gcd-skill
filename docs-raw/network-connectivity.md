@@ -150,6 +150,8 @@ Guides
 
 
 
+
+
 Network Connectivity is Google's suite of products that provide
 enterprise connectivity from your on-premises network or from another cloud
 provider to your Virtual Private Cloud (VPC) network. NCC also

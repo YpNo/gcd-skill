@@ -137,6 +137,8 @@ Guides
 
 
 
+
+
 In this tutorial, you learn how to get started with Terraform by using Terraform
 to create a basic web server on Compute Engine.
 

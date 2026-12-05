@@ -97,6 +97,8 @@ Google APIs Discovery Service
 
 
 
+
+
 Discovery documents are available for specific versions of most APIs. Each API's Discovery Document describes the surface of the API, how to access the API and how API requests and responses are structured. The information provided by the discovery document includes API-level properties such as an API description, resource schemas, authentication scopes, and methods.
 
 

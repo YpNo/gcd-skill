@@ -1,7 +1,7 @@
 # Cloud Quotas audit logging
 
 Source: https://berlin.devsitetest.how/docs/quotas/audit-logging
-Last updated: 2026-12-01
+Last updated: 2026-12-04
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -117,6 +117,8 @@ Guides
 
 
 
+
+
 Cloud Audit Logs for Cloud Quotas let you track administrative and
 data-access operations on your resources to help you monitor access and
 configuration changes. You can query these logs in the Logs Explorer and
@@ -192,6 +194,7 @@ Methods |
 `google.api.cloudquotas.v1.CloudQuotas.GetQuotaPreference`
 `google.api.cloudquotas.v1.CloudQuotas.ListQuotaInfos`
 `google.api.cloudquotas.v1.CloudQuotas.ListQuotaPreferences`
+`google.api.cloudquotas.v1.QuotaAdjusterSettingsManager.GetQuotaAdjusterSettings`
 `google.api.cloudquotas.v1beta.CloudQuotas.GetQuotaInfo`
 `google.api.cloudquotas.v1beta.CloudQuotas.GetQuotaPreference`
 `google.api.cloudquotas.v1beta.CloudQuotas.ListQuotaInfos`
@@ -204,6 +207,7 @@ Methods |
 `ADMIN_WRITE` | 
 `google.api.cloudquotas.v1.CloudQuotas.CreateQuotaPreference`
 `google.api.cloudquotas.v1.CloudQuotas.UpdateQuotaPreference`
+`google.api.cloudquotas.v1.QuotaAdjusterSettingsManager.UpdateQuotaAdjusterSettings`
 `google.api.cloudquotas.v1beta.CloudQuotas.CreateQuotaPreference`
 `google.api.cloudquotas.v1beta.CloudQuotas.UpdateQuotaPreference`
 `google.api.cloudquotas.v1beta.QuotaAdjusterSettingsManager.UpdateQuotaAdjusterSettings` | 
@@ -340,6 +344,51 @@ No.
 
 
 - **Filter for this method**: `protoPayload.methodName="google.api.cloudquotas.v1.CloudQuotas.UpdateQuotaPreference"`
+
+### `google.api.cloudquotas.v1.QuotaAdjusterSettingsManager`
+
+The following audit logs are associated with methods belonging to
+`google.api.cloudquotas.v1.QuotaAdjusterSettingsManager`.
+
+#### `GetQuotaAdjusterSettings`
+
+
+- **Method**: `google.api.cloudquotas.v1.QuotaAdjusterSettingsManager.GetQuotaAdjusterSettings`
+
+
+- **Audit log type**: [Data access](/logging/docs/audit#data-access)
+
+
+- **Permissions**: 
+
+- `cloudquotas.quotas.get - ADMIN_READ`
+
+
+- **Method is a long-running or streaming operation**:
+No.
+
+
+- **Filter for this method**: `protoPayload.methodName="google.api.cloudquotas.v1.QuotaAdjusterSettingsManager.GetQuotaAdjusterSettings"`
+
+#### `UpdateQuotaAdjusterSettings`
+
+
+- **Method**: `google.api.cloudquotas.v1.QuotaAdjusterSettingsManager.UpdateQuotaAdjusterSettings`
+
+
+- **Audit log type**: [Admin activity](/logging/docs/audit#admin-activity)
+
+
+- **Permissions**: 
+
+- `cloudquotas.quotas.update - ADMIN_WRITE`
+
+
+- **Method is a long-running or streaming operation**:
+No.
+
+
+- **Filter for this method**: `protoPayload.methodName="google.api.cloudquotas.v1.QuotaAdjusterSettingsManager.UpdateQuotaAdjusterSettings"`
 
 ### `google.api.cloudquotas.v1beta.CloudQuotas`
 

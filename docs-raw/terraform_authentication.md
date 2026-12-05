@@ -137,6 +137,8 @@ Reference
 
 
 
+
+
 This document describes how to authenticate to Google Cloud Dedicated in Germany when using
 Terraform.
 

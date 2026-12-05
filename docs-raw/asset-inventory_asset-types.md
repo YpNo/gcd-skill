@@ -137,6 +137,8 @@ Reference
 
 
 
+
+
 This document lists the supported asset types in Cloud Asset Inventory. These
 include [resource types](#resource-types) and
 [policy types](#policy-types).

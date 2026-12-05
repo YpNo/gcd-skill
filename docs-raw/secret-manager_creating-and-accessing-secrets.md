@@ -1,7 +1,7 @@
 # Create a secret
 
 Source: https://berlin.devsitetest.how/secret-manager/docs/creating-and-accessing-secrets
-Last updated: 2026-12-02
+Last updated: 2026-12-05
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/secret-manager/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # Create a secret 
+
+
 
 
 
@@ -1108,7 +1110,7 @@ client , err := secretmanager . [ NewClient ](https://berlin.devsitetest.how/go/
 if err != nil { 
 return fmt . Errorf ( "failed to create secretmanager client: %w" , err ) 
 } 
-defer client . [ Close ](https://berlin.devsitetest.how/go/docs/reference/cloud.google.com/go/secretmanager/latest/apiv1.html#cloud_google_com_go_secretmanager_apiv1_Client_Close) () 
+defer client . Close () 
 
 // Build the request. 
 req := & secretmanagerpb . CreateSecretRequest { 

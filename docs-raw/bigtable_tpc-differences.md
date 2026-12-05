@@ -122,6 +122,8 @@ Guides
 
 
 
+
+
 Bigtable is a fully managed, NoSQL wide-column database service
 for large analytical and operational workloads. It offers high throughput and
 low latency for massive datasets.

@@ -142,6 +142,8 @@ Models
 
 
 
+
+
 Gemini Enterprise Agent Platform offers multiple ways to serve open large language models,
 including Llama, DeepSeek, Mistral, and Qwen, in Cloud de Confiance by S3NS. This document
 provides an overview of Gemini Enterprise Agent Platform offerings for open model serving and

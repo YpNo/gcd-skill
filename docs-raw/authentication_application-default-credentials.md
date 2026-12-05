@@ -156,6 +156,8 @@ Guides
 
 
 
+
+
 This page describes the locations where Application Default Credentials (ADC)
 looks for credentials. Understanding how ADC works can help you understand which
 credentials ADC is using, and how it's finding them.

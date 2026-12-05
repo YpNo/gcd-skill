@@ -1,7 +1,7 @@
 # Store Terraform state in a Cloud Storage bucket
 
 Source: https://documentation.s3ns.fr/docs/terraform/resource-management/store-state
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -27,6 +27,8 @@ Guides
 
 
 # Store Terraform state in a Cloud Storage bucket 
+
+
 
 
 

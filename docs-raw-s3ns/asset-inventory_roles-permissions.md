@@ -137,6 +137,8 @@ Guides
 
 
 
+
+
 Cloud Asset Inventory uses [Identity and Access Management](/iam/docs) (IAM) for access
 control. Every Cloud Asset Inventory API method requires the caller to have the necessary
 permissions.

@@ -1,7 +1,7 @@
 # Quickstart: Grant roles in the Cloud de Confiance console
 
 Source: https://documentation.s3ns.fr/iam/docs/grant-role-console
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -109,6 +109,8 @@ IAM
 Guides
 
 ](https://documentation.s3ns.fr/iam/docs/overview)
+
+
 
 
 

@@ -137,6 +137,8 @@ Guides
 
 
 
+
+
 This page describes the steps to install Terraform for
 Google Cloud Dedicated in [Cloud Shell](/shell/docs) and in a local shell.
 Cloud Shell is an interactive shell environment for Google Cloud Dedicated

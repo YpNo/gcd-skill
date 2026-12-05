@@ -140,6 +140,8 @@ Reference
 
 
 
+
+
 Cloud Spanner is a managed, mission-critical, globally consistent and scalable relational database service.
 
 

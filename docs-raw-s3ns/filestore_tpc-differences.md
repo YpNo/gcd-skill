@@ -1,7 +1,7 @@
 # Filestore in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/filestore/docs/tpc-differences
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -107,6 +107,8 @@ Guides
 
 
 # Filestore in Cloud de Confiance versus Google Cloud 
+
+
 
 
 

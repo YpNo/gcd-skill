@@ -137,6 +137,8 @@ Guides
 
 
 
+
+
 This document shows you how to export an asset snapshot from your organization,
 folder, or project to a [BigQuery](/bigquery/what-is-bigquery) table,
 and then [run data analysis on your inventory](#additional-examples).

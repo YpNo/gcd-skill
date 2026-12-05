@@ -97,6 +97,8 @@ Get started
 
 
 
+
+
 Google Cloud Dedicated in Germany provides a wide range of interfaces and tools to help you be more
 productive. Whether you prefer a point-and-click graphical interface, a
 cloud-hosted development environment, or an AI-assisted command-line,

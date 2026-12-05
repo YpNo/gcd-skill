@@ -145,6 +145,8 @@ Resources
 
 
 
+
+
 These release notes apply to the Managed Service for Apache Airflow service. Announcements
 and information about new or updated features, bug fixes and deprecated
 functionality is published on this page.

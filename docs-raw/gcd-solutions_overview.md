@@ -81,6 +81,8 @@ Get started
 
 
 
+
+
 To help you understand how you can build and run workloads that use the
 sovereign capabilities of Google Cloud Dedicated, we
 provide reference architecture guides for a selection of common business

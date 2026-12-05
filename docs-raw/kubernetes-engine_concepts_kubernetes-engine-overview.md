@@ -1,7 +1,7 @@
 # GKE overview
 
 Source: https://berlin.devsitetest.how/kubernetes-engine/docs/concepts/kubernetes-engine-overview
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 - 
 
@@ -130,6 +130,8 @@ Guides
 
 
 
+
+
 [
 
 Autopilot
@@ -176,8 +178,8 @@ You can start exploring GKE in minutes.
 
 [Get started in Google Cloud Dedicated console](https://console.cloud.berlin-build0.goog/kubernetes/overview/get-started)
 
-- Try the [quickstart](/kubernetes-engine/docs/deploy-app-cluster) to deploy a
-containerized web application.
+- Try the [quickstart](/kubernetes-engine/docs/quickstarts/create-cluster) to
+create a cluster and deploy a sample workload.
 
 - Read the
 [Autopilot overview](/kubernetes-engine/docs/concepts/autopilot-overview),
@@ -355,7 +357,7 @@ Standard clusters are unavailable in Google Cloud Dedicated.
 
 - [Start learning about GKE](/kubernetes-engine/docs/learn).
 
-- [Learn how to deploy a containerized application in GKE](/kubernetes-engine/docs/deploy-app-cluster).
+- [Create a cluster and deploy a workload in GKE](/kubernetes-engine/docs/quickstarts/create-cluster).
 
 - [Learn more about types of clusters](/kubernetes-engine/docs/concepts/types-of-clusters).
 

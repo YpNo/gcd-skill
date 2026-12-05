@@ -98,6 +98,8 @@ Google APIs Discovery Service
 
 
 
+
+
 You can use the Google APIs Discovery Service for building a variety of different tools to use with Google APIs.
 However, the primary purpose of the Discovery document is to allow Google to create client
 libraries in various programming languages. This document describes how you could go about

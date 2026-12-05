@@ -1,7 +1,7 @@
 # Storage Transfer Service in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/storage-transfer/docs/tpc-differences
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 
@@ -87,6 +87,8 @@ Storage Transfer Service
 
 
 # Storage Transfer Service in Google Cloud Dedicated versus Google Cloud 
+
+
 
 
 

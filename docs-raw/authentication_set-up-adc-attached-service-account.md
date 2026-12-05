@@ -156,6 +156,8 @@ Guides
 
 
 
+
+
 Some Google Cloud Dedicated services—such as Compute Engine, App Engine, and
 Cloud Run functions—support attaching a
 [user-managed service account](/iam/docs/service-account-types#user-created) to some types of resources.

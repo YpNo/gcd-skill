@@ -139,6 +139,8 @@ Guides
 
 
 
+
+
 You've deployed resources in Google Cloud Dedicated, and now need to manage your
 infrastructure as code (IaC) with Terraform. Google provides a tool that you
 can use to generate Terraform code for resources in a project, folder, or

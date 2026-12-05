@@ -137,6 +137,8 @@ Reference
 
 
 
+
+
 These asset names belong to the [asset types](/asset-inventory/docs/asset-types)
 supported by Cloud Asset Inventory. They use the
 [full resource name](/apis/design/resource_names#full_resource_name) format.

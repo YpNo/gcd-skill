@@ -122,6 +122,8 @@ Guides
 
 
 
+
+
 Cloud Asset Inventory is a global metadata inventory service that lets you view, search,
 export, monitor, and analyze your Google Cloud Dedicated in Germany
 asset metadata. It can be used for tasks such as discovering, managing, and

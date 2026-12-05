@@ -170,6 +170,8 @@ Resources
 
 
 
+
+
 The following table provides a summary of Container-Optimized OS releases available on
 Compute Engine:
 

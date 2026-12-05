@@ -96,6 +96,8 @@ Get started
 
 
 
+
+
 Learn how to configure a local development environment for
 Google Cloud Dedicated in Germany. This document covers the core tools required to
 build, test, and run applications with Google Cloud Dedicated services:

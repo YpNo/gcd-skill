@@ -1,7 +1,7 @@
 # Infrastructure as code
 
 Source: https://documentation.s3ns.fr/docs/iac
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -54,6 +54,8 @@ Documentation
 Infrastructure as code
 
 ](https://documentation.s3ns.fr/docs/iac)
+
+
 
 
 

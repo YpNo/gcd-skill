@@ -135,6 +135,8 @@ Guides
 
 
 
+
+
 # Create a machine learning model in BigQuery ML by using SQL
 
 

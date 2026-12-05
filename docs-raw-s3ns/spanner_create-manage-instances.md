@@ -1,7 +1,7 @@
 # Create and manage instances
 
 Source: https://documentation.s3ns.fr/spanner/docs/create-manage-instances
-Last updated: 2026-12-02
+Last updated: 2026-12-05
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # Create and manage instances 
+
+
 
 
 
@@ -1732,8 +1734,8 @@ import com.google.cloud.spanner.[SpannerOptions](https://documentation.s3ns.fr/j
 import com.google.cloud.spanner.admin.instance.v1.[InstanceAdminClient](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.admin.instance.v1.InstanceAdminClient.html) ; 
 import com.google.spanner.admin.instance.v1.[AutoscalingConfig](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.AutoscalingConfig.html) ; 
 import com.google.spanner.admin.instance.v1.[CreateInstanceRequest](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.CreateInstanceRequest.html) ; 
-import com.google.spanner.admin.instance.v1.[Instance](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html) ; 
-import com.google.spanner.admin.instance.v1.[Instance](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html).[Edition](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.Edition.html) ; 
+import com.google.spanner.admin.instance.v1.[Instance](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html) ; 
+import com.google.spanner.admin.instance.v1.[Instance](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html).[Edition](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.Edition.html) ; 
 import com.google.spanner.admin.instance.v1.[InstanceConfigName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.InstanceConfigName.html) ; 
 import com.google.spanner.admin.instance.v1.[ProjectName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.ProjectName.html) ; 
 import com.google.spanner.admin.instance.v1.[ReplicaSelection](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.ReplicaSelection.html) ; 
@@ -1782,8 +1784,8 @@ String displayName = "Descriptive name" ;
 [ AutoscalingConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.AutoscalingConfig.html) . AsymmetricAutoscalingOption . newBuilder () 
 . setReplicaSelection ( [ ReplicaSelection ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.ReplicaSelection.html) . newBuilder (). setLocation ( "asia-east1" ))) 
 . build (); 
-[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html) instance = 
-[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html) . newBuilder () 
+[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html) instance = 
+[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html) . newBuilder () 
 . setAutoscalingConfig ( autoscalingConfig ) 
 . setDisplayName ( displayName ) 
 . setConfig ( 
@@ -1795,7 +1797,7 @@ String displayName = "Descriptive name" ;
 System . out . printf ( "Creating instance %s.%n" , instanceId ); 
 try { 
 // Wait for the createInstance operation to finish. 
-[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html) instanceResult = instanceAdminClient . createInstanceAsync ( 
+[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html) instanceResult = instanceAdminClient . createInstanceAsync ( 
 [ CreateInstanceRequest ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.CreateInstanceRequest.html) . newBuilder () 
 . setParent ( [ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.ProjectName.html) . of ( projectId ). toString ()) 
 . [ setInstanceId ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.CreateInstanceRequest.Builder.html#com_google_spanner_admin_instance_v1_CreateInstanceRequest_Builder_setInstanceId_java_lang_String_) ( instanceId ) 
@@ -1882,8 +1884,8 @@ import com.google.cloud.spanner.[SpannerOptions](https://documentation.s3ns.fr/j
 import com.google.cloud.spanner.admin.instance.v1.[InstanceAdminClient](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.admin.instance.v1.InstanceAdminClient.html) ; 
 import com.google.spanner.admin.instance.v1.[AutoscalingConfig](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.AutoscalingConfig.html) ; 
 import com.google.spanner.admin.instance.v1.[CreateInstanceRequest](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.CreateInstanceRequest.html) ; 
-import com.google.spanner.admin.instance.v1.[Instance](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html) ; 
-import com.google.spanner.admin.instance.v1.[Instance](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html).[Edition](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.Edition.html) ; 
+import com.google.spanner.admin.instance.v1.[Instance](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html) ; 
+import com.google.spanner.admin.instance.v1.[Instance](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html).[Edition](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.Edition.html) ; 
 import com.google.spanner.admin.instance.v1.[InstanceConfigName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.InstanceConfigName.html) ; 
 import com.google.spanner.admin.instance.v1.[ProjectName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.ProjectName.html) ; 
 import com.google.spanner.admin.instance.v1.[ReplicaSelection](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.ReplicaSelection.html) ; 
@@ -1932,8 +1934,8 @@ String displayName = "Descriptive name" ;
 [ AutoscalingConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.AutoscalingConfig.html) . AsymmetricAutoscalingOption . newBuilder () 
 . setReplicaSelection ( [ ReplicaSelection ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.ReplicaSelection.html) . newBuilder (). setLocation ( "asia-east1" ))) 
 . build (); 
-[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html) instance = 
-[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html) . newBuilder () 
+[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html) instance = 
+[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html) . newBuilder () 
 . setAutoscalingConfig ( autoscalingConfig ) 
 . setDisplayName ( displayName ) 
 . setConfig ( 
@@ -1945,7 +1947,7 @@ String displayName = "Descriptive name" ;
 System . out . printf ( "Creating instance %s.%n" , instanceId ); 
 try { 
 // Wait for the createInstance operation to finish. 
-[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.Instance.html) instanceResult = instanceAdminClient . createInstanceAsync ( 
+[ Instance ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Instance.html) instanceResult = instanceAdminClient . createInstanceAsync ( 
 [ CreateInstanceRequest ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.CreateInstanceRequest.html) . newBuilder () 
 . setParent ( [ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.ProjectName.html) . of ( projectId ). toString ()) 
 . [ setInstanceId ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-spanner/latest/com.google.spanner.admin.instance.v1.CreateInstanceRequest.Builder.html#com_google_spanner_admin_instance_v1_CreateInstanceRequest_Builder_setInstanceId_java_lang_String_) ( instanceId ) 

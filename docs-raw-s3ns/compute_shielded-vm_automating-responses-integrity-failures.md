@@ -157,6 +157,8 @@ Guides
 
 
 
+
+
 Learn how to use a Cloud Run functions trigger to automatically act on
 [Shielded VM integrity monitoring](/compute/shielded-vm/docs/integrity-monitoring)
 events.

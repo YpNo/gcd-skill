@@ -1,7 +1,7 @@
 # Set up an identity provider
 
 Source: https://documentation.s3ns.fr/docs/get-started-tpc/set-up-identity-provider
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # Set up an identity provider 
+
+
 
 
 

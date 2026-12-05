@@ -142,6 +142,8 @@ Resources
 
 
 
+
+
 This page describes the released versions of Managed Airflow images.
 
 ## About Managed Service for Apache Airflow images

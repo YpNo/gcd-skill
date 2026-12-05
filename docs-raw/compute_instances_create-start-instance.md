@@ -149,6 +149,8 @@ Guides
 
 
 
+
+
 Compute Engine lets you create and run
 [instances](/compute/docs/instances) on Google infrastructure.
 This document shows how to create a Compute Engine instance.

@@ -61,6 +61,8 @@ Documentation
 
 
 
+
+
 To learn more about running applications with enhanced regulatory requirements,
 see
 [Product and service qualification status in Cloud de Confiance](https://www.s3ns.io/en/offers/premi3ns-trusted-cloud).

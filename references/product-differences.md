@@ -10,54 +10,54 @@ All products share these platform-wide constraints:
 - **No Cloud Shell:** Install `gcloud` and CLI tools locally or on a sovereign cloud VM.
 
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:START -->
-> **Auto-synced coverage:** 41 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-04`.
+> **Auto-synced coverage:** 41 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-05`.
 
 <details>
 <summary>Tracked <code>tpc-differences</code> inventory (41 guides)</summary>
 
 | Product | S3NS SecNumCloud 3.2 | Differences File | Last Updated | Digest |
 |---|---|---|---|---|
-| Access Context Manager | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-01 | `74571076b2` |
+| Access Context Manager | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-03 | `74571076b2` |
 | Agent Platform (Gemini Enterprise Agent Platform) | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-04 | `9cf6ccf3df` |
 | Artifact Registry | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-03 | `881c6a448e` |
 | BigQuery | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-03 | `40eb9066e7` |
 | Bigtable | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-03 | `8399e6dd61` |
-| Cloud Armor | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-03 | `82802e7d6b` |
+| Cloud Armor | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-04 | `5a62e9796d` |
 | Cloud Asset Inventory | — | `asset-inventory_tpc-differences.md` | 2026-12-03 | `8b17425588` |
 | Cloud Billing | — | `billing_tpc-differences.md` | 2026-12-03 | `c908f78403` |
 | Cloud Build | — | `build_tpc-differences.md` | 2026-12-03 | `e394f41ba4` |
-| Cloud DNS | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-01 | `fbb94d9e80` |
-| Cloud Interconnect | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-12-02 | `e8eefa543b` |
-| Cloud KMS | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-12-02 | `407d108d82` |
-| Cloud Load Balancing | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-12-02 | `0b3869431a` |
-| Cloud Logging | Qualifié SecNumCloud 3.2 | `logging_tpc-differences.md` | 2026-12-03 | `3c7ede3f89` |
-| Cloud Monitoring | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-12-03 | `64c4c68e30` |
-| Cloud NAT | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-12-02 | `355f0cd2d2` |
-| Cloud NGFW | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-01 | `b038ad3e50` |
-| Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-01 | `8ab8f5aa35` |
-| Cloud Router | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-02 | `539f8b73c2` |
-| Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-12-02 | `a9f3e4b762` |
-| Cloud SQL | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-02 | `7ceca2ae72` |
-| Cloud Storage | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-02 | `f5a3d260b4` |
-| Cloud VPN | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-02 | `09d1827aa5` |
-| Compute Engine | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-03 | `ce63190ccb` |
+| Cloud DNS | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-03 | `fbb94d9e80` |
+| Cloud Interconnect | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-12-03 | `e8eefa543b` |
+| Cloud KMS | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-12-03 | `407d108d82` |
+| Cloud Load Balancing | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-12-03 | `0b3869431a` |
+| Cloud Logging | Qualifié SecNumCloud 3.2 | `logging_tpc-differences.md` | 2026-12-04 | `3c7ede3f89` |
+| Cloud Monitoring | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-12-04 | `64c4c68e30` |
+| Cloud NAT | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-12-03 | `355f0cd2d2` |
+| Cloud NGFW | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-03 | `b038ad3e50` |
+| Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-03 | `8ab8f5aa35` |
+| Cloud Router | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-03 | `539f8b73c2` |
+| Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-12-03 | `a9f3e4b762` |
+| Cloud SQL | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-03 | `7ceca2ae72` |
+| Cloud Storage | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-03 | `f5a3d260b4` |
+| Cloud VPN | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-03 | `09d1827aa5` |
+| Compute Engine | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-05 | `1cb083ae41` |
 | Container-Optimized OS | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-03 | `e4ae3ed663` |
-| Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-01 | `63ca06de02` |
-| Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-02 | `d79a61c00c` |
-| IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-01 | `b8139f9fcd` |
+| Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-03 | `63ca06de02` |
+| Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-03 | `d79a61c00c` |
+| IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-03 | `b8139f9fcd` |
 | Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-03 | `8b00656c51` |
-| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-02 | `4fd95170bf` |
-| Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-02 | `2dbc42433d` |
-| Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-02 | `4208565439` |
-| Pub/Sub | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-02 | `d649238759` |
-| Resource Manager | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-12-02 | `4ae45cb244` |
-| Secret Manager | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-12-02 | `40aa632c10` |
-| Service Usage | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-02 | `c466abb91d` |
-| Spanner | — | `spanner_tpc-differences.md` | 2026-12-02 | `ce5a61820a` |
-| Storage Transfer Service | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-02 | `80ee70db02` |
-| Terraform | — | `terraform_tpc-differences.md` | 2026-12-01 | `bcb0fd2998` |
-| VPC | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-02 | `06a8de4766` |
-| VPC Service Controls | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-12-02 | `1f38179c73` |
+| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-03 | `4fd95170bf` |
+| Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-03 | `2dbc42433d` |
+| Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-03 | `4208565439` |
+| Pub/Sub | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-03 | `d649238759` |
+| Resource Manager | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-12-03 | `4ae45cb244` |
+| Secret Manager | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-12-03 | `40aa632c10` |
+| Service Usage | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-03 | `c466abb91d` |
+| Spanner | — | `spanner_tpc-differences.md` | 2026-12-03 | `ce5a61820a` |
+| Storage Transfer Service | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-03 | `80ee70db02` |
+| Terraform | — | `terraform_tpc-differences.md` | 2026-12-03 | `bcb0fd2998` |
+| VPC | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-03 | `06a8de4766` |
+| VPC Service Controls | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-12-03 | `1f38179c73` |
 
 </details>
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:END -->
@@ -167,6 +167,20 @@ All products share these platform-wide constraints:
   - Threat intelligence and named IP lists
   - Rate limiting with `enforceOnKeyConfigs` (basic rate limiting is available)
   - Network edge security policies and advanced network DDoS protection
+
+<!-- AUTO-SYNC:UPSTREAM-DIFFS:armor:START -->
+**Latest upstream documentation updates (`2026-12-04`):**
+- Only regional external Application Load Balancers are supported in Cloud de Confiance.
+- Google Cloud Armor Enterprise isn't available in Cloud de Confiance. This means that none of the features that require a Cloud Armor Enterprise subscription are available in Cloud de Confiance.
+- reCAPTCHA is not supported in Cloud de Confiance.
+- **Cost management — Cloud Armor Enterprise:** Cloud Armor Enterprise isn't available, which means that all resources are billed based on Cloud Armor Standard pricing.
+- **Integrations — reCAPTCHA:** reCAPTCHA is not available.
+- **Security and access control — Security policy types:** The following security policy types are not available: - Global backend security policies - Global edge security policies - Network edge security policies
+- **Security and access control — Security policy rules:** Bot management rules are not available.
+- **Security and access control — Features that require Cloud Armor Enterprise:** The following features that require a Cloud Armor Enterprise subscription are not available: - Google Cloud Armor Adaptive Protection - Advanced network DDoS protection, including byte-offset filtering - Address groups - Google Threat Intelligence - DDoS attack visibility - DDoS response support - DDoS bill protection
+- **Security and access control — Security Command Center:** Security Command Center is not available.
+- **Network — Load balancers:** Only regional external Application Load Balancers are available.
+<!-- AUTO-SYNC:UPSTREAM-DIFFS:armor:END -->
 
 ---
 
@@ -471,12 +485,12 @@ All other series (N2, E2, T2A, etc.), AMD, and Arm-based types are unavailable. 
 **Encryption:** CMEK available. Customer-supplied encryption keys (CSEK) unavailable.
 
 <!-- AUTO-SYNC:UPSTREAM-DIFFS:compute:START -->
-**Latest upstream documentation updates (`2026-11-20`):**
+**Latest upstream documentation updates (`2026-12-05`):**
 - Only four machine type series are available in Cloud de Confiance
 - Hyperdisk Balanced and Hyperdisk Balanced High Availability are the only disk types available in Cloud de Confiance
 - Image adaptation is the only supported migration path into Cloud de Confiance
-- **Hardware and OS — Machine types:** Only the following machine series and machine types are available in Cloud de Confiance: - [C4](https://documentation.s3ns.fr/compute/docs/general-purpose-machines#c4_series) machine types with up to 288 vCPUs. C4 bare metal instances aren't available. - [C3](https://documentation.s3ns.fr/compute/docs/general-purpose-machines#c3_series) machine types with up to 176 vCPUs. C3 bare metal instances aren't available. - [M3](https://documentation.s3ns.fr/compute/docs/memory-optimized-machines#m3_series) machine types with up to 128 vCPUs. - [A3](https://documentation.s3ns.fr/compute/docs/accelerator-optimized-machines#a3-vms) Edge machine type: `a3-edgegpu-8g-nolssd` - [A3](https://documentation.s3ns.fr/compute/docs/accelerator-optimized-machines#a3-vms) High machine types: - `a3-highgpu-1g-nolssd` - `a3-highgpu-2g-nolssd` - `a3-highgpu-4g-nolssd` - `a3-highgpu-8g-nolssd` All other machine series, including AMD and Arm-based machine types are unavailable. For recommendations about how to adapt your machine usage in Cloud de Confiance, see the [recommendations section](#recommendations). The following instance types are available in Cloud de Confiance: - [Virtual machine (VM) instances](https://documentation.s3ns.fr/compute/docs/instances) - [Managed and unmanaged instance groups](https://documentation.s3ns.fr/compute/docs/instance-groups) - [Sole tenant nodes](https://documentation.s3ns.fr/compute/docs/nodes/sole-tenant-nodes) All other instance types are unavailable, including the following: - Bare metal instances - Confidential VM instances
-- **Hardware and OS — GPUs and TPUs:** Only the following GPUs are available in Cloud de Confiance: - NVIDIA H100 GPUs (`nvidia-h100-80gb`) are available with the [A3 Edge machine type](https://documentation.s3ns.fr/compute/docs/gpus#h100-gpus), with the following differences: - Supported machine type: `a3-edgegpu-8g-nolssd` - Attached Local SSD (Gib): 0. Local SSD isn't supported in Cloud de Confiance - Maximum network bandwidth (Gbps): 800 - NVIDIA H100 GPUs (`nvidia-h100-80gb`) are available with the [A3 High machine type](https://documentation.s3ns.fr/compute/docs/gpus#h100-gpus), with the following differences: - Supported machine types: - `a3-highgpu-1g-nolssd` - `a3-highgpu-2g-nolssd` - `a3-highgpu-4g-nolssd` - `a3-highgpu-8g-nolssd` - Attached Local SSD (Gib): 0. Local SSD isn't supported in Cloud de Confiance All other GPU machine types are unavailable. TPUs are unavailable.
+- **Hardware and OS — Machine types:** Only the following machine series and machine types are available in Cloud de Confiance: - [C4](https://documentation.s3ns.fr/compute/docs/general-purpose-machines#c4_series) machine types with up to 288 vCPUs. C4 bare metal instances aren't available. - [C3](https://documentation.s3ns.fr/compute/docs/general-purpose-machines#c3_series) machine types with up to 176 vCPUs. C3 bare metal instances aren't available. - [M3](https://documentation.s3ns.fr/compute/docs/memory-optimized-machines#m3_series) machine types with up to 128 vCPUs. - [A3](https://documentation.s3ns.fr/compute/docs/accelerator-optimized-machines#a3-vms) Edge machine type: `a3-edgegpu-8g-nolssd` - [A3](https://documentation.s3ns.fr/compute/docs/accelerator-optimized-machines#a3-vms) High machine types: - `a3-highgpu-1g-nolssd` - `a3-highgpu-2g-nolssd` - `a3-highgpu-4g-nolssd` - `a3-highgpu-8g-nolssd` All other machine series, including AMD and Arm-based machine types are unavailable. For recommendations about how to adapt your machine usage in Cloud de Confiance, see the [recommendations section](#recommendations). The following instance types are available in Cloud de Confiance: - [Virtual machine (VM) instances](https://documentation.s3ns.fr/compute/docs/instances) - [Confidential VM instances](https://documentation.s3ns.fr/confidential-computing/confidential-vm/docs/tpc-differences) (available on `c3-standard-*` machine types with Intel TDX) - [Managed and unmanaged instance groups](https://documentation.s3ns.fr/compute/docs/instance-groups) - [Sole tenant nodes](https://documentation.s3ns.fr/compute/docs/nodes/sole-tenant-nodes) All other instance types are unavailable, including the following: - Bare metal instances
+- **Hardware and OS — GPUs and TPUs:** Only the following GPUs are available in Cloud de Confiance: - NVIDIA H100 GPUs (`nvidia-h100-80gb`) are available with the [A3 Edge machine type](https://documentation.s3ns.fr/compute/docs/gpus#h100-gpus), with the following differences: - Supported machine type: `a3-edgegpu-8g-nolssd` - Attached Local SSD (GiB): 0. Local SSD isn't supported in Cloud de Confiance - Maximum network bandwidth (Gbps): 800 - NVIDIA H100 GPUs (`nvidia-h100-80gb`) are available with the [A3 High machine type](https://documentation.s3ns.fr/compute/docs/gpus#h100-gpus), with the following differences: - Supported machine types: - `a3-highgpu-1g-nolssd` - `a3-highgpu-2g-nolssd` - `a3-highgpu-4g-nolssd` - `a3-highgpu-8g-nolssd` - Attached Local SSD (GiB): 0. Local SSD isn't supported in Cloud de Confiance All other GPU machine types are unavailable. TPUs are unavailable.
 - **Hardware and OS — Disks and encryption:** The following disk types are available in Cloud de Confiance: - [Hyperdisk Balanced](https://documentation.s3ns.fr/compute/docs/disks/hd-types/hyperdisk-balanced) - [Hyperdisk Balanced High Availability](https://documentation.s3ns.fr/compute/docs/disks/hd-types/hyperdisk-balanced-ha) All other disk types are unavailable. For recommendations about how to adapt your disk usage in Cloud de Confiance, see the [recommendations section](#recommendations). [ Compute Engine automatically encrypts customer content at rest](https://documentation.s3ns.fr/compute/docs/disks/disk-encryption). The following key encryption key (KEK) methods are additionally available in Cloud de Confiance: - [Customer-managed encryption keys (CMEK)](https://documentation.s3ns.fr/compute/docs/disks/customer-managed-encryption) All other KEK encryption methods are unavailable.
 - **Hardware and OS — Operating system images:** The following Linux operating systems are available in Cloud de Confiance: - [Debian](https://documentation.s3ns.fr/compute/docs/images/os-details#debian) - [Ubuntu LTS](https://documentation.s3ns.fr/compute/docs/images/os-details#ubuntu_lts) - [Rocky Linux](https://documentation.s3ns.fr/compute/docs/images/os-details#rocky_linux) - [Container-Optimized OS](https://documentation.s3ns.fr/compute/docs/images/os-details#container-optimized_os_cos) Arm image families are unavailable in Cloud de Confiance. If you want to use enterprise operating systems, you must bring your own licenses (BYOL). You can import BYOL images for Windows, Red Hat Enterprise Linux (RHEL), and SUSE Linux Enterprise Server (SLES) into Compute Engine by [adapting operating systems for Cloud de Confiance](https://documentation.s3ns.fr/compute/docs/import/image-import). This import process isn't supported for other operating systems.
 - **Hardware and OS — Operating system details:** The following differences apply to [OS images](https://documentation.s3ns.fr/compute/docs/images/os-details) in Cloud de Confiance: - Image project: - Debian: `s3ns-system:debian-cloud` - Ubuntu LTS: `s3ns-system:ubuntu-os-cloud` - Rocky Linux: `s3ns-system:rocky-linux-cloud` - Container-Optimized OS: `s3ns-system:cos-cloud` - Arm image family: Not supported - SCSI interfaces: Not supported - IDPF interfaces: Not supported - Guest environment: Supported. You are responsible for installation and updates. - gcloud CLI: Supported. You are responsible for installing and updating. - OS Login: Not supported - VM Manager: Not supported - Import: [Adapting operating systems for Cloud de Confiance](https://documentation.s3ns.fr/compute/docs/import/image-import) is supported - License: No licenses are required
@@ -485,7 +499,7 @@ All other series (N2, E2, T2A, etc.), AMD, and Arm-based types are unavailable. 
 - **Availability and Disaster Recovery — Disks:** To protect your applications from a zonal outage, use [Hyperdisk Balanced High Availability](https://documentation.s3ns.fr/compute/docs/disks/hd-types/hyperdisk-balanced-ha) volumes for your boot and data disks. Hyperdisk Balanced High Availability volumes synchronously replicate data across two zones in the same region. For more information, see [About synchronous disk replication](https://documentation.s3ns.fr/compute/docs/disks/about-regional-persistent-disk).
 - **Availability and Disaster Recovery — Reservations:** [On-demand reservations](https://documentation.s3ns.fr/compute/docs/instances/reservations-single-project) are available in Cloud de Confiance. Future reservations are not available.
 - **Cost management — Cost saving features:** [Spot VMs](https://documentation.s3ns.fr/compute/docs/instances/spot) are available for all machine series (C4, C3, M3, and A3) in Cloud de Confiance at discounts up to 60% off the on-demand price. Spot VMs pricing is updated quarterly. For the latest prices, see the [pricing page](https://documentation.s3ns.fr/spot-vms/pricing). Preemptible VMs, which are the legacy version of Spot VMs, aren't available in Cloud de Confiance. Cloud de Confiance by S3NS offers compute flexible committed use discounts (CUDs) for eligible spend across Compute Engine, GKE, and Cloud Run. To purchase spend-based commitments, contact [ Cloud de Confiance by S3NS billing support](https://support.s3ns.fr/). For more information, see the [billing differences page](https://documentation.s3ns.fr/billing/docs/tpc-differences). All other cost-savings features aren't available in Cloud de Confiance, including resource-based CUDs and sustained use discounts (SUDs).
-- **Security and access control — VM security features:** The following VM security features are available in Cloud de Confiance: - [VPC Service Controls](https://documentation.s3ns.fr/compute/docs/instances/protecting-resources-vpc-service-controls) - [Shielded VMs](https://documentation.s3ns.fr/compute/docs/about-shielded-vm) All other security features are unavailable, including the following: - Confidential VMs
+- **Security and access control — VM security features:** The following VM security features are available in Cloud de Confiance: - [VPC Service Controls](https://documentation.s3ns.fr/compute/docs/instances/protecting-resources-vpc-service-controls) - [Shielded VMs](https://documentation.s3ns.fr/compute/docs/about-shielded-vm) - [Confidential VM instances](https://documentation.s3ns.fr/confidential-computing/confidential-vm/docs/tpc-differences) (available on `c3-standard-*` machine types with Intel TDX)
 - **Workflows and tools — Migration:** [Image adaptation](https://documentation.s3ns.fr/compute/docs/import/image-import) is available in Cloud de Confiance. All other migration options are unavailable.
 - **Workflows and tools — Backup and restoration:** The following backup options are available in Cloud de Confiance: - [Snapshots](https://documentation.s3ns.fr/compute/docs/disks/snapshots) - [Clones](https://documentation.s3ns.fr/compute/docs/disks/clone-duplicate-disks) All other backup and restoration options are unavailable.
 - **Workflows and tools — Disk replication:** [Hyperdisk Balanced High Availability](https://documentation.s3ns.fr/compute/docs/disks/hd-types/hyperdisk-balanced-ha) is the only supported option to replicate disk data to another zone in the same region. If you use Persistent Disk, then create Hyperdisk Balanced High Availability volumes from your Persistent Disk volumes by following the steps in [Change a zonal disk to a regional Hyperdisk](https://documentation.s3ns.fr/compute/docs/disks/migrate-to-hyperdisk#migrate-to-hdbha).

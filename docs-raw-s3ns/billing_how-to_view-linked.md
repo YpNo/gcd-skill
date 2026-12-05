@@ -172,6 +172,8 @@ Guides
 
 
 
+
+
 A Cloud Billing account defines who pays for a given set of
 resources, and it can be linked to one or more projects. Project usage is
 charged to the linked Cloud Billing account. In most cases, you

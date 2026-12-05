@@ -100,6 +100,8 @@ Resources
 
 
 
+
+
 This document lists production updates to Access Transparency. We recommend
 that Access Transparency developers periodically check this list for any
 new announcements.

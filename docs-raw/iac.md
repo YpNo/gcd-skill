@@ -1,7 +1,7 @@
 # Infrastructure as code
 
 Source: https://berlin.devsitetest.how/docs/iac
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -54,6 +54,8 @@ Documentation
 Infrastructure as code
 
 ](https://berlin.devsitetest.how/docs/iac)
+
+
 
 
 

@@ -1,7 +1,7 @@
 # Quickstart: Create a cluster and deploy a workload
 
 Source: https://documentation.s3ns.fr/kubernetes-engine/docs/quickstarts/create-cluster
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/kubernetes-engine/docs/tpc-differences) for more details.
 
@@ -109,6 +109,8 @@ Google Kubernetes Engine (GKE)
 Guides
 
 ](https://documentation.s3ns.fr/kubernetes-engine/docs/concepts/kubernetes-engine-overview)
+
+
 
 
 

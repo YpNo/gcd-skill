@@ -1,7 +1,7 @@
 # Get started with Cloud de Confiance
 
 Source: https://documentation.s3ns.fr/docs/get-started-tpc
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # Get started with Cloud de Confiance 
+
+
 
 
 

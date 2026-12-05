@@ -1,7 +1,7 @@
 # Storage Transfer Service release notes
 
 Source: https://berlin.devsitetest.how/storage-transfer/docs/release-notes
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/storage-transfer/docs/overview/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Resources
 
 
 # Storage Transfer Service release notes 
+
+
 
 
 

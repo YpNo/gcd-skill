@@ -102,6 +102,8 @@ Gemini Enterprise Agent Platform
 
 
 
+
+
 Gemini Enterprise Agent Platform is a platform for building, deploying, and managing generative AI applications.
 This page describes the differences between the
 Google Cloud Dedicated and Google Cloud versions of Agent Platform.

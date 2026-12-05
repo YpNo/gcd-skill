@@ -149,6 +149,8 @@ Guides
 
 
 
+
+
 Compute Engine uses key-based SSH authentication to establish connections to
 Linux virtual machine (VM) instances and additionally supports
 [certificate-based authentication for OS Login VMs](/compute/docs/oslogin/certificates).

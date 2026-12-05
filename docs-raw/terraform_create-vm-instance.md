@@ -40,6 +40,8 @@ Guides
 
 
 
+
+
 # Quickstart: Create a VM instance using Terraform
 
 

@@ -1,7 +1,7 @@
 # Cloud Armor in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/armor/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 - 
 
@@ -122,6 +122,8 @@ Guides
 
 
 
+
+
 Google Cloud Armor helps you protect your Google Cloud Dedicated in Germany
 deployments from multiple types of threats, including
 distributed denial-of-service (DDoS) attacks and application attacks like
@@ -152,17 +154,17 @@ Some notable differences include the following:
 
 
 - 
-Only regional external Application Load Balancers are supported in Google Cloud Dedicated in Germany
+Only regional external Application Load Balancers are supported in Google Cloud Dedicated.
 
 
 - 
-Google Cloud Armor Enterprise isn't available in Google Cloud Dedicated in Germany. This means
+Google Cloud Armor Enterprise isn't available in Google Cloud Dedicated. This means
 that none of the features that require a Cloud Armor Enterprise
-subscription are available in Google Cloud Dedicated in Germany.
+subscription are available in Google Cloud Dedicated.
 
 
 - 
-reCAPTCHA is not supported in Google Cloud Dedicated in Germany.
+reCAPTCHA is not supported in Google Cloud Dedicated.
 
 
 
@@ -309,7 +311,7 @@ Related products
 
 - 
 [Cloud Load Balancing
-in Google Cloud Dedicated in Germany](/load-balancing/docs/tpc-differences)
+in Google Cloud Dedicated](/load-balancing/docs/tpc-differences)
 
 
 

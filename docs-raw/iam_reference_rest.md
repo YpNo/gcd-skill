@@ -140,6 +140,8 @@ Reference
 
 
 
+
+
 Manages identity and access control for Google Cloud Dedicated Platform resources, including the creation of service accounts, which you can use to authenticate to Google Cloud Dedicated and make API calls.
 
 

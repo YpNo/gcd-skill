@@ -157,6 +157,8 @@ Guides
 
 
 
+
+
 This page discusses key concepts and terminology for Shielded VM. To
 get started using Shielded VM, try the [quickstart](/compute/shielded-vm/docs/quickstart) or
 see [Modifying Shielded VM options](/compute/shielded-vm/docs/modifying-shielded-vm).

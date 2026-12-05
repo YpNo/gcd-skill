@@ -1,7 +1,7 @@
 # Import and export data in CSV format
 
 Source: https://documentation.s3ns.fr/spanner/docs/import-export-csv
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # Import and export data in CSV format 
+
+
 
 
 

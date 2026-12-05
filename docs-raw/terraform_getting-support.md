@@ -137,6 +137,8 @@ Resources
 
 
 
+
+
 The Terraform provider for Google Cloud Dedicated in Germany is jointly developed by
 HashiCorp and Google. The core Terraform CLI is developed by HashiCorp.
 

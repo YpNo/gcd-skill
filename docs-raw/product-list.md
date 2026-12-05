@@ -1,7 +1,7 @@
 # Google Cloud products at a glance
 
 Source: https://berlin.devsitetest.how/docs/product-list
-Last updated: 2026-11-02
+Last updated: 2026-12-04
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -49,6 +49,8 @@ Home
 Documentation
 
 ](https://berlin.devsitetest.how/docs)
+
+
 
 
 
@@ -711,6 +713,14 @@ Manage fleets of Kubernetes clusters
 
 - 
 [
+Cluster Services for OpenShift 
+OpenShift integrations with Google services 
+](/openshift-cluster)
+
+
+
+- 
+[
 Cluster Toolkit 
 Deploy HPC, AI & ML workloads 
 ](/cluster-toolkit/docs)
@@ -845,14 +855,6 @@ Stream/batch data processing
 Dataform 
 ELT & SQL workflow tool 
 ](/dataform/docs)
-
-
-
-- 
-[
-Dataproc Metastore 
-Fully managed Apache Hive metastore 
-](/dataproc-metastore/docs)
 
 
 
@@ -1078,14 +1080,6 @@ Sync clusters from a source of truth
 GKE Multi-Cloud 
 Multi-cloud cluster creation 
 ](/kubernetes-engine/multi-cloud/docs)
-
-
-
-- 
-[
-Policy Controller 
-Enforce compliance across K8s fleets 
-](/kubernetes-engine/policy-controller/docs)
 
 
 

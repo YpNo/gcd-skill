@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://berlin.devsitetest.how/release-notes
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -81,6 +81,8 @@ Documentation
 
 
 
+
+
 The following release notes cover the most recent changes over the last 60 days.
 For a comprehensive list of product-specific release notes, see the
 [individual product release note pages](/release-notes/all).
@@ -115,6 +117,372 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+
+## December 03, 2026
+
+**Google Kubernetes Engine**
+
+Change 
+
+#### (2026-R50) Version updates
+
+GKE cluster versions have been updated.
+
+**New versions available for upgrades and new clusters.**
+
+The following versions are now available for new GKE clusters, and for
+manual control plane upgrades and node upgrades for existing clusters. For more
+information about versioning and upgrades, see [GKE versioning and
+support](https://berlin.devsitetest.how/kubernetes-engine/versioning) and [About GKE
+cluster upgrades](https://berlin.devsitetest.how/kubernetes-engine/upgrades).
+
+
+
+
+
+### Rapid channel
+
+
+
+
+- The following versions are now available in the Rapid channel:
+
+- [1.34.12-gke.1539001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
+
+- [Alpha version](https://berlin.devsitetest.how/kubernetes-engine/versioning#alpha-versions) 1.38.0-gke.5695000+preview is now available for GKE alpha clusters in the Rapid channel.
+
+- Alpha version 1.38.0-gke.4814000+preview is no longer available in the Rapid channel.
+
+
+
+
+### Regular channel
+
+
+
+
+- The following versions are now available in the Regular channel:
+
+- [1.34.12-gke.1776000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776000)
+
+- [1.36.5-gke.2370000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370000)
+
+
+
+
+### Stable channel
+
+
+
+
+There are no new releases in the Stable channel.
+
+
+
+
+### Extended channel
+
+
+
+
+- The following versions are now available in the Extended channel:
+
+- [1.32.13-gke.2701306](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2701306)
+
+- [1.32.13-gke.2788306](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2788306)
+
+- [1.32.13-gke.3070001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3070001)
+
+- [1.32.13-gke.3254000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3254000)
+
+- [1.33.13-gke.1952001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-1952001)
+
+- [1.33.13-gke.2074001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2074001)
+
+- [1.33.13-gke.2339001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2339001)
+
+- [1.33.13-gke.2398001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2398001)
+
+- [1.33.13-gke.2551000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2551000)
+
+
+
+
+### No channel (deprecated)
+
+
+
+
+- The following versions are now available:
+
+- [1.34.12-gke.1539001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
+
+- The following node versions are now available:
+
+- [1.32.13-gke.2701306](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2701306)
+
+- [1.32.13-gke.2788306](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2788306)
+
+- [1.32.13-gke.3070001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3070001)
+
+- [1.32.13-gke.3254000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3254000)
+
+- [1.33.13-gke.1952001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-1952001)
+
+- [1.33.13-gke.2074001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2074001)
+
+- [1.33.13-gke.2339001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2339001)
+
+- [1.33.13-gke.2398001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2398001)
+
+- [1.33.13-gke.2551000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2551000)
+
+- [1.34.12-gke.1539001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
+
+
+
+
+
+
+Change 
+
+#### (2026-R50) Version updates
+
+There are no new releases in the Stable channel.
+
+
+
+Change 
+
+#### (2026-R50) Version updates
+
+- The following versions are now available in the Regular channel:
+
+- [1.34.12-gke.1776000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776000)
+
+- [1.36.5-gke.2370000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370000)
+
+
+
+
+Change 
+
+#### (2026-R50) Version updates
+
+- The following versions are now available in the Rapid channel:
+
+- [1.34.12-gke.1539001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
+
+- [Alpha version](https://berlin.devsitetest.how/kubernetes-engine/versioning#alpha-versions) 1.38.0-gke.5695000+preview is now available for GKE alpha clusters in the Rapid channel.
+
+- Alpha version 1.38.0-gke.4814000+preview is no longer available in the Rapid channel.
+
+
+
+
+Change 
+
+#### (2026-R50) Version updates
+
+- The following versions are now available:
+
+- [1.34.12-gke.1539001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
+
+- The following node versions are now available:
+
+- [1.32.13-gke.2701306](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2701306)
+
+- [1.32.13-gke.2788306](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2788306)
+
+- [1.32.13-gke.3070001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3070001)
+
+- [1.32.13-gke.3254000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3254000)
+
+- [1.33.13-gke.1952001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-1952001)
+
+- [1.33.13-gke.2074001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2074001)
+
+- [1.33.13-gke.2339001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2339001)
+
+- [1.33.13-gke.2398001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2398001)
+
+- [1.33.13-gke.2551000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2551000)
+
+- [1.34.12-gke.1539001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
+
+
+
+
+Change 
+
+#### (2026-R50) Version updates
+
+- The following versions are now available in the Extended channel:
+
+- [1.32.13-gke.2701306](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2701306)
+
+- [1.32.13-gke.2788306](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2788306)
+
+- [1.32.13-gke.3070001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3070001)
+
+- [1.32.13-gke.3254000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3254000)
+
+- [1.33.13-gke.1952001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-1952001)
+
+- [1.33.13-gke.2074001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2074001)
+
+- [1.33.13-gke.2339001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2339001)
+
+- [1.33.13-gke.2398001](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2398001)
+
+- [1.33.13-gke.2551000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2551000)
 
 
 
@@ -3636,28 +4004,3 @@ Mitigation:
 
 - **Workaround**: Ensure the ` ` specified in the DNS query exists in
 the cluster.
-
-
-
-
-## October 05, 2026
-
-**Google Kubernetes Engine**
-
-Feature 
-
-
-GKE support for using the `c4-standard-*` machine types (up to 192 vCPUs) as
-Confidential GKE Nodes with Intel TDX is generally available. For more
-information, see the following pages:
-
-- To use this feature with GKE , see [Encrypt workload data in-use with
-Confidential GKE
-Nodes](https://berlin.devsitetest.how/kubernetes-engine/docs/how-to/confidential-gke-nodes).
-
-- To learn more about the feature from Compute Engine, see [Confidential VM
-overview](https://berlin.devsitetest.how/confidential-computing/confidential-vm/docs/confidential-vm-overview).
-
-- To see supported configurations, including machine support, see [Supported
-configurations](https://berlin.devsitetest.how/confidential-computing/confidential-vm/docs/supported-configurations)
-and its "Machine types, CPUs, and zones" section.

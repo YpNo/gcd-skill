@@ -1,7 +1,7 @@
 # Quickstart: Create a cluster by using the Google Cloud Dedicated console
 
 Source: https://berlin.devsitetest.how/managed-spark/docs/quickstarts/update-cluster-console
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/managed-spark/docs/tpc-differences) for more details.
 
@@ -109,6 +109,8 @@ Managed Service for Apache Spark
 Guides
 
 ](https://berlin.devsitetest.how/managed-spark/docs/overview/key-concepts)
+
+
 
 
 

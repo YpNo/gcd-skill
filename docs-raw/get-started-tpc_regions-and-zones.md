@@ -81,6 +81,8 @@ Get started
 
 
 
+
+
 In both Google Cloud and
 Google Cloud Dedicated in Germany, regions and zones are logical
 abstractions of the underlying physical machines that power each cloud.

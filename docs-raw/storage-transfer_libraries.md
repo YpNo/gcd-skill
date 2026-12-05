@@ -1,7 +1,7 @@
 # Storage Transfer Service client libraries
 
 Source: https://berlin.devsitetest.how/storage-transfer/docs/libraries
-Last updated: 2026-12-02
+Last updated: 2026-12-05
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/storage-transfer/docs/overview/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Reference
 
 
 # Storage Transfer Service client libraries 
+
+
 
 
 
@@ -1731,7 +1733,7 @@ bucket_name : gcs_sink_bucket
 status : :ENABLED 
 } 
 
-client = Google :: Cloud :: [ StorageTransfer ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-storage_transfer/latest/Google-Cloud-StorageTransfer.html) . [ storage_transfer_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-storage_transfer/latest/Google-Cloud-StorageTransfer.html)
+client = Google :: Cloud :: [ StorageTransfer ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-storage_transfer-v1/latest/Google-Cloud-StorageTransfer.html) . [ storage_transfer_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-storage_transfer/latest/Google-Cloud-StorageTransfer.html)
 
 transfer_job_response = client . create_transfer_job transfer_job : transfer_job 
 

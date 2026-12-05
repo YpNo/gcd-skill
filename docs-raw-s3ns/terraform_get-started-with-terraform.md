@@ -1,7 +1,7 @@
 # Quickstart: Create a Compute Engine VM instance using Terraform
 
 Source: https://documentation.s3ns.fr/docs/terraform/get-started-with-terraform
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -14,6 +14,8 @@ Last updated: 2026-12-01
 Guides
 
 ](https://documentation.s3ns.fr/docs/terraform/terraform-overview)
+
+
 
 
 

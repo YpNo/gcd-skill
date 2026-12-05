@@ -81,6 +81,8 @@ Get started
 
 
 
+
+
 In today's cloud environment, large regulated organizations can face
 multi-layered risks to operational continuity: severe technical outages,
 evolving regulatory landscapes such as the EU Digital Operational Resilience Act (DORA) and General Data Protection Regulation (GDPR) mandates, and
