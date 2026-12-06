@@ -284,24 +284,6 @@ rules."
 
 
 
-## August 19, 2026
-
-
-Feature 
-
-
-[Global Front
-End](/docs/networking/cross-cloud-network/global-front-end/gfee-overview) is a
-unified offering that simplifies billing by consolidating pricing across
-networking products. Cloud Armor is included in the Global Front End Enterprise
-billing tier. Enabling Global Front End Enterprise in a project enables specific
-Cloud Armor Enterprise features for your global external Application Load
-Balancers. For more information, see [Global Front
-End](/armor/docs/armor-enterprise-overview#global-front-end) in "Cloud Armor Enterprise overview." This feature is
-available in [Preview](https://berlin.devsitetest.how/products#product-launch-stages).
-
-
-
 ## July 08, 2026
 
 
@@ -466,50 +448,3 @@ Change
 
 
 Cloud Armor [preconfigured WAF rules](/armor/docs/waf-rules) can now inspect up to the first 64 kB (either 8 kB, 16 kB, 32 kB, 48 kB, or 64 kB) of the [request body content](/armor/docs/security-policy-overview#request-body) in Preview.
-
-
-
-## October 09, 2024
-
-
-Feature 
-
-
-Cloud Armor support for [IP address groups](/armor/docs/address-groups-overview) is Generally Available.
-
-
-
-Feature 
-
-
-Cloud Armor support for regional internal Application Load Balancers is Generally Available. You can use the regional backend security policy type with this load balancer. For more information, see [types of security policies](/armor/docs/security-policy-overview#policy-types).
-
-
-
-## July 17, 2024
-
-
-Feature 
-
-
-Granular models for Cloud Armor Adaptive Protection are now Generally Available. For more information, see the [Adaptive Protection overview](/armor/docs/adaptive-protection-overview#granular-models).
-
-
-
-## June 27, 2024
-
-
-Feature 
-
-
-Cloud Armor supports [IP address groups](/armor/docs/address-groups-overview) in Preview.
-
-
-
-## June 25, 2024
-
-
-Feature 
-
-
-Cloud Armor support for Layer 7 filtering in [globally scoped edge security policies](/armor/docs/security-policy-overview#expandable-1) for Media CDN is now Generally Available.

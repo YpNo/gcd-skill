@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://documentation.s3ns.fr/release-notes
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -3975,32 +3975,3 @@ Private Service Connect endpoint or backend by
 IP address](/vpc/docs/manage-private-service-connect-services#update-nat-ips-per-endpoint).
 For more information, see
 [Maximum connections](/vpc/docs/about-vpc-hosted-services#max-connections).
-
-
-
-## October 06, 2026
-
-**Google Kubernetes Engine**
-
-Issue 
-
-
-Starting with GKE version 1.36, the default engine for kube-dns is [CoreDNS](https://coredns.io/). For
-Pod IP DNS queries in the ` . .pod.cluster.local` format,
-CoreDNS returns NXDOMAIN if the specified ` ` does not exist. The
-legacy `kubernetes/dns` implementation skipped checking the existence of the
-namespace provided in the ` ` segment in these queries.
-
-Queries in the ` . .pod.cluster.local` format are not part of
-the
-[Kubernetes DNS specification](https://github.com/kubernetes/dns/blob/master/docs/specification.md).
-We can't guarantee that uses outside of those specified in the DNS spec will
-remain consistent across releases.
-
-Mitigation:
-
-- **Recommended**: Migrate to supported headless Service DNS records
-(` . . .svc.cluster.local`).
-
-- **Workaround**: Ensure the ` ` specified in the DNS query exists in
-the cluster.
