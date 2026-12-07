@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://documentation.s3ns.fr/release-notes
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -3366,28 +3366,6 @@ see [MySQL 8.0](/sql/docs/mysql/db-versions#mysql-8.0).
 
 ## October 08, 2026
 
-**Cloud SQL for MySQL**
-
-Feature 
-
-
-Cloud SQL for MySQL now supports the
-`innodb_cloudsql_managed_buffer_pool_tuneup_pct` database flag.
-
-Managed buffer pool automatically adjusts the InnoDB buffer pool size to reduce
-out-of-memory events. When instance memory usage remains at or below 70% for 10
-minutes or longer after prior reductions, Cloud SQL increases the buffer pool
-size. You can now use the `innodb_cloudsql_managed_buffer_pool_tuneup_pct` flag
-to change this 70% threshold to a different percentage. Increase the threshold
-to restore the InnoDB buffer pool size when baseline usage exceeds 70%, or
-decrease it to preserve additional RAM allocation for memory spikes.
-
-This flag requires the Cloud SQL maintenance version
-[*MYSQL_VERSION*.R20260726.00_05](/sql/docs/mysql/maintenance-changelog)
-or later. For more information, see [Enable managed buffer
-pool](/sql/docs/mysql/optimize-high-memory-usage#enable-managed-buffer-pool).
-
-
 **Google Kubernetes Engine**
 
 Change 
@@ -3941,37 +3919,3 @@ Change
 - 1.35 to [1.35.8-gke.1439001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-8-gke-1439001)
 
 - 1.36 to [1.36.4-gke.1391002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-4-gke-1391002)
-
-
-
-
-## October 07, 2026
-
-**Google Kubernetes Engine**
-
-Feature 
-
-
-The microVM sandbox type is now Generally Available (GA) with GKE Sandbox in
-clusters that run version 1.37.0-gke.4713000 and later. MicroVM sandboxes
-provide hardware virtualization and isolation for untrusted workloads, AI agent
-runtimes, and multi-tenant environments. GKE microVM sandboxes use Kata
-Containers and Cloud Hypervisor to provide this isolation while maintaining a
-full Linux kernel that includes standard Linux features
-
-For more information, see the
-[GKE Sandbox](https://documentation.s3ns.fr/kubernetes-engine/docs/concepts/sandbox-pods)
-documentation.
-
-
-**Virtual Private Cloud**
-
-Feature 
-
-
-Service producers can let service consumers establish more connections to a
-Private Service Connect endpoint or backend by
-[configuring the target published service (service attachment) to use an additional NAT
-IP address](/vpc/docs/manage-private-service-connect-services#update-nat-ips-per-endpoint).
-For more information, see
-[Maximum connections](/vpc/docs/about-vpc-hosted-services#max-connections).

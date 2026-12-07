@@ -1574,7 +1574,7 @@ require "google/cloud/spanner"
 project_id = "YOUR_PROJECT_ID" 
 
 # Instantiates a client 
-spanner = Google :: Cloud :: [ Spanner ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-spanner-admin-instance-v1/latest/Google-Cloud-Spanner.html) . new project : project_id 
+spanner = Google :: Cloud :: [ Spanner ](https://berlin.devsitetest.how/ruby/docs/reference/activerecord-spanner-adapter/latest/Google-Cloud-Spanner.html) . new project : project_id 
 
 # Your Cloud Spanner instance ID 
 instance_id = "my-instance" 

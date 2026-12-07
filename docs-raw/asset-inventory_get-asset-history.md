@@ -1188,7 +1188,7 @@ import com.google.cloud.asset.v1.[AssetServiceClient](https://berlin.devsitetest
 import com.google.cloud.asset.v1.[BatchGetAssetsHistoryRequest](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BatchGetAssetsHistoryRequest.html) ; 
 import com.google.cloud.asset.v1.[BatchGetAssetsHistoryResponse](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BatchGetAssetsHistoryResponse.html) ; 
 import com.google.cloud.asset.v1.[ContentType](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) ; 
-import com.google.cloud.asset.v1.[ProjectName](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) ; 
+import com.google.cloud.asset.v1.[ProjectName](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) ; 
 import com.google.cloud.asset.v1.[TimeWindow](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.TimeWindow.html) ; 
 import java.util.Arrays ; 
 
@@ -1201,12 +1201,12 @@ public static void main ( [ String ](https://berlin.devsitetest.how/java/docs/re
 // Asset names, e.g.: "//storage.googleapis.com/[BUCKET_NAME]" 
 [ String ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) [] assetNames = args [ 0 ] . [ split ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_split_com_google_cloud_firestore_pipeline_expressions_Expression_) ( "," ); 
 try ( [ AssetServiceClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) client = [ AssetServiceClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) . create ()) { 
-[ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) parent = [ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) . of ( projectId ); 
+[ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) parent = [ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) . of ( projectId ); 
 [ ContentType ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) contentType = [ ContentType ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) . RESOURCE ; 
 [ TimeWindow ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.TimeWindow.html) readTimeWindow = [ TimeWindow ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.TimeWindow.html) . newBuilder (). build (); 
 [ BatchGetAssetsHistoryRequest ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BatchGetAssetsHistoryRequest.html) request = 
 [ BatchGetAssetsHistoryRequest ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BatchGetAssetsHistoryRequest.html) . newBuilder () 
-. setParent ( [ parent ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html#com_google_cloud_asset_v1_ProjectName_toString__) ()) 
+. setParent ( [ parent ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html#com_google_cloud_accessapproval_v1_ProjectName_toString__) ()) 
 . addAllAssetNames ( Arrays . asList ( assetNames )) 
 . setContentType ( contentType ) 
 . setReadTimeWindow ( readTimeWindow ) 
@@ -1577,16 +1577,16 @@ variable to `apis-berlin-build0.goog`.
 
 
 ```
-from google.cloud import asset_v1 
+from google.cloud import [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest)
 
 # TODO project_id = 'Your Google Cloud Project ID' 
 # TODO asset_names = 'Your asset names list, e.g.: 
 # ["//storage.googleapis.com/[BUCKET_NAME]",]' 
 
-client = asset_v1 . [ AssetServiceClient ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 parent = f "projects/ { project_id } " 
-content_type = asset_v1 . [ ContentType ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.ContentType.html) . RESOURCE 
-read_time_window = asset_v1 . [ TimeWindow ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.TimeWindow.html) () 
+content_type = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ ContentType ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.ContentType.html) . RESOURCE 
+read_time_window = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ TimeWindow ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.TimeWindow.html) () 
 response = client . [ batch_get_assets_history ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html#google_cloud_asset_v1_services_asset_service_AssetServiceClient_batch_get_assets_history) ( 
 request = { 
 "parent" : parent , 
