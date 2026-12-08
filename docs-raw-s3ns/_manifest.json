@@ -4,35 +4,35 @@
     "filename": "access-context-manager.md",
     "size": 2906,
     "url": "https://documentation.s3ns.fr/access-context-manager/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/create-access-level": {
     "title": "Creating a basic access level",
     "filename": "access-context-manager_create-access-level.md",
     "size": 24438,
     "url": "https://documentation.s3ns.fr/access-context-manager/docs/create-access-level",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/create-access-policy": {
     "title": "Create an access policy",
     "filename": "access-context-manager_create-access-policy.md",
     "size": 10408,
     "url": "https://documentation.s3ns.fr/access-context-manager/docs/create-access-policy",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/create-basic-access-level": {
     "title": "Creating a basic access level",
     "filename": "access-context-manager_create-basic-access-level.md",
     "size": 24444,
     "url": "https://documentation.s3ns.fr/access-context-manager/docs/create-basic-access-level",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/manage-access-levels": {
     "title": "Manage access levels",
     "filename": "access-context-manager_manage-access-levels.md",
     "size": 18466,
     "url": "https://documentation.s3ns.fr/access-context-manager/docs/manage-access-levels",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/reference/rest": {
     "title": "Access Context Manager API",
@@ -46,14 +46,14 @@
     "filename": "access-context-manager_release-notes.md",
     "size": 2611,
     "url": "https://documentation.s3ns.fr/access-context-manager/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/tpc-differences": {
     "title": "Access Context Manager in Cloud de Confiance versus Google Cloud",
     "filename": "access-context-manager_tpc-differences.md",
     "size": 3681,
     "url": "https://documentation.s3ns.fr/access-context-manager/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/api-keys/docs": {
     "title": "API Keys documentation",
@@ -177,28 +177,28 @@
   "/asset-inventory/docs/client-libraries": {
     "title": "Cloud Asset Inventory client libraries",
     "filename": "asset-inventory_client-libraries.md",
-    "size": 20096,
+    "size": 20099,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/client-libraries",
     "last_updated": "2026-12-05"
   },
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 97480,
+    "size": 97329,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-05"
   },
   "/asset-inventory/docs/export-cloud-storage": {
     "title": "Export asset metadata to Cloud Storage",
     "filename": "asset-inventory_export-cloud-storage.md",
-    "size": 37509,
+    "size": 37867,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/export-cloud-storage",
     "last_updated": "2026-12-05"
   },
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 32930,
+    "size": 32933,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-05"
   },
@@ -247,7 +247,7 @@
   "/asset-inventory/docs/search-resources": {
     "title": "Search for resources",
     "filename": "asset-inventory_search-resources.md",
-    "size": 50795,
+    "size": 50798,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/search-resources",
     "last_updated": "2026-12-05"
   },
@@ -310,9 +310,9 @@
   "/assured-workloads/access-transparency/docs/supported-services": {
     "title": "Supported services",
     "filename": "assured-workloads_access-transparency_supported-services.md",
-    "size": 18469,
+    "size": 18682,
     "url": "https://documentation.s3ns.fr/assured-workloads/access-transparency/docs/supported-services",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/bigquery/docs": {
     "title": "BigQuery documentation",
@@ -359,14 +359,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 79826,
+    "size": 79827,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-05"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 138043,
+    "size": 138044,
     "url": "https://documentation.s3ns.fr/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-05"
   },
@@ -387,9 +387,9 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42200,
+    "size": 42425,
     "url": "https://documentation.s3ns.fr/bigquery/docs/quickstarts/quickstart-client-libraries",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/bigquery/docs/release-notes": {
     "title": "BigQuery release notes",
@@ -408,7 +408,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 160188,
+    "size": 160190,
     "url": "https://documentation.s3ns.fr/bigquery/docs/tables",
     "last_updated": "2026-12-05"
   },
@@ -529,7 +529,7 @@
     "filename": "billing.md",
     "size": 2230,
     "url": "https://documentation.s3ns.fr/billing/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/billing/docs/apis": {
     "title": "APIs & Reference",
@@ -541,37 +541,37 @@
   "/billing/docs/concepts": {
     "title": "Cloud Billing overview",
     "filename": "billing_concepts.md",
-    "size": 8730,
+    "size": 8742,
     "url": "https://documentation.s3ns.fr/billing/docs/concepts",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/billing/docs/how-to/billing-access": {
     "title": "Cloud Billing access control and permissions",
     "filename": "billing_how-to_billing-access.md",
-    "size": 27913,
+    "size": 27916,
     "url": "https://documentation.s3ns.fr/billing/docs/how-to/billing-access",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/billing/docs/how-to/view-linked": {
     "title": "View projects linked to Cloud Billing accounts",
     "filename": "billing_how-to_view-linked.md",
-    "size": 5191,
+    "size": 5194,
     "url": "https://documentation.s3ns.fr/billing/docs/how-to/view-linked",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/billing/docs/release-notes": {
     "title": "Cloud Billing release notes",
     "filename": "billing_release-notes.md",
     "size": 12341,
     "url": "https://documentation.s3ns.fr/billing/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/billing/docs/tpc-differences": {
     "title": "Cloud Billing in Cloud de Confiance versus Google Cloud",
     "filename": "billing_tpc-differences.md",
     "size": 5590,
     "url": "https://documentation.s3ns.fr/billing/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/build/docs": {
     "title": "Cloud Build documentation",
@@ -676,105 +676,105 @@
     "filename": "composer.md",
     "size": 3477,
     "url": "https://documentation.s3ns.fr/composer/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/airflow-configurations": {
     "title": "Blocked and limited Airflow configuration options",
     "filename": "composer_airflow-configurations.md",
     "size": 130908,
     "url": "https://documentation.s3ns.fr/composer/docs/airflow-configurations",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/composer-3/composer-overview": {
     "title": "Managed Airflow overview",
     "filename": "composer_composer-3_composer-overview.md",
     "size": 12933,
     "url": "https://documentation.s3ns.fr/composer/docs/composer-3/composer-overview",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/composer-3/set-up-highly-resilient-environments": {
     "title": "Set up highly resilient environments",
     "filename": "composer_composer-3_set-up-highly-resilient-environments.md",
     "size": 10301,
     "url": "https://documentation.s3ns.fr/composer/docs/composer-3/set-up-highly-resilient-environments",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/composer-3/specify-maintenance-windows": {
     "title": "Specify maintenance windows",
     "filename": "composer_composer-3_specify-maintenance-windows.md",
     "size": 12499,
     "url": "https://documentation.s3ns.fr/composer/docs/composer-3/specify-maintenance-windows",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/composer-versions": {
     "title": "Managed Service for Apache Airflow version list",
     "filename": "composer_composer-versions.md",
-    "size": 1676721,
+    "size": 1677453,
     "url": "https://documentation.s3ns.fr/composer/docs/composer-versions",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/gcloud-installation": {
     "title": "Using Google Cloud CLI with Managed Airflow",
     "filename": "composer_gcloud-installation.md",
     "size": 2901,
     "url": "https://documentation.s3ns.fr/composer/docs/gcloud-installation",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/latest/composer-overview": {
     "title": "Managed Airflow overview",
     "filename": "composer_latest_composer-overview.md",
     "size": 12929,
     "url": "https://documentation.s3ns.fr/composer/docs/latest/composer-overview",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/latest/create-environments": {
     "title": "Create Managed Service for Apache Airflow environments",
     "filename": "composer_latest_create-environments.md",
     "size": 72368,
     "url": "https://documentation.s3ns.fr/composer/docs/latest/create-environments",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/latest/manage-dags": {
     "title": "Add and update DAGs",
     "filename": "composer_latest_manage-dags.md",
     "size": 10603,
     "url": "https://documentation.s3ns.fr/composer/docs/latest/manage-dags",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/latest/run-apache-airflow-dag": {
     "title": "Quickstart: Run an Apache Airflow DAG in Managed Airflow (Gen 3)",
     "filename": "composer_latest_run-apache-airflow-dag.md",
     "size": 12330,
     "url": "https://documentation.s3ns.fr/composer/docs/latest/run-apache-airflow-dag",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/latest/save-load-snapshots": {
     "title": "Save and load environment snapshots",
     "filename": "composer_latest_save-load-snapshots.md",
     "size": 17909,
     "url": "https://documentation.s3ns.fr/composer/docs/latest/save-load-snapshots",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/latest/schedule-and-trigger-dags": {
     "title": "Schedule and trigger Airflow DAGs",
     "filename": "composer_latest_schedule-and-trigger-dags.md",
     "size": 14733,
     "url": "https://documentation.s3ns.fr/composer/docs/latest/schedule-and-trigger-dags",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/latest/use-monitoring-dashboard": {
     "title": "Use the monitoring dashboard",
     "filename": "composer_latest_use-monitoring-dashboard.md",
     "size": 17148,
     "url": "https://documentation.s3ns.fr/composer/docs/latest/use-monitoring-dashboard",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/latest/view-dags": {
     "title": "View DAGs, DAG runs, and tasks",
     "filename": "composer_latest_view-dags.md",
     "size": 9519,
     "url": "https://documentation.s3ns.fr/composer/docs/latest/view-dags",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/reference/rest": {
     "title": "Cloud Composer API",
@@ -788,14 +788,14 @@
     "filename": "composer_release-notes.md",
     "size": 64360,
     "url": "https://documentation.s3ns.fr/composer/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/composer/docs/tpc-differences": {
     "title": "Managed Airflow in Cloud de Confiance versus Google Cloud",
     "filename": "composer_tpc-differences.md",
     "size": 5076,
     "url": "https://documentation.s3ns.fr/composer/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/compute/docs": {
     "title": "Compute Engine documentation",
@@ -809,7 +809,7 @@
     "filename": "compute_disks_hyperdisks.md",
     "size": 29007,
     "url": "https://documentation.s3ns.fr/compute/docs/disks/hyperdisks",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/compute/docs/gpus": {
     "title": "GPU machine types",
@@ -998,147 +998,147 @@
     "filename": "authentication.md",
     "size": 15612,
     "url": "https://documentation.s3ns.fr/docs/authentication",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/api-keys": {
     "title": "Manage API keys",
     "filename": "authentication_api-keys.md",
     "size": 119171,
     "url": "https://documentation.s3ns.fr/docs/authentication/api-keys",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/api-keys-best-practices": {
     "title": "Best practices for managing API keys",
     "filename": "authentication_api-keys-best-practices.md",
     "size": 4343,
     "url": "https://documentation.s3ns.fr/docs/authentication/api-keys-best-practices",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/api-keys-use": {
     "title": "Use API keys to access APIs",
     "filename": "authentication_api-keys-use.md",
     "size": 7620,
     "url": "https://documentation.s3ns.fr/docs/authentication/api-keys-use",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/application-default-credentials": {
     "title": "How Application Default Credentials works",
     "filename": "authentication_application-default-credentials.md",
     "size": 6592,
     "url": "https://documentation.s3ns.fr/docs/authentication/application-default-credentials",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/client-libraries": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_client-libraries.md",
     "size": 19866,
     "url": "https://documentation.s3ns.fr/docs/authentication/client-libraries",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
     "size": 19889,
     "url": "https://documentation.s3ns.fr/docs/authentication/external/externally-sourced-credentials",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/get-id-token": {
     "title": "Get an ID token",
     "filename": "authentication_get-id-token.md",
-    "size": 17657,
+    "size": 17693,
     "url": "https://documentation.s3ns.fr/docs/authentication/get-id-token",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/mfa-requirement": {
     "title": "2-step verification requirement for Cloud de Confiance by S3NS",
     "filename": "authentication_mfa-requirement.md",
     "size": 15524,
     "url": "https://documentation.s3ns.fr/docs/authentication/mfa-requirement",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/provide-credentials-adc": {
     "title": "Set up Application Default Credentials",
     "filename": "authentication_provide-credentials-adc.md",
     "size": 2781,
     "url": "https://documentation.s3ns.fr/docs/authentication/provide-credentials-adc",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/reauthentication": {
     "title": "Reauthentication",
     "filename": "authentication_reauthentication.md",
     "size": 3697,
     "url": "https://documentation.s3ns.fr/docs/authentication/reauthentication",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/rest": {
     "title": "Authenticate with REST",
     "filename": "authentication_rest.md",
     "size": 15791,
     "url": "https://documentation.s3ns.fr/docs/authentication/rest",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-attached-service-account": {
     "title": "Set up ADC for a resource with an attached service account",
     "filename": "authentication_set-up-adc-attached-service-account.md",
     "size": 4265,
     "url": "https://documentation.s3ns.fr/docs/authentication/set-up-adc-attached-service-account",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-cloud-dev-environment": {
     "title": "Set up ADC for a cloud-based development environment",
     "filename": "authentication_set-up-adc-cloud-dev-environment.md",
     "size": 2090,
     "url": "https://documentation.s3ns.fr/docs/authentication/set-up-adc-cloud-dev-environment",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-containerized-environment": {
     "title": "Set up ADC for a containerized development environment",
     "filename": "authentication_set-up-adc-containerized-environment.md",
     "size": 2172,
     "url": "https://documentation.s3ns.fr/docs/authentication/set-up-adc-containerized-environment",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-local-dev-environment": {
     "title": "Set up ADC for a local development environment",
     "filename": "authentication_set-up-adc-local-dev-environment.md",
     "size": 6906,
     "url": "https://documentation.s3ns.fr/docs/authentication/set-up-adc-local-dev-environment",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-on-premises": {
     "title": "Set up ADC for on-premises or another cloud provider",
     "filename": "authentication_set-up-adc-on-premises.md",
     "size": 3592,
     "url": "https://documentation.s3ns.fr/docs/authentication/set-up-adc-on-premises",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/token-types": {
     "title": "Token types",
     "filename": "authentication_token-types.md",
     "size": 30863,
     "url": "https://documentation.s3ns.fr/docs/authentication/token-types",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/tokens": {
     "title": "Tokens overview",
     "filename": "authentication_tokens.md",
     "size": 5186,
     "url": "https://documentation.s3ns.fr/docs/authentication/tokens",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/troubleshoot-adc": {
     "title": "Troubleshoot your ADC setup",
     "filename": "authentication_troubleshoot-adc.md",
     "size": 7529,
     "url": "https://documentation.s3ns.fr/docs/authentication/troubleshoot-adc",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/use-service-account-impersonation": {
     "title": "Use service account impersonation",
     "filename": "authentication_use-service-account-impersonation.md",
     "size": 7972,
     "url": "https://documentation.s3ns.fr/docs/authentication/use-service-account-impersonation",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/compute-area": {
     "title": "Compute",
@@ -1313,7 +1313,7 @@
     "filename": "get-started-tpc_setup-gcloud.md",
     "size": 4297,
     "url": "https://documentation.s3ns.fr/docs/get-started-tpc/setup-gcloud",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/get-started-tpc/suggested-tutorials": {
     "title": "Suggested tutorials",
@@ -1334,7 +1334,7 @@
     "filename": "get-started_access-apis.md",
     "size": 3134,
     "url": "https://documentation.s3ns.fr/docs/get-started/access-apis",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/get-started/authentication": {
     "title": "Authentication basics",
@@ -1355,7 +1355,7 @@
     "filename": "get-started_developer-environment.md",
     "size": 6435,
     "url": "https://documentation.s3ns.fr/docs/get-started/developer-environment",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/get-started/interact-with-resources": {
     "title": "Ways to interact with Cloud de Confiance by S3NS",
@@ -1367,9 +1367,9 @@
   "/docs/get-started/learn-about-billing": {
     "title": "Learn about Cloud Billing",
     "filename": "get-started_learn-about-billing.md",
-    "size": 7565,
+    "size": 7568,
     "url": "https://documentation.s3ns.fr/docs/get-started/learn-about-billing",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/get-started/required-domains": {
     "title": "Allow access to Cloud de Confiance by S3NS domains",
@@ -1388,9 +1388,9 @@
   "/docs/networking": {
     "title": "Networking technologies",
     "filename": "networking.md",
-    "size": 5838,
+    "size": 6094,
     "url": "https://documentation.s3ns.fr/docs/networking",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/docs/observability": {
     "title": "Observability and monitoring",
@@ -1402,9 +1402,9 @@
   "/docs/overview/cloud-platform-services": {
     "title": "Products and Services",
     "filename": "overview_cloud-platform-services.md",
-    "size": 3135,
+    "size": 3224,
     "url": "https://documentation.s3ns.fr/docs/overview/cloud-platform-services",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-07"
   },
   "/docs/overview/gcd-documentation": {
     "title": "About Cloud de Confiance by S3NS documentation",
@@ -1570,7 +1570,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 132641,
+    "size": 132339,
     "url": "https://documentation.s3ns.fr/docs/quotas/reference/libraries",
     "last_updated": "2026-12-05"
   },
@@ -1962,9 +1962,9 @@
   "/filestore/docs/mounting-fileshares": {
     "title": "Mounting file shares on Compute Engine clients",
     "filename": "filestore_mounting-fileshares.md",
-    "size": 24820,
+    "size": 24691,
     "url": "https://documentation.s3ns.fr/filestore/docs/mounting-fileshares",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/filestore/docs/overview": {
     "title": "Filestore overview",
@@ -2022,110 +2022,82 @@
     "url": "https://documentation.s3ns.fr/firewall/docs/tpc-differences",
     "last_updated": "2026-12-03"
   },
-  "/gemini-enterprise-agent-platform": {
-    "title": "Gemini Enterprise Agent Platform",
-    "filename": "gemini-enterprise-agent-platform.md",
-    "size": 1568,
-    "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform",
-    "last_updated": "2026-12-03"
-  },
   "/gemini-enterprise-agent-platform/machine-learning/model-registry/introduction": {
     "title": "Introduction to Model Registry",
     "filename": "gemini-enterprise-agent-platform_machine-learning_model-registry_introduction.md",
-    "size": 3129,
+    "size": 3098,
     "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform/machine-learning/model-registry/introduction",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/gemini-enterprise-agent-platform/machine-learning/predictions": {
-    "title": "Overview of getting inferences on Agent Platform",
+    "title": "Overview of getting inferences on Gemini platform",
     "filename": "gemini-enterprise-agent-platform_machine-learning_predictions.md",
-    "size": 3682,
+    "size": 3635,
     "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform/machine-learning/predictions",
-    "last_updated": "2026-12-05"
-  },
-  "/gemini-enterprise-agent-platform/models/model-garden/explore-models": {
-    "title": "Overview of Model Garden",
-    "filename": "gemini-enterprise-agent-platform_models_model-garden_explore-models.md",
-    "size": 5341,
-    "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform/models/model-garden/explore-models",
-    "last_updated": "2026-12-05"
-  },
-  "/gemini-enterprise-agent-platform/models/open-models/choose-serving-option": {
-    "title": "Open models overview",
-    "filename": "gemini-enterprise-agent-platform_models_open-models_choose-serving-option.md",
-    "size": 6689,
-    "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform/models/open-models/choose-serving-option",
-    "last_updated": "2026-12-05"
-  },
-  "/gemini-enterprise-agent-platform/overview": {
-    "title": "Agent Platform overview",
-    "filename": "gemini-enterprise-agent-platform_overview.md",
-    "size": 1445,
-    "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform/overview",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/gemini-enterprise-agent-platform/tpc-differences": {
-    "title": "Agent Platform in Cloud de Confiance versus Google Cloud",
+    "title": "Gemini platform in Cloud de Confiance versus Google Cloud",
     "filename": "gemini-enterprise-agent-platform_tpc-differences.md",
-    "size": 7323,
+    "size": 7380,
     "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform/tpc-differences",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs": {
     "title": "Identity and Access Management documentation",
     "filename": "iam.md",
     "size": 4053,
     "url": "https://documentation.s3ns.fr/iam/docs",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/attach-service-accounts": {
     "title": "Attach service accounts to resources",
     "filename": "iam_attach-service-accounts.md",
     "size": 20416,
     "url": "https://documentation.s3ns.fr/iam/docs/attach-service-accounts",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/configuring-temporary-access": {
     "title": "Configure temporary access",
     "filename": "iam_configuring-temporary-access.md",
     "size": 27773,
     "url": "https://documentation.s3ns.fr/iam/docs/configuring-temporary-access",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/creating-custom-roles": {
     "title": "Create and manage custom roles",
     "filename": "iam_creating-custom-roles.md",
     "size": 148184,
     "url": "https://documentation.s3ns.fr/iam/docs/creating-custom-roles",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/grant-role-console": {
     "title": "Quickstart: Grant roles in the Cloud de Confiance console",
     "filename": "iam_grant-role-console.md",
     "size": 7113,
     "url": "https://documentation.s3ns.fr/iam/docs/grant-role-console",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
     "size": 89940,
     "url": "https://documentation.s3ns.fr/iam/docs/granting-changing-revoking-access",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/manage-access-other-resources": {
-    "title": "Manage access to other resources",
+    "title": "Manage access to resources that accept allow policies",
     "filename": "iam_manage-access-other-resources.md",
-    "size": 24469,
+    "size": 26219,
     "url": "https://documentation.s3ns.fr/iam/docs/manage-access-other-resources",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/permissions-change-log": {
     "title": "IAM permissions change log",
     "filename": "iam_permissions-change-log.md",
     "size": 2421948,
     "url": "https://documentation.s3ns.fr/iam/docs/permissions-change-log",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/reference/rest": {
     "title": "Identity and Access Management (IAM) API",
@@ -2139,56 +2111,56 @@
     "filename": "iam_release-notes.md",
     "size": 5857,
     "url": "https://documentation.s3ns.fr/iam/docs/release-notes",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/roles-overview": {
     "title": "Roles overview",
     "filename": "iam_roles-overview.md",
     "size": 22278,
     "url": "https://documentation.s3ns.fr/iam/docs/roles-overview",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/service-account-creds": {
     "title": "Service account credentials",
     "filename": "iam_service-account-creds.md",
     "size": 13497,
     "url": "https://documentation.s3ns.fr/iam/docs/service-account-creds",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/service-accounts-create": {
     "title": "Create service accounts",
     "filename": "iam_service-accounts-create.md",
     "size": 28940,
     "url": "https://documentation.s3ns.fr/iam/docs/service-accounts-create",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/service-agents": {
     "title": "Service agents",
     "filename": "iam_service-agents.md",
     "size": 111938,
     "url": "https://documentation.s3ns.fr/iam/docs/service-agents",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/tpc-differences": {
     "title": "IAM in Cloud de Confiance versus Google Cloud",
     "filename": "iam_tpc-differences.md",
     "size": 5738,
     "url": "https://documentation.s3ns.fr/iam/docs/tpc-differences",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/workforce-identity-federation": {
     "title": "Workforce Identity Federation",
     "filename": "iam_workforce-identity-federation.md",
     "size": 25579,
     "url": "https://documentation.s3ns.fr/iam/docs/workforce-identity-federation",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/workload-identity-federation": {
     "title": "Workload Identity Federation",
     "filename": "iam_workload-identity-federation.md",
     "size": 14082,
     "url": "https://documentation.s3ns.fr/iam/docs/workload-identity-federation",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/write-policy-client-libraries": {
     "title": "Quickstart: Write an allow policy by using client libraries",
@@ -2328,7 +2300,7 @@
     "filename": "load-balancing_release-notes.md",
     "size": 21831,
     "url": "https://documentation.s3ns.fr/load-balancing/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/load-balancing/docs/tpc-differences": {
     "title": "Cloud Load Balancing in Cloud de Confiance versus Google Cloud",
@@ -2547,6 +2519,13 @@
     "url": "https://documentation.s3ns.fr/network-connectivity/docs/interconnect/tpc-differences",
     "last_updated": "2026-12-03"
   },
+  "/network-connectivity/docs/network-connectivity-center": {
+    "title": "Network Connectivity Center documentation",
+    "filename": "network-connectivity_network-connectivity-center.md",
+    "size": 4054,
+    "url": "https://documentation.s3ns.fr/network-connectivity/docs/network-connectivity-center",
+    "last_updated": "2026-12-03"
+  },
   "/network-connectivity/docs/release-notes": {
     "title": "Release notes",
     "filename": "network-connectivity_release-notes.md",
@@ -2627,9 +2606,9 @@
   "/products": {
     "title": "Products and Services",
     "filename": "products.md",
-    "size": 3106,
+    "size": 3195,
     "url": "https://documentation.s3ns.fr/products",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-07"
   },
   "/pubsub/docs": {
     "title": "Pub/Sub documentation",
@@ -2711,9 +2690,9 @@
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 194617,
+    "size": 160799,
     "url": "https://documentation.s3ns.fr/release-notes",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2837,9 +2816,9 @@
   "/run/docs/execute/jobs-on-schedule": {
     "title": "Execute jobs on a schedule",
     "filename": "run_execute_jobs-on-schedule.md",
-    "size": 6362,
+    "size": 6372,
     "url": "https://documentation.s3ns.fr/run/docs/execute/jobs-on-schedule",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-08"
   },
   "/run/docs/overview/what-is-cloud-run": {
     "title": "What is Cloud Run",
@@ -3238,14 +3217,14 @@
     "filename": "sql_release-notes.md",
     "size": 65448,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
     "filename": "sql_tpc-differences.md",
-    "size": 7451,
+    "size": 7359,
     "url": "https://documentation.s3ns.fr/sql/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/storage-transfer/docs": {
     "title": "Storage Transfer Service",

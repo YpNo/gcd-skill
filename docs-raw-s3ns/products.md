@@ -1,7 +1,7 @@
 # Products and Services
 
 Source: https://documentation.s3ns.fr/products
-Last updated: 2026-12-01
+Last updated: 2026-12-07
 
 - 
 
@@ -118,6 +118,8 @@ see
 - [Managed Service for Apache Airflow](/composer/docs)
 
 - [Managed Service for Apache Spark](/managed-spark/docs)
+
+- [Network Connectivity Center](/network-connectivity/docs/network-connectivity-center)
 
 - Networking
 

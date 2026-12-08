@@ -1,7 +1,7 @@
-# Overview of getting inferences on Agent Platform
+# Overview of getting inferences on Gemini platform
 
 Source: https://documentation.s3ns.fr/gemini-enterprise-agent-platform/machine-learning/predictions
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/gemini-enterprise-agent-platform/tpc-differences) for more details.
 
@@ -86,7 +86,7 @@ AI and ML
 
 [
 
-Gemini Enterprise Agent Platform
+Gemini platform
 
 ](https://documentation.s3ns.fr/gemini-enterprise-agent-platform)
 
@@ -108,7 +108,7 @@ Gemini Enterprise Agent Platform
 
 Models
 
-](https://documentation.s3ns.fr/gemini-enterprise-agent-platform/models)
+](https://documentation.s3ns.fr/gemini/platform/models)
 
 
 
@@ -121,7 +121,7 @@ Models
 
 
 
-# Overview of getting inferences on Agent Platform 
+# Overview of getting inferences on Gemini platform 
 
 
 
@@ -141,9 +141,9 @@ Models
 
 An inference is the output of a trained machine learning model. This page
 provides an overview of the workflow for getting inferences from your models on
-Gemini Enterprise Agent Platform.
+Gemini platform.
 
-Agent Platform supports online inferences:
+Gemini platform supports online inferences:
 
 
 - 
@@ -198,4 +198,4 @@ inferences](/gemini-enterprise-agent-platform/machine-learning/predictions/get-o
 - Learn about [Compute resources for
 inference](/gemini-enterprise-agent-platform/machine-learning/predictions/configure-compute).
 
-- Learn about [Agent Platform differences in Cloud de Confiance versus Google Cloud](/gemini-enterprise-agent-platform/tpc-differences).
+- Learn about [Gemini platform differences in Cloud de Confiance versus Google Cloud](/gemini-enterprise-agent-platform/tpc-differences).

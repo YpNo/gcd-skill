@@ -1,7 +1,7 @@
 # Products and Services
 
 Source: https://berlin.devsitetest.how/docs/overview/cloud-platform-services
-Last updated: 2026-12-01
+Last updated: 2026-12-07
 
 - 
 
@@ -114,6 +114,8 @@ Documentation
 - [Managed Service for Apache Airflow](/composer/docs)
 
 - [Managed Service for Apache Spark](/managed-spark/docs)
+
+- [Network Connectivity Center](/network-connectivity/docs/network-connectivity-center)
 
 - Networking
 

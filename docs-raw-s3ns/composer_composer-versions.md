@@ -1,7 +1,7 @@
 # Managed Service for Apache Airflow version list
 
 Source: https://documentation.s3ns.fr/composer/docs/composer-versions
-Last updated: 2026-12-03
+Last updated: 2026-12-07
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/composer/docs/tpc-differences) for more details.
 
@@ -324,12 +324,39 @@ Notes |
 
 
 | 
+composer-3-airflow-3.3.1-build.12 | 
+3.12.16 | 
+[See packages](/composer/docs/versions-packages#composer-3-airflow-3-3-1-build-12) | 
+December 02, 2026 | 
+December 02, 2027 | 
+Latest build | 
+|
+
+| 
+composer-3-airflow-3.2.2-build.16 | 
+3.12.16 | 
+[See packages](/composer/docs/versions-packages#composer-3-airflow-3-2-2-build-16) | 
+December 02, 2026 | 
+December 02, 2027 | 
+Latest build | 
+|
+
+| 
+composer-3-airflow-2.11.1-build.29 | 
+3.12.16 | 
+[See packages](/composer/docs/versions-packages#composer-3-airflow-2-11-1-build-29) | 
+December 02, 2026 | 
+December 02, 2027 | 
+Latest build, Default build | 
+|
+
+| 
 composer-3-airflow-3.3.1-build.10 | 
 3.11.8 | 
 [See packages](/composer/docs/versions-packages#composer-3-airflow-3-3-1-build-10) | 
 November 20, 2026 | 
 November 20, 2027 | 
-Latest build, Extended upgrade timeline version | 
+Extended upgrade timeline version | 
 |
 
 | 
@@ -338,7 +365,7 @@ composer-3-airflow-3.2.2-build.14 |
 [See packages](/composer/docs/versions-packages#composer-3-airflow-3-2-2-build-14) | 
 November 20, 2026 | 
 November 20, 2027 | 
-Latest build, Extended upgrade timeline version | 
+Extended upgrade timeline version | 
 |
 
 | 
@@ -347,7 +374,7 @@ composer-3-airflow-2.11.1-build.27 |
 [See packages](/composer/docs/versions-packages#composer-3-airflow-2-11-1-build-27) | 
 November 20, 2026 | 
 November 20, 2027 | 
-Latest build, Default build, Extended upgrade timeline version | 
+Extended upgrade timeline version | 
 |
 
 | 
@@ -114588,12 +114615,21 @@ Notes |
 
 
 | 
+composer-2.19.0-airflow-2.11.1 | 
+3.12.16 | 
+[See packages](/composer/docs/versions-packages#composer-2-19-0-airflow-2-11-1) | 
+December 02, 2026 | 
+December 02, 2027 | 
+Latest version, Default version | 
+|
+
+| 
 composer-2.18.2-airflow-2.11.1 | 
 3.11.8 | 
 [See packages](/composer/docs/versions-packages#composer-2-18-2-airflow-2-11-1) | 
 November 20, 2026 | 
 November 20, 2027 | 
-Latest version, Default version, Extended upgrade timeline version | 
+Extended upgrade timeline version | 
 |
 
 | 

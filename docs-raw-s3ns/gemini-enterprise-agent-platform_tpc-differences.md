@@ -1,7 +1,7 @@
-# Agent Platform in Cloud de Confiance versus Google Cloud
+# Gemini platform in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/gemini-enterprise-agent-platform/tpc-differences
-Last updated: 2026-12-04
+Last updated: 2026-12-07
 
 - 
 
@@ -71,7 +71,7 @@ AI and ML
 
 [
 
-Gemini Enterprise Agent Platform
+Gemini platform
 
 ](https://documentation.s3ns.fr/gemini-enterprise-agent-platform)
 
@@ -80,14 +80,7 @@ Gemini Enterprise Agent Platform
 
 
 
-
-
-
-
-
-
-# Agent Platform in Cloud de Confiance versus Google Cloud 
-
+- 
 
 
 
@@ -96,6 +89,11 @@ Gemini Enterprise Agent Platform
 
 
 
+[
+
+Overview
+
+](https://documentation.s3ns.fr/gemini/platform)
 
 
 
@@ -104,15 +102,37 @@ Gemini Enterprise Agent Platform
 
 
 
-Gemini Enterprise Agent Platform is a platform for building, deploying, and managing generative AI applications.
+
+
+
+
+# Gemini platform in Cloud de Confiance versus Google Cloud 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gemini platform is a platform for building, deploying, and managing generative AI applications.
 This page describes the differences between the
-Cloud de Confiance and Google Cloud versions of Agent Platform.
+Cloud de Confiance and Google Cloud versions of Gemini platform.
 
 
 
-For more detailed information about Agent Platform, see the
-[Agent Platform overview](/gemini-enterprise-agent-platform/overview) and the rest of the
-Agent Platform documentation.
+For more detailed information about Gemini platform, see the
+[Gemini platform overview](/gemini-enterprise-agent-platform/overview) and the rest of the
+Gemini platform documentation.
 
 
 
@@ -121,7 +141,7 @@ Agent Platform documentation.
 
 
 
-There are some differences between the Cloud de Confiance version of Agent Platform and
+There are some differences between the Cloud de Confiance version of Gemini platform and
 the Google Cloud version.
 Some notable differences include the following:
 
@@ -133,7 +153,7 @@ Some notable differences include the following:
 - Only [Model Garden](/gemini-enterprise-agent-platform/models/model-garden/explore-models),
 [Model Registry on Gemini Enterprise Agent Platform](/gemini-enterprise-agent-platform/machine-learning/model-registry/introduction),
 and [Online inference (predictions)](/gemini-enterprise-agent-platform/machine-learning/predictions)
-are available in Cloud de Confiance. Other components and features of Agent Platform are unavailable.
+are available in Cloud de Confiance. Other components and features of Gemini platform are unavailable.
 
 - The Agent Platform SDK (Vertex AI SDK) and Google Gen AI SDK are unavailable. Supported interfaces are the Cloud de Confiance console, the Google Cloud CLI (`gcloud` CLI), and the REST API.
 
@@ -153,7 +173,7 @@ general differences between Cloud de Confiance and Google Cloud](/docs/overview/
 
 
 
-If you would like to use a particular Agent Platform feature that isn't currently
+If you would like to use a particular Gemini platform feature that isn't currently
 available in Cloud de Confiance, contact
 [Cloud de Confiance support](https://support.s3ns.fr).
 To be notified when new features roll out in Cloud de Confiance, subscribe to the
@@ -184,7 +204,7 @@ The Agent Platform SDK (Vertex AI SDK) and Google Gen AI SDK are unavailable in 
 | 
 **Unavailable components** | 
 
-The following components of Agent Platform are unavailable in Cloud de Confiance: all components other than Model Garden, Model Registry, and Online inference.
+The following components of Gemini platform are unavailable in Cloud de Confiance: all components other than Model Garden, Model Registry, and Online inference.
 | 
 |
 
@@ -260,7 +280,7 @@ Only self-deploy options are available. Model-as-a-Service is unavailable.
 | 
 **Deployment targets** | 
 
-Deploying models from Model Garden to Google Kubernetes Engine (GKE) is unavailable (only deployment to an Agent Platform endpoint is supported).
+Deploying models from Model Garden to Google Kubernetes Engine (GKE) is unavailable (only deployment to an Gemini platform endpoint is supported).
 | 
 |
 
@@ -402,7 +422,7 @@ Specifically, only synchronous `Predict` and `RawPredict` prediction methods are
 
 
 
-The following information might also affect how you use and design for Agent Platform
+The following information might also affect how you use and design for Gemini platform
 in Cloud de Confiance by S3NS. These guides include general information about working in Cloud de Confiance,
 including documentation, security and access control, billing, tooling, and service usage.
 

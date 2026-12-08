@@ -1,7 +1,7 @@
 # Cloud Billing overview
 
 Source: https://berlin.devsitetest.how/billing/docs/concepts
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 - 
 
@@ -125,8 +125,8 @@ Guides
 
 
 Cloud Billing is a collection of tools that help you track and
-understand your Google Cloud Dedicated spending, pay your bill, and optimize
-your costs.
+understand your Google Cloud Dedicated spending, pay your bill, and control and
+optimize your costs.
 
 This document covers the following topics:
 
@@ -151,7 +151,8 @@ A *Cloud Billing account* is set up in Google Cloud Dedicated and defines
 who pays for a given set of Google Cloud Dedicated resources.
 
 This account is used to track all of the costs (charges and savings) incurred by
-your Google Cloud Dedicated usage in all projects linked to the Cloud Billing account.
+your Google Cloud Dedicated usage in all projects linked to the
+Cloud Billing account.
 
 [Access control to a Cloud Billing account](/billing/docs/how-to/billing-access) 
 is established by IAM roles.

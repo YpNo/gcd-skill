@@ -165,13 +165,13 @@ Every item in the sovereign cloud docs "Technology Areas" menu is covered:
 Each available service has its `tpc-differences` page plus region-specific sub-pages scraped and synchronized into `references/product-differences.md`:
 
 <!-- AUTO-SYNC:COVERAGE-TABLE:START -->
-Total scraped pages: **493** in `docs-raw/` (Berlin GCD) and **492** in `docs-raw-s3ns/` (S3NS Cloud de Confiance).
+Total scraped pages: **490** in `docs-raw/` (Berlin GCD) and **489** in `docs-raw-s3ns/` (S3NS Cloud de Confiance).
 
 | Product | Berlin Pages | S3NS Pages | S3NS SecNumCloud 3.2 | Includes |
 |---|---:|---:|---|---|
 | Access Context Manager | 8 | 8 | Qualifié SecNumCloud 3.2 | Landing, differences, access levels, policies |
 | Access Transparency | 7 | 7 | Qualification en cours | Landing, overview, logs, access approvals |
-| Agent Platform (Gemini Enterprise Agent Platform) | 7 | 7 | Qualification en cours | Landing, differences, Model Garden, online inference, open-weight models |
+| Agent Platform (Gemini Enterprise Agent Platform) | 3 | 3 | Qualification en cours | Landing, differences, Model Garden, online inference, open-weight models |
 | API Keys | 4 | 4 | — | Landing, API key restrictions, quotas, REST reference |
 | Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | Landing, differences, Docker/Apt/NPM/Yum, access control, quickstarts |
 | BigQuery | 16 | 16 | Qualifié SecNumCloud 3.2 | Landing, differences, bq CLI, quotas, quickstarts, data loading, reservations |

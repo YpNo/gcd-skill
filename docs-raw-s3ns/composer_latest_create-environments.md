@@ -1,7 +1,7 @@
 # Create Managed Service for Apache Airflow environments
 
 Source: https://documentation.s3ns.fr/composer/docs/latest/create-environments
-Last updated: 2026-12-03
+Last updated: 2026-12-07
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/composer/docs/tpc-differences) for more details.
 
@@ -327,7 +327,7 @@ Example:
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " 
 example-account@example-project. s3ns.iam.gserviceaccount.com
 " 
@@ -396,7 +396,7 @@ Example:
 "name" : "projects/example-project/locations/us-central1/environments/example-environment" , 
 "config" : { 
 "softwareConfig" : { 
-"imageVersion" : "composer-3-airflow-2.11.1-build.27" 
+"imageVersion" : "composer-3-airflow-2.11.1-build.29" 
 }, 
 "nodeConfig" : { 
 "serviceAccount" : " 
@@ -471,7 +471,7 @@ region = "us-central1"
 
 config { 
 software_config { 
-image_version = "composer-3-airflow-2.11.1-build.27" 
+image_version = "composer-3-airflow-2.11.1-build.29" 
 } 
 node_config { 
 service_account = " 
@@ -831,7 +831,7 @@ environment's cluster runs at most this number of workers.
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --environment-size ENVIRONMENT_SIZE \ 
 --scheduler-count SCHEDULER_COUNT \ 
@@ -939,7 +939,7 @@ Example:
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " 
 example-account@example-project. s3ns.iam.gserviceaccount.com
 " \ 
@@ -1595,7 +1595,7 @@ For more information about `--triggerer-count`, `--triggerer-cpu`, and
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --enable-high-resilience \ 
 --enable-private-environment \ 
@@ -1730,7 +1730,7 @@ specifies a preferred Cloud SQL zone.
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --cloud-sql-preferred-zone SQL_ZONE 
 ```
@@ -1747,7 +1747,7 @@ Example:
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " 
 example-account@example-project. s3ns.iam.gserviceaccount.com
 " \ 
@@ -1934,7 +1934,7 @@ with a connected VPC network)
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --enable-private-environment \ 
 --network NETWORK_ID \ 
@@ -1986,7 +1986,7 @@ node VMs.
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --tags TAGS 
 ```
@@ -2002,7 +2002,7 @@ Example:
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --tags group1,production
 ```
 
@@ -2177,7 +2177,7 @@ ranges. To specify several IP ranges, use this argument multiple times.
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --web-server-allow-ip ip_range = WS_IP_RANGE ,description = WS_RANGE_DESCRIPTION 
 ```
 
@@ -2195,7 +2195,7 @@ Example:
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " 
 example-account@example-project. s3ns.iam.gserviceaccount.com
 " \ 
@@ -2440,7 +2440,7 @@ for Airflow configuration overrides.
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --env-variables ENV_VARS \ 
 --airflow-configs CONFIG_OVERRIDES 
@@ -2463,7 +2463,7 @@ Example:
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " 
 example-account@example-project. s3ns.iam.gserviceaccount.com
 " \ 
@@ -2701,7 +2701,7 @@ the [maintenance window recurrence](/kubernetes-engine/docs/how-to/maintenance-w
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --maintenance-window-start ' DATETIME_START ' \ 
 --maintenance-window-end ' DATETIME_END ' \ 
@@ -2745,7 +2745,7 @@ date is ignored.
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " 
 example-account@example-project. s3ns.iam.gserviceaccount.com
 " \ 
@@ -2956,7 +2956,7 @@ argument disables the data lineage integration.
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --disable-cloud-data-lineage-integration
 ```
@@ -2974,7 +2974,7 @@ Example:
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " 
 example-account@example-project. s3ns.iam.gserviceaccount.com
 " \ 
@@ -3047,7 +3047,7 @@ When you create an environment, the `--labels` argument specifies a comma-separa
 ```
 gcloud composer environments create ENVIRONMENT_NAME \ 
 --location LOCATION \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " SERVICE_ACCOUNT " \ 
 --labels LABELS 
 ```
@@ -3064,7 +3064,7 @@ Example:
 ```
 gcloud composer environments create example-environment \ 
 --location us-central1 \ 
---image-version composer-3-airflow-2.11.1-build.27 \ 
+--image-version composer-3-airflow-2.11.1-build.29 \ 
 --service-account " 
 example-account@example-project. s3ns.iam.gserviceaccount.com
 " \ 

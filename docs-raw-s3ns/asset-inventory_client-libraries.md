@@ -1297,7 +1297,7 @@ print ( asset )
 ```
 require "google/cloud/asset" 
 
-asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
+asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
 # project_id = 'YOUR_PROJECT_ID' 
 formatted_parent = asset_service . [ project_path ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset-V1-AssetService-Paths.html) project : project_id 
 

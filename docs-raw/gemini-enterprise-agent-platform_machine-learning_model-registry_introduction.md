@@ -1,7 +1,7 @@
 # Introduction to Model Registry
 
 Source: https://berlin.devsitetest.how/gemini-enterprise-agent-platform/machine-learning/model-registry/introduction
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/gemini-enterprise-agent-platform/tpc-differences) for more details.
 
@@ -86,7 +86,7 @@ AI and ML
 
 [
 
-Gemini Enterprise Agent Platform
+Gemini platform
 
 ](https://berlin.devsitetest.how/gemini-enterprise-agent-platform)
 
@@ -108,7 +108,7 @@ Gemini Enterprise Agent Platform
 
 Models
 
-](https://berlin.devsitetest.how/gemini-enterprise-agent-platform/models)
+](https://berlin.devsitetest.how/gemini/platform/models)
 
 
 
@@ -177,7 +177,7 @@ model versions.
 
 Knowledge Catalog is a platform for storing, managing, and accessing your
 metadata. Knowledge Catalog provides a way to search
-for your Agent Platform models across projects and regions.
+for your Gemini platform models across projects and regions.
 
 For more information, see [About data catalog management in
 Knowledge Catalog](/dataplex/docs/catalog-overview).
@@ -186,13 +186,13 @@ Knowledge Catalog](/dataplex/docs/catalog-overview).
 
 To get started using Model Registry, see:
 
-- [Import models to Agent Platform](/gemini-enterprise-agent-platform/machine-learning/model-registry/import-model)
+- [Import models to Gemini platform](/gemini-enterprise-agent-platform/machine-learning/model-registry/import-model)
 
 - [Model versioning with Model Registry](/gemini-enterprise-agent-platform/machine-learning/model-registry/versioning)
 
 - [How to use model version aliases](/gemini-enterprise-agent-platform/machine-learning/model-registry/model-alias)
 
-- Learn about [Agent Platform differences in Google Cloud Dedicated versus Google Cloud](/gemini-enterprise-agent-platform/tpc-differences).
+- Learn about [Gemini platform differences in Google Cloud Dedicated versus Google Cloud](/gemini-enterprise-agent-platform/tpc-differences).
 
 - [BigQuery ML and Model Registry](/gemini-enterprise-agent-platform/machine-learning/model-registry/model-registry-bqml)
 

@@ -1,7 +1,7 @@
 # Mounting file shares on Compute Engine clients
 
 Source: https://documentation.s3ns.fr/filestore/docs/mounting-fileshares
-Last updated: 2026-12-03
+Last updated: 2026-12-07
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/filestore/docs/tpc-differences) for more details.
 
@@ -229,22 +229,21 @@ sudo apt-get install nfs-common
 
 ### RHEL/CentOS
 
-Use the following commands to install NFS on Red Hat Enterprise Linux or CentOS.
+Use the following command to install NFS on Red Hat Enterprise Linux
+or CentOS.
 
 
 ```
-sudo yum update &&
 sudo yum install nfs-utils
 ```
 
 
 ### SUSE
 
-Use the following commands to install NFS on SUSE.
+Use the following command to install NFS on SUSE.
 
 
 ```
-sudo zypper update &&
 sudo zypper -n install nfs-client
 ```
 
@@ -564,22 +563,21 @@ sudo apt-get install nfs-common
 
 ### RHEL/CentOS
 
-Use the following commands to install NFS on Red Hat Enterprise Linux or CentOS.
+Use the following command to install NFS on Red Hat Enterprise Linux
+or CentOS.
 
 
 ```
-sudo yum update &&
 sudo yum install nfs-utils
 ```
 
 
 ### SUSE
 
-Use the following commands to install NFS on SUSE.
+Use the following command to install NFS on SUSE.
 
 
 ```
-sudo zypper update &&
 sudo zypper -n install nfs-client
 ```
 
@@ -792,22 +790,21 @@ sudo apt-get install nfs-common
 
 ### RHEL/CentOS
 
-Use the following commands to install NFS on Red Hat Enterprise Linux or CentOS.
+Use the following command to install NFS on Red Hat Enterprise Linux
+or CentOS.
 
 
 ```
-sudo yum update &&
 sudo yum install nfs-utils
 ```
 
 
 ### SUSE
 
-Use the following commands to install NFS on SUSE.
+Use the following command to install NFS on SUSE.
 
 
 ```
-sudo zypper update &&
 sudo zypper -n install nfs-client
 ```
 

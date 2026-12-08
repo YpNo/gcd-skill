@@ -1,7 +1,7 @@
 # Execute jobs on a schedule
 
 Source: https://berlin.devsitetest.how/run/docs/execute/jobs-on-schedule
-Last updated: 2026-12-05
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -179,7 +179,7 @@ for example, `job-scheduler`.
 
 To get the permissions that your service account needs to execute jobs, ask your
 administrator to grant your service account the
-[Jobs Executor](/iam/docs/roles-permissions/run#run.jobsExecutor)
+[Cloud Run Jobs Executor](/iam/docs/roles-permissions/run#run.jobsExecutor)
 (`roles/run.jobsExecutor`) role on your project. For example:
 
 

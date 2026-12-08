@@ -1,7 +1,7 @@
 # Cloud Billing overview
 
 Source: https://documentation.s3ns.fr/billing/docs/concepts
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 - 
 
@@ -125,8 +125,8 @@ Guides
 
 
 Cloud Billing is a collection of tools that help you track and
-understand your Cloud de Confiance spending, pay your bill, and optimize
-your costs.
+understand your Cloud de Confiance spending, pay your bill, and control and
+optimize your costs.
 
 This document covers the following topics:
 
@@ -151,7 +151,8 @@ A *Cloud Billing account* is set up in Cloud de Confiance and defines
 who pays for a given set of Cloud de Confiance resources.
 
 This account is used to track all of the costs (charges and savings) incurred by
-your Cloud de Confiance usage in all projects linked to the Cloud Billing account.
+your Cloud de Confiance usage in all projects linked to the
+Cloud Billing account.
 
 [Access control to a Cloud Billing account](/billing/docs/how-to/billing-access) 
 is established by IAM roles.

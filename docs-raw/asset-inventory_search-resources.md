@@ -1952,7 +1952,7 @@ require "google/cloud/asset"
 # page_size = 'SIZE_OF_EACH_RESULT_PAGE' 
 # page_token = 'TOKEN_PRODUCED_BY_THE_PRECEDING_CALL' 
 # order_by = 'FIELDS_TO_SORT_THE RESULTS' 
-asset_service = Google :: Cloud :: [ Asset ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html) . [ asset_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
+asset_service = Google :: Cloud :: [ Asset ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset.html) . [ asset_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
 
 response = asset_service . search_all_resources ( 
 scope : scope , 

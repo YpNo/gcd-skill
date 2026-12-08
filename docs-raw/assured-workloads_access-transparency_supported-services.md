@@ -1,7 +1,7 @@
 # Supported services
 
 Source: https://berlin.devsitetest.how/assured-workloads/access-transparency/docs/supported-services
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/assured-workloads/access-transparency/docs/tpc-differences) for more details.
 
@@ -1412,6 +1412,25 @@ None
 
 
 Preview
+| 
+
+
+
+None
+
+| 
+|
+
+
+| 
+
+
+[Context-Aware Access](/access-context-manager/docs/securing-console-and-apis)
+| 
+
+
+
+GA
 | 
 
 
@@ -3012,6 +3031,25 @@ None
 
 
 [Speech-to-Text](/speech-to-text)
+| 
+
+
+
+GA
+| 
+
+
+
+None
+
+| 
+|
+
+
+| 
+
+
+[Storage batch operations](/storage/docs/batch-operations/overview)
 | 
 
 
