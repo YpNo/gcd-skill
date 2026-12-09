@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://documentation.s3ns.fr/release-notes
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -118,6 +118,17 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 09, 2026
+
+**Google Kubernetes Engine**
+
+Feature 
+
+
+Network endpoint group (NEG) pre-provisioning is generally available in GKE version 1.36.2-gke.3104000 or later. You can create empty zonal `GCE_VM_IP_PORT` NEGs in specific zones, or in all zones in a region, when you create a Service, regardless of whether the cluster has nodes in those zones. To pre-provision NEGs, add the `zones` parameter to the `cloud.google.com/neg` Service annotation. Pre-provisioning lets you automate infrastructure deployments, such as attaching NEGs to backend services, without waiting for workloads to deploy. For more information, see [Pre-provisioning empty NEGs](/kubernetes-engine/docs/how-to/standalone-neg#pre-provisioning).
 
 
 
@@ -3344,20 +3355,3 @@ Change
 - 1.35 to [1.35.8-gke.1626001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-8-gke-1626001)
 
 - 1.36 to [1.36.4-gke.1495003](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-4-gke-1495003)
-
-
-
-
-## October 10, 2026
-
-**Cloud SQL for MySQL**
-
-Change 
-
-
-MySQL 8.0.46 is now the
-[default minor version](/sql/docs/mysql/db-versions#database-version-support)
-for Cloud SQL for MySQL 8.0.
-
-For more information about minor version support in Cloud SQL for MySQL,
-see [MySQL 8.0](/sql/docs/mysql/db-versions#mysql-8.0).

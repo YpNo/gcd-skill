@@ -1,7 +1,7 @@
 # Dataproc client libraries
 
 Source: https://berlin.devsitetest.how/managed-spark/docs/reference/libraries
-Last updated: 2026-12-06
+Last updated: 2026-12-09
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/managed-spark/docs/tpc-differences) for more details.
 
@@ -547,6 +547,53 @@ gem install google-cloud-dataproc
 For more information, see [Setting Up a Ruby Development Environment](/ruby/docs/setup).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Rust 
+
+
+
+
+
+```
+cargo add google-cloud-dataproc-v1
+```
+
+
+
+
+
+For more information, see [Get started with Rust](/rust/docs/quickstart).
 
 
 
@@ -1287,6 +1334,8 @@ print ( f "Cluster created successfully: { result . cluster_name } " )
 
 
 
+
+
 ## Additional resources
 
 
@@ -1682,4 +1731,55 @@ client library for Ruby:
 
 - [`google-data-dataproc` on Stack Overflow](https://stackoverflow.com/search?q=%5Bgoogle-data-dataproc%5D+%5Bruby%5D) 
 
-- [Source code](https://github.com/googleapis/google-cloud-ruby)
+- [Source code](https://github.com/googleapis/google-cloud-ruby) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Rust 
+
+
+
+
+
+
+The following list contains links to more resources related to the
+client library for Rust:
+
+- [API reference](https://docs.rs/google-cloud-dataproc-v1/latest) 
+
+- [Client libraries best practices](/apis/docs/client-libraries-best-practices) 
+
+- [Issue tracker](https://github.com/googleapis/google-cloud-rust/issues) 
+
+- [`google-data-dataproc` on Stack Overflow](https://stackoverflow.com/search?q=%5Bgoogle-data-dataproc%5D+%5Brust%5D) 
+
+- [Source code](https://github.com/googleapis/google-cloud-rust/tree/main/src/generated/cloud/dataproc/v1)

@@ -1,7 +1,7 @@
 # Build and test Node.js applications
 
 Source: https://documentation.s3ns.fr/build/docs/building/build-nodejs
-Last updated: 2026-12-03
+Last updated: 2026-12-09
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/build/docs/tpc-differences) for more details.
 
@@ -320,7 +320,11 @@ to the `options` section in your config file.
 Once your build completes, you can [view repository details](/artifact-registry/docs/repositories/list-repos)
 in Artifact Registry.
 
-You can also [view build provenance metadata](/build/docs/securing-builds/generate-validate-build-provenance#view) and [validate provenance](/build/docs/securing-builds/generate-validate-build-provenance#validate_provenance).
+You can also view build provenance metadata for
+[container images](/build/docs/securing-builds/generate-validate-build-provenance#view)
+or
+[non-container artifacts](/build/docs/securing-builds/generate-validate-build-provenance#view-standalone),
+and [validate provenance](/build/docs/securing-builds/generate-validate-build-provenance#validate_provenance).
 
 ## Running tests on multiple `node` versions
 

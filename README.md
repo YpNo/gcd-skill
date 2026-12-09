@@ -130,7 +130,7 @@ The skill's reference files are synthesized and automatically synchronized from 
 
 | Reference file | Content |
 |---|---|
-| `product-differences.md` | Per-product sovereign cloud vs GCP differences across all 41 product `tpc-differences` pages (Compute, BigQuery, Bigtable, Cloud Run, GKE, IAM, Secret Manager, Composer, Managed Spark, Filestore, Storage Transfer, Networking, etc.) |
+| `product-differences.md` | Per-product sovereign cloud vs GCP differences across all 42 product `tpc-differences` pages (Compute, BigQuery, Bigtable, Cloud Run, GKE, IAM, Secret Manager, Composer, Managed Spark, Filestore, Storage Transfer, Networking, etc.) |
 | `services.md` | Complete catalog of available and unavailable services by Technology Area, plus auto-synced documentation inventory |
 | `terraform.md` | Provider config, state storage, resources, best practices |
 | `quotas.md` | Quota management, monitoring, gcloud CLI examples |
@@ -165,13 +165,13 @@ Every item in the sovereign cloud docs "Technology Areas" menu is covered:
 Each available service has its `tpc-differences` page plus region-specific sub-pages scraped and synchronized into `references/product-differences.md`:
 
 <!-- AUTO-SYNC:COVERAGE-TABLE:START -->
-Total scraped pages: **490** in `docs-raw/` (Berlin GCD) and **489** in `docs-raw-s3ns/` (S3NS Cloud de Confiance).
+Total scraped pages: **494** in `docs-raw/` (Berlin GCD) and **493** in `docs-raw-s3ns/` (S3NS Cloud de Confiance).
 
 | Product | Berlin Pages | S3NS Pages | S3NS SecNumCloud 3.2 | Includes |
 |---|---:|---:|---|---|
 | Access Context Manager | 8 | 8 | Qualifié SecNumCloud 3.2 | Landing, differences, access levels, policies |
 | Access Transparency | 7 | 7 | Qualification en cours | Landing, overview, logs, access approvals |
-| Agent Platform (Gemini Enterprise Agent Platform) | 3 | 3 | Qualification en cours | Landing, differences, Model Garden, online inference, open-weight models |
+| Agent Platform (Gemini Enterprise Agent Platform) | 6 | 6 | Qualification en cours | Landing, differences, Model Garden, online inference, open-weight models |
 | API Keys | 4 | 4 | — | Landing, API key restrictions, quotas, REST reference |
 | Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | Landing, differences, Docker/Apt/NPM/Yum, access control, quickstarts |
 | BigQuery | 16 | 16 | Qualifié SecNumCloud 3.2 | Landing, differences, bq CLI, quotas, quickstarts, data loading, reservations |
@@ -197,6 +197,7 @@ Total scraped pages: **490** in `docs-raw/` (Berlin GCD) and **489** in `docs-ra
 | Compute Engine | 12 | 12 | Qualifié SecNumCloud 3.2 | Landing, differences, C3/M3/A3 VMs, Hyperdisk, Shielded VM, OS images |
 | Container-Optimized OS | 3 | 3 | Qualifié SecNumCloud 3.2 | Landing, differences, H100 GPU drivers, release notes |
 | Filestore | 16 | 16 | Qualification en cours | Landing, differences, Regional tier NFS, Direct Peering, GKE CSI |
+| Gemini platform | 1 | 1 | — | Landing, differences, guides, release notes |
 | Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | Landing, differences, Autopilot clusters, Workload Identity, Storage FUSE |
 | IAM | 18 | 18 | Qualifié SecNumCloud 3.2 | Landing, differences, Workforce/Workload Identity, service accounts, custom roles |
 | Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | Landing, differences, Composer 3 HA environments, DAGs, plugins |

@@ -1,7 +1,7 @@
 # Understanding and using Access Transparency logs
 
 Source: https://documentation.s3ns.fr/assured-workloads/access-transparency/docs/reading-logs
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 - 
 
@@ -133,11 +133,9 @@ insertId : "abcdefg12345"
 jsonPayload : { 
 @ type : "type.googleapis.com/google.cloud.audit.TransparencyLog" 
 location : { 
-principalOfficeCountry : "US" 
-principalEmployingEntity : "Google LLC" 
-principalPhysicalLocationCountry : "CA" 
+principalOfficeCountry : "??" 
+principalPhysicalLocationCountry : "??" 
 } 
-principalJobTitle : "Engineering" 
 product : [ 
 0 : "Cloud Storage" 
 ] 
@@ -145,24 +143,12 @@ reason : [
 detail : "Case number: bar123" 
 type : "CUSTOMER_INITIATED_SUPPORT" 
 ] 
-permissionDetails :[ 
-0 : { 
-permissionType : "DATA_READ" 
-logAccessed : true 
-} 
-1 : { 
-permissionType : "ADMIN_READ" 
-} 
-] 
 eventId : "asdfg12345asdfg12345asdfg12345" 
 accesses : [ 
 0 : { 
 methodName : "GoogleInternal.Read" 
 resourceName : "//googleapis.com/storage/buckets/ BUCKET_NAME /objects/foo123" 
 } 
-] 
-accessApprovals : [ 
-0 : "projects/123/approvalRequests/abcdef12345" 
 ] 
 } 
 logName : "projects/ PROJECT_ID /logs/cloudaudit.googleapis.com %2F access_transparency" 
@@ -206,32 +192,39 @@ Access Transparency log identifier. |
 
 | 
 `principalOfficeCountry` | 
-ISO 3166-1 alpha-2 country code of country in which the accessor has
-a permanent desk, `??` if location not available, or
-3-character continent identifier where S3NS personnel are in a
-low-population country. | 
+
+
+This field isn't available and always displays `??`.
+
+| 
 |
 
 | 
 `principalEmployingEntity` | 
-The entity that employs the S3NS personnel making the access
+
+
+The entity that employs the personnel making the access. This field
+isn't currently populated and doesn't appear in log entries.
 
 | 
 |
 
 | 
 `principalPhysicalLocationCountry` | 
-ISO 3166-1 alpha-2 country code of country from which access was made,
-`??` if location not available, or 3-character continent
-identifier where S3NS personnel are in a low-population country. | 
+
+
+This field isn't available and always displays `??`.
+
+| 
 |
 
 | 
 `principalJobTitle` | 
-The job family of the S3NS identity making the access.
 
 
-When the job title is `Support Agent`, the actor is an AI support agent, and `principalPhysicalLocationCountry` and `principalOfficeCountry` are not provided (`??`).
+The job family of the personnel making the access. This field isn't
+currently populated and doesn't appear in log entries.
+
 | 
 |
 
@@ -256,7 +249,11 @@ Access
 `permissionDetails` | 
 Details about permissions linked to an access. Up to two permissionType
 details may be present. For more information, see [
-Values for permission details.](#permissiondetails) | 
+Values for permission details.](#permissiondetails)
+
+
+This field isn't currently populated and doesn't appear in log entries.
+| 
 |
 
 | 

@@ -1,7 +1,7 @@
 # Spanner editions overview
 
 Source: https://berlin.devsitetest.how/spanner/docs/editions-overview
-Last updated: 2026-12-03
+Last updated: 2026-12-09
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -295,6 +295,17 @@ Analytics |
 |
 
 | 
+Messaging | 
+— | 
+
+[Spanner queues](/spanner/docs/queues/queues-overview)
+| 
+
+[Spanner queues](/spanner/docs/queues/queues-overview)
+| 
+|
+
+| 
 Data protection | 
 
 [Standard backups](/spanner/docs/backup) 
@@ -378,6 +389,8 @@ shown in this metric when you use them in your instance.
 - Scheduled backups
 
 - Spanner Graph
+
+- Spanner queues
 
 - Tiered storage
 
@@ -474,6 +487,10 @@ in your instance.
 
 - Managed autoscaler: Change your instance from using the managed autoscaler
 to [use manual scaling](/spanner/docs/create-manage-instances#remove-managed-autoscaler).
+
+- Spanner queues: [Delete all queues](/spanner/docs/reference/standard-sql/data-definition-language#drop-queue)
+in your instance. Deleting a queue also deletes any messages in the
+queue, so have your receivers process all pending messages first.
 
 - 
 

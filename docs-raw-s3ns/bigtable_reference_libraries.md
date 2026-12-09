@@ -1,7 +1,7 @@
 # Bigtable client libraries
 
 Source: https://documentation.s3ns.fr/bigtable/docs/reference/libraries
-Last updated: 2026-12-05
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigtable/docs/tpc-differences) for more details.
 
@@ -1733,11 +1733,11 @@ and a synchronous API. If your application is asynchronous, use `asyncio`.
 ```
 import argparse 
 
-from google.cloud import [ bigtable ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest)
+from google.cloud import bigtable 
 
 def main ( project_id = "project-id" , instance_id = "instance-id" , table_id = "my-table" ): 
 # Create a Cloud Bigtable client. 
-client = [ bigtable ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest) . [ Client ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.Client.html) ( project = project_id ) 
+client = bigtable . [ Client ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.Client.html) ( project = project_id ) 
 
 # Connect to an existing Cloud Bigtable instance. 
 instance = [ client ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.html) . [ instance ](https://documentation.s3ns.fr/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.Client.html#google_cloud_bigtable_client_Client_instance) ( instance_id ) 

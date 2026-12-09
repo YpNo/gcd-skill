@@ -1,7 +1,7 @@
 # Build and test Java applications
 
 Source: https://documentation.s3ns.fr/build/docs/building/build-java
-Last updated: 2026-12-03
+Last updated: 2026-12-09
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/build/docs/tpc-differences) for more details.
 
@@ -138,9 +138,10 @@ Guides
 
 
 
-This page explains how to use Cloud Build to build and test
-Java-based applications, store built artifacts in a Maven repository in
-Artifact Registry, and generate build provenance information.
+You can build and test Java applications across your continuous integration
+pipelines by using Cloud Build. You can configure builds, store built
+artifacts in a Maven repository in Artifact Registry, and generate build provenance
+information.
 
 ## Before you begin
 
@@ -282,7 +283,11 @@ to the `options` section in your config file.
 Once your build completes, you can [view repository details](/artifact-registry/docs/repositories/list-repos)
 in Artifact Registry.
 
-You can also [view build provenance metadata](/build/docs/securing-builds/generate-validate-build-provenance#view) and [validate provenance](/build/docs/securing-builds/generate-validate-build-provenance#validate_provenance).
+You can also view build provenance metadata for
+[container images](/build/docs/securing-builds/generate-validate-build-provenance#view)
+or
+[non-container artifacts](/build/docs/securing-builds/generate-validate-build-provenance#view-standalone),
+and [validate provenance](/build/docs/securing-builds/generate-validate-build-provenance#validate_provenance).
 
 ## What's next
 

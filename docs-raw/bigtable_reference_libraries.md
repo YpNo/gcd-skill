@@ -1,7 +1,7 @@
 # Bigtable client libraries
 
 Source: https://berlin.devsitetest.how/bigtable/docs/reference/libraries
-Last updated: 2026-12-05
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigtable/docs/tpc-differences) for more details.
 
@@ -1733,11 +1733,11 @@ and a synchronous API. If your application is asynchronous, use `asyncio`.
 ```
 import argparse 
 
-from google.cloud import [ bigtable ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest)
+from google.cloud import bigtable 
 
 def main ( project_id = "project-id" , instance_id = "instance-id" , table_id = "my-table" ): 
 # Create a Cloud Bigtable client. 
-client = [ bigtable ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest) . [ Client ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.Client.html) ( project = project_id ) 
+client = bigtable . [ Client ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.Client.html) ( project = project_id ) 
 
 # Connect to an existing Cloud Bigtable instance. 
 instance = [ client ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.html) . [ instance ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.Client.html#google_cloud_bigtable_client_Client_instance) ( instance_id ) 
