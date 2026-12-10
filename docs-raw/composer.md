@@ -1,7 +1,7 @@
 # Managed Service for Apache Airflow documentation
 
 Source: https://berlin.devsitetest.how/composer/docs
-Last updated: 2026-12-07
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/composer/docs/tpc-differences) for more details.
 
@@ -151,8 +151,6 @@ that helps you create, schedule, monitor and manage workflows. Managed Airflow a
 helps you create Airflow environments quickly and use Airflow-native tools, such as the powerful
 Airflow web interface and command line tools, so you can focus on your workflows and not your
 infrastructure.
-
-[Go to the Managed Service for Apache Airflow product page for more.](https://berlin.devsitetest.how/composer/)
 
 
 
@@ -872,6 +870,18 @@ Using the Google Cloud CLI with Managed Service for Apache Airflow
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 info
 
 
@@ -988,3 +998,37 @@ Managed Service for Apache Airflow resource quotas
 
 
 ](/composer/quotas)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- 
+
+
+
+
+
+
+[
+
+
+Differences from Google Cloud
+
+
+](/composer/docs/tpc-differences)

@@ -1193,3 +1193,17 @@ following permissions:
 - `cloudasset. assets. searchAllResources`
 
 - `serviceusage.services.use`
+
+
+
+
+## VPC Service Controls
+
+VPC Service Controls can be used with Cloud Asset Inventory to provide
+additional security for your assets. To learn more about
+VPC Service Controls, see the
+[Overview of VPC Service Controls](/vpc-service-controls/docs/overview).
+
+To learn about the limitations in using Cloud Asset Inventory with
+VPC Service Controls, see the
+[supported products and limitations](/vpc-service-controls/docs/supported-products).

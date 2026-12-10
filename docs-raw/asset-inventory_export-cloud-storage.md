@@ -1400,9 +1400,9 @@ import com.google.cloud.asset.v1.[ContentType](https://berlin.devsitetest.how/ja
 import com.google.cloud.asset.v1.[ExportAssetsRequest](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) ; 
 import com.google.cloud.asset.v1.[ExportAssetsRequest](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html).Builder ; 
 import com.google.cloud.asset.v1.[ExportAssetsResponse](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsResponse.html) ; 
-import com.google.cloud.asset.v1.[GcsDestination](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.GcsDestination.html) ; 
-import com.google.cloud.asset.v1.[OutputConfig](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) ; 
-import com.google.cloud.asset.v1.[ProjectName](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) ; 
+import com.google.cloud.asset.v1.[GcsDestination](https://berlin.devsitetest.how/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.GcsDestination.html) ; 
+import com.google.cloud.asset.v1.[OutputConfig](https://berlin.devsitetest.how/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) ; 
+import com.google.cloud.asset.v1.[ProjectName](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) ; 
 import java.io.IOException ; 
 import java.util.Arrays ; 
 import java.util.concurrent.ExecutionException ; 
@@ -1428,14 +1428,14 @@ InterruptedException ,
 ExecutionException , 
 TimeoutException { 
 try ( [ AssetServiceClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) client = [ AssetServiceClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) . create ()) { 
-[ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) parent = [ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) . of ( projectId ); 
-[ OutputConfig ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) outputConfig = 
-[ OutputConfig ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) . newBuilder () 
-. setGcsDestination ( [ GcsDestination ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.GcsDestination.html) . newBuilder (). setUri ( exportPath ). build ()) 
+[ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) parent = [ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) . of ( projectId ); 
+[ OutputConfig ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) outputConfig = 
+[ OutputConfig ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) . newBuilder () 
+. setGcsDestination ( [ GcsDestination ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.GcsDestination.html) . newBuilder (). setUri ( exportPath ). build ()) 
 . build (); 
 Builder exportAssetsRequestBuilder = 
 [ ExportAssetsRequest ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) . newBuilder () 
-. setParent ( [ parent ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html#com_google_cloud_asset_v1_ProjectName_toString__) ()) 
+. setParent ( [ parent ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html#com_google_cloud_accessapproval_v1_ProjectName_toString__) ()) 
 . setContentType ( contentType ) 
 . setOutputConfig ( outputConfig ); 
 if ( assetTypes . length > 0 ) { 

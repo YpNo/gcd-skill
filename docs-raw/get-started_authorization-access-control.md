@@ -193,6 +193,11 @@ Organization Policy lets you configure constraints across your resource
 hierarchy to give you centralized and programmatic control over your
 organization's cloud resources.
 
+- [VPC Service Controls](/vpc-service-controls/docs/overview):
+VPC Service Controls lets you define perimeters that help protect the
+Google Cloud Dedicated resources and data of Google Cloud Dedicated services that
+you explicitly specify.
+
 ## What's next
 
 - For a more in-depth description of the IAM system and

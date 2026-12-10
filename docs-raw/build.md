@@ -1,7 +1,7 @@
 # Cloud Build documentation
 
 Source: https://berlin.devsitetest.how/build/docs
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/build/docs/tpc-differences) for more details.
 
@@ -162,8 +162,6 @@ provided by Cloud Build or [write your own build steps](/build/docs/create-custo
 
 
 
-
-[Go to the Cloud Build product page for more.](https://berlin.devsitetest.how/build)
 
 
 
@@ -873,6 +871,18 @@ REST API
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 info
 
 
@@ -955,3 +965,37 @@ Quotas and limits
 
 
 ](/build/quotas)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- 
+
+
+
+
+
+
+[
+
+
+Differences from Google Cloud
+
+
+](/build/docs/tpc-differences)

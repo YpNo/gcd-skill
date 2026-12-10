@@ -1,7 +1,7 @@
 # Filestore documentation
 
 Source: https://berlin.devsitetest.how/filestore/docs
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/filestore/docs/tpc-differences) for more details.
 
@@ -156,8 +156,6 @@ Not sure which storage product is right for you? Learn more about our
 
 
 
-
-[Go to the Filestore product page for more.](https://berlin.devsitetest.how/filestore/)
 
 
 
@@ -797,6 +795,18 @@ REST API
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 info
 
 
@@ -913,3 +923,37 @@ Troubleshooting
 
 
 ](/filestore/docs/troubleshooting)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- 
+
+
+
+
+
+
+[
+
+
+Differences from Google Cloud
+
+
+](/filestore/docs/tpc-differences)

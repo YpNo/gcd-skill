@@ -1,7 +1,7 @@
 # Model garden overview
 
 Source: https://documentation.s3ns.fr/gemini-enterprise-agent-platform/models/model-garden/explore-models
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/gemini/platform/tpc-differences) for more details.
 

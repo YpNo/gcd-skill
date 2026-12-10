@@ -351,8 +351,9 @@ In general:
 those using Enterprise edition features upgraded to the
 Enterprise edition.
 
-- Multi-region instances or those using Enterprise Plus edition
-features upgraded to the Enterprise Plus edition.
+- Dual-region and multi-region instances, or those using
+Enterprise Plus edition features, upgraded to the
+Enterprise Plus edition.
 
 If you are a Spanner customer under Google Cloud Dedicated in Germany commitments
 with discounts on legacy SKUs, **no action is required on your part.** You can
@@ -380,22 +381,22 @@ shown in this metric when you use them in your instance.
 
 - Geo-partitioning
 
-- Incremental backups
+- Incremental backups: includes backup schedules that create incremental
+backups
 
 - KNN vector search: includes use of the KNN vector distance functions
 
 - Managed autoscaler
 
-- Scheduled backups
-
 - Spanner Graph
 
 - Spanner queues
 
-- Tiered storage
+- Tiered storage: includes use of locality groups, including locality groups
+that only use SSD storage, and changes to the `default` locality group
 
-- Vector search: includes use of the ANN vector distance functions and vector
-index
+- Vector search: includes vector indexes, which ANN vector distance functions
+use
 
 To view the edition feature usage metric in the Google Cloud Dedicated console, follow these
 steps:
@@ -455,9 +456,11 @@ features in order to downgrade. There is no data migration involved when you
 change the edition of your instance. The edition downgrade takes
 approximately 10 minutes to complete with zero downtime. 
 **Will granular instances continue to be supported with editions?** 
-Yes, granular instances is supported in all Spanner editions. The
-minimum compute capacity you can set is 100 processing units or one node
-(1000 processing units). 
+Yes, granular instances are supported in all Spanner editions. The
+minimum compute capacity you can set for an instance is 100 processing
+units. Some features, such as the
+[managed autoscaler](/spanner/docs/managed-autoscaler), require at least
+1 node (1,000 processing units). 
 **Will my instance undergo data migration when it upgrades to editions?** 
 No, your instance doesn't undergo data migration when it upgrades to
 editions. This is a configuration change. 
@@ -483,7 +486,11 @@ in your instance.
 - Vector search: Stop using all [KNN](/spanner/docs/find-k-nearest-neighbors)
 and [ANN](/spanner/docs/find-approximate-nearest-neighbors) distance
 functions, and [delete all vector indexes](/spanner/docs/reference/standard-sql/data-definition-language#drop-vector-index)
-in your instance.
+in your instance. Schema objects that use KNN distance functions, such
+as views, generated columns, column default values, and check
+constraints block the downgrade, so you must alter or drop them. KNN
+distance functions in queries don't block the downgrade, but those
+queries fail after the downgrade.
 
 - Managed autoscaler: Change your instance from using the managed autoscaler
 to [use manual scaling](/spanner/docs/create-manage-instances#remove-managed-autoscaler).
@@ -491,6 +498,23 @@ to [use manual scaling](/spanner/docs/create-manage-instances#remove-managed-aut
 - Spanner queues: [Delete all queues](/spanner/docs/reference/standard-sql/data-definition-language#drop-queue)
 in your instance. Deleting a queue also deletes any messages in the
 queue, so have your receivers process all pending messages first.
+
+- Tiered storage and locality groups: Remove locality group assignments
+from your tables, columns, and indexes,
+[delete all locality groups](/spanner/docs/create-manage-locality-groups#delete-locality-group)
+other than `default`, and reset any changes to the `default` locality
+group. This applies to all locality groups, including locality groups
+that only use SSD storage.
+
+- Incremental backups: [Delete all backup schedules](/spanner/docs/backup/create-manage-backup-schedules#delete-backup-schedule)
+that create incremental backups. Existing incremental backups don't block
+the downgrade.
+
+- Columnar engine: Clear the `columnar_policy` option on all databases,
+tables, and indexes in your instance by setting the option to `NULL`.
+Setting the option to `'disabled'` doesn't clear it. For more
+information, see
+[Configure Spanner columnar engine](/spanner/docs/configure-columnar-engine).
 
 - 
 

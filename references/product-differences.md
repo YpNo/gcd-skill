@@ -10,7 +10,7 @@ All products share these platform-wide constraints:
 - **No Cloud Shell:** Install `gcloud` and CLI tools locally or on a sovereign cloud VM.
 
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:START -->
-> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-08`.
+> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-10`.
 
 <details>
 <summary>Tracked <code>tpc-differences</code> inventory (42 guides)</summary>
@@ -18,7 +18,7 @@ All products share these platform-wide constraints:
 | Product | S3NS SecNumCloud 3.2 | Differences File | Last Updated | Digest |
 |---|---|---|---|---|
 | Access Context Manager | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-08 | `74571076b2` |
-| Agent Platform (Gemini Enterprise Agent Platform) | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-07 | `d2439267e1` |
+| Agent Platform (Gemini Enterprise Agent Platform) | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-09 | `d2439267e1` |
 | Artifact Registry | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-03 | `881c6a448e` |
 | BigQuery | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-03 | `40eb9066e7` |
 | Bigtable | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-03 | `8399e6dd61` |
@@ -43,11 +43,11 @@ All products share these platform-wide constraints:
 | Compute Engine | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-08 | `1cb083ae41` |
 | Container-Optimized OS | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-03 | `e4ae3ed663` |
 | Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-03 | `63ca06de02` |
-| Gemini platform | — | `gemini_platform_tpc-differences.md` | 2026-12-07 | `d2439267e1` |
+| Gemini platform | — | `gemini_platform_tpc-differences.md` | 2026-12-09 | `d2439267e1` |
 | Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-03 | `d79a61c00c` |
 | IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-07 | `b8139f9fcd` |
 | Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-07 | `8b00656c51` |
-| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-07 | `4fd95170bf` |
+| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-10 | `4fd95170bf` |
 | Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-03 | `2dbc42433d` |
 | Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-03 | `4208565439` |
 | Pub/Sub | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-03 | `d649238759` |

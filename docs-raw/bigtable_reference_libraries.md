@@ -1737,10 +1737,10 @@ from google.cloud import bigtable
 
 def main ( project_id = "project-id" , instance_id = "instance-id" , table_id = "my-table" ): 
 # Create a Cloud Bigtable client. 
-client = bigtable . [ Client ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.Client.html) ( project = project_id ) 
+client = bigtable . Client ( project = project_id ) 
 
 # Connect to an existing Cloud Bigtable instance. 
-instance = [ client ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.html) . [ instance ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.client.Client.html#google_cloud_bigtable_client_Client_instance) ( instance_id ) 
+instance = client . instance ( instance_id ) 
 
 # Open an existing table. 
 table = instance . table ( table_id ) 
@@ -1750,7 +1750,7 @@ row = table . read_row ( row_key . encode ( "utf-8" ))
 
 column_family_id = "cf1" 
 column_id = "c1" . encode ( "utf-8" ) 
-value = row . [ cells ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.row.PartialRowData.html#google_cloud_bigtable_row_PartialRowData_cells) [ column_family_id ][ column_id ][ 0 ] . value . decode ( "utf-8" ) 
+value = [ row ](https://berlin.devsitetest.how/python/docs/reference/bigtable/latest/google.cloud.bigtable.data.row.html) . cells [ column_family_id ][ column_id ][ 0 ] . value . decode ( "utf-8" ) 
 
 print ( "Row key: {} \n Data: {} " . format ( row_key , value )) 
 

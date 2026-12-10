@@ -1,7 +1,7 @@
 # Bigtable documentation
 
 Source: https://berlin.devsitetest.how/bigtable/docs
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigtable/docs/tpc-differences) for more details.
 
@@ -149,11 +149,6 @@ Bigtable is a low-latency NoSQL database service for machine learning, operation
 analytics, and user-facing operations. It's a wide-column, key-value store that can scale to
 billions of rows and thousands of columns. With Bigtable, you can replicate your
 data to regions across the world for high availability and data resiliency.
-
-[Go to the Bigtable product page for more.](https://berlin.devsitetest.how/bigtable)
-
-Not sure what database option is right for you? Learn more about our
-[database services](https://berlin.devsitetest.how/products/databases/).
 
 
 
@@ -786,6 +781,18 @@ overview
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 info
 
 
@@ -868,3 +875,37 @@ Release notes
 
 
 ](/bigtable/docs/release-notes)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- 
+
+
+
+
+
+
+[
+
+
+Differences from Google Cloud
+
+
+](/bigtable/docs/tpc-differences)

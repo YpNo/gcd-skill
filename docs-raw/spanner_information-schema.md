@@ -1,7 +1,7 @@
 # Information schema for GoogleSQL-dialect databases
 
 Source: https://berlin.devsitetest.how/spanner/docs/information-schema
-Last updated: 2026-12-03
+Last updated: 2026-12-09
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -2550,13 +2550,14 @@ The name of database role to which this privilege is granted.
 
 ### `ROUTINES`
 
-This row-filtered table lists all of a database's change stream read functions.
-Principals with database-level IAM permissions and principals who
-have been granted access to the `spanner_info_reader` system role or to members
-of that role can see all rows in this view. All other principals can see only
-change stream read functions on which the `EXECUTE` fine-grained access control privilege is
-granted to the current database role, to roles of which the current database
-role is a member, or to `public`.
+This row-filtered table lists all of a database's user-defined and change stream
+read functions. Principals with database-level IAM permissions
+and principals who have been granted access to the `spanner_info_reader` system
+role or to members of that role can see all rows in this view. All other
+principals can see only user-defined and change stream read functions on which
+the `EXECUTE` fine-grained access control privilege is granted to the current database role,
+to roles of which the current database role is a member, or to
+`public`.
 
 
 
@@ -2581,7 +2582,8 @@ The name of the routine's catalog. Always an empty string. |
 | 
 `SPECIFIC_SCHEMA` | 
 `STRING` | 
-The name of the routine's schema. Always an empty string. | 
+The name of the routine's schema. An empty string if the routine
+is in the default schema. | 
 |
 
 | 
@@ -2601,7 +2603,8 @@ The name of the routine's catalog. Always an empty string.
 | 
 `ROUTINE_SCHEMA` | 
 `STRING` | 
-The name of the routine's schema. Always an empty string.
+The name of the routine's schema. An empty string if the routine
+is in the default schema.
 | 
 |
 
@@ -2645,19 +2648,26 @@ The definition for the `ROUTINE_BODY`. |
 The security type of the routine. Always `INVOKER`. | 
 |
 
+| 
+`SPANNER_TYPE` | 
+`STRING` | 
+The detailed return type of the routine. Includes the subtype
+if an `ARRAY` is returned. | 
+|
+
 
 
 ### `ROUTINE_OPTIONS`
 
-This row-filtered table contains one row for each option for each defined change
-stream read function.
+This row-filtered table contains one row for each option for each remote
+function and change stream read function. SQL functions don't have options.
 
 Principals with database-level IAM permissions and principals who
 have been granted access to the `spanner_info_reader` system role or to members
 of that role can see all rows in this view. All other principals can see only
-options for change stream read functions on which the `EXECUTE` fine-grained access control
-privilege is granted to the current database role, to roles of which the current
-database role is a member, or to `public`.
+options for user-defined and change stream read functions on which the `EXECUTE`
+fine-grained access control privilege is granted to the current database role, to roles of
+which the current database role is a member, or to `public`.
 
 
 
@@ -2690,7 +2700,8 @@ The name of the routine's catalog. Always an empty string. |
 
 `STRING`
 | 
-The name of the routine's schema. Always an empty string. | 
+The name of the routine's schema. An empty string if the routine
+is in the default schema. | 
 |
 
 | 
@@ -2740,15 +2751,16 @@ The value of this column must be parsable as part of a query. |
 
 ### `PARAMETERS`
 
-This row-filtered table defines the arguments for each change stream read
-function. Each row describes one argument for one change stream read function.
+This row-filtered table defines the arguments for each user-defined and change
+stream read function. Each row describes one argument for one user-defined or
+change stream read function.
 
 Principals with database-level IAM permissions and principals who
 have been granted access to the `spanner_info_reader` system role or to members
 of that role can see all rows in this view. All other principals can see only
-parameters for change stream read functions on which the `EXECUTE` fine-grained access control
-privilege is granted to the current database role, to roles of which the current
-database role is a member, or to `public`.
+parameters for user-defined and change stream read functions on which the
+`EXECUTE` fine-grained access control privilege is granted to the current database role, to
+roles of which the current database role is a member, or to `public`.
 
 
 
@@ -2773,7 +2785,8 @@ The name of the routine's catalog. Always an empty string. |
 | 
 `SPECIFIC_SCHEMA` | 
 `STRING` | 
-The name of the routine's schema. Always an empty string. | 
+The name of the routine's schema. An empty string if the routine
+is in the default schema. | 
 |
 
 | 
@@ -2808,18 +2821,26 @@ The data type of the parameter. |
 The default value of the parameter or `NULL` for parameters that don't have a default value. | 
 |
 
+| 
+`SPANNER_TYPE` | 
+`STRING` | 
+The detailed type of the parameter, including the element type
+if it's an `ARRAY`. | 
+|
+
 
 
 ### `ROUTINE_PRIVILEGES`
 
-This row-filtered table lists all fine-grained access control privileges granted on all change
-stream read functions to any database role, including `public`.
+This row-filtered table lists all fine-grained access control privileges granted on all
+user-defined and change stream read functions to any database role, including
+`public`.
 Principals with database-level IAM permissions and principals who
 have been granted access to the `spanner_info_reader` system role or to members
 of that role can see all rows in this view. All other principals can see only
-privileges granted on change stream read functions to the current database role,
-to roles of which the current database role is a member, or to
-`public`.
+privileges granted on user-defined and change stream read functions to the
+current database role, to roles of which the current database role is a member,
+or to `public`.
 
 
 
@@ -2844,7 +2865,8 @@ The name of the routine's catalog. Always an empty string. |
 | 
 `SPECIFIC_SCHEMA` | 
 `STRING` | 
-The name of the routine's schema. Always an empty string. | 
+The name of the routine's schema. An empty string if the routine
+is in the default schema. | 
 |
 
 | 
@@ -3168,14 +3190,15 @@ Not used. Always `NO`. |
 
 ### `ROLE_ROUTINE_GRANTS`
 
-This row-filtered table lists the `EXECUTE` privileges granted on all change
-stream read functions to any database role, including `public`.
+This row-filtered table lists the `EXECUTE` privileges granted on all
+user-defined and change stream read functions to any database role, including
+`public`.
 Principals with IAM
 database-level permissions and principals who have been granted access to the
 `spanner_info_reader` system role or to members of that role can see all rows in
-this view. All other principals can see only privileges granted on change stream
-read functions to the current database role and to roles of which the current
-database role is a member, not including `public`.
+this view. All other principals can see only privileges granted on user-defined
+and change stream read functions to the current database role and to roles of
+which the current database role is a member, not including `public`.
 
 
 

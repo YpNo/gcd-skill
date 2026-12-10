@@ -255,15 +255,15 @@ Total scraped pages: **494** (Berlin GCD) / **493** (France S3NS).
 |---|---:|---:|---|---|---|
 | Access Context Manager | 8 | 8 | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-08 |
 | Access Transparency | 7 | 7 | Qualification en cours | — | 2026-12-08 |
-| Agent Platform (Gemini Enterprise Agent Platform) | 6 | 6 | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-09 |
+| Agent Platform (Gemini Enterprise Agent Platform) | 6 | 6 | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-10 |
 | API Keys | 4 | 4 | — | — | 2026-12-03 |
-| Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-03 |
+| Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-10 |
 | BigQuery | 16 | 16 | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-09 |
-| Bigtable | 14 | 14 | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-08 |
+| Bigtable | 14 | 14 | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-10 |
 | Cloud Armor | 3 | 3 | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-04 |
-| Cloud Asset Inventory | 17 | 17 | — | `asset-inventory_tpc-differences.md` | 2026-12-08 |
+| Cloud Asset Inventory | 17 | 17 | — | `asset-inventory_tpc-differences.md` | 2026-12-10 |
 | Cloud Billing | 7 | 7 | — | `billing_tpc-differences.md` | 2026-12-08 |
-| Cloud Build | 14 | 14 | — | `build_tpc-differences.md` | 2026-12-09 |
+| Cloud Build | 14 | 14 | — | `build_tpc-differences.md` | 2026-12-10 |
 | Cloud DNS | 8 | 8 | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-03 |
 | Cloud Interconnect | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-12-03 |
 | Cloud KMS | 8 | 8 | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-12-05 |
@@ -272,29 +272,29 @@ Total scraped pages: **494** (Berlin GCD) / **493** (France S3NS).
 | Cloud Monitoring | 4 | 4 | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-12-05 |
 | Cloud NAT | 3 | 3 | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-12-03 |
 | Cloud NGFW | 3 | 3 | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-03 |
-| Cloud Quotas | 29 | 29 | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-08 |
+| Cloud Quotas | 29 | 29 | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-10 |
 | Cloud Router | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-03 |
 | Cloud Run | 14 | 14 | Qualification en cours | `run_tpc-differences.md` | 2026-12-08 |
-| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-09 |
+| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-10 |
 | Cloud Storage | 10 | 10 | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-05 |
 | Cloud VPN | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-03 |
-| Compute Engine | 12 | 12 | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-08 |
+| Compute Engine | 12 | 12 | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-09 |
 | Container-Optimized OS | 3 | 3 | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-08 |
-| Filestore | 16 | 16 | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-07 |
-| Gemini platform | 1 | 1 | — | `gemini_platform_tpc-differences.md` | 2026-12-07 |
+| Filestore | 16 | 16 | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-10 |
+| Gemini platform | 1 | 1 | — | `gemini_platform_tpc-differences.md` | 2026-12-09 |
 | Google Cloud CLI (gcloud SDK) | 2 | 2 | — | — | 2026-12-09 |
-| Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-07 |
+| Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-09 |
 | IAM | 18 | 18 | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-08 |
-| Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | `composer_tpc-differences.md` | 2026-12-07 |
-| Managed Service for Apache Spark (Dataproc) | 10 | 10 | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-09 |
+| Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | `composer_tpc-differences.md` | 2026-12-10 |
+| Managed Service for Apache Spark (Dataproc) | 10 | 10 | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-10 |
 | Network Service Tiers | 3 | 3 | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-03 |
 | Organization Policy | 3 | 3 | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-03 |
 | Pub/Sub | 11 | 11 | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-08 |
 | Resource Manager | 11 | 11 | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-12-05 |
 | Secret Manager | 10 | 10 | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-12-05 |
 | Service Directory | 2 | 2 | Qualifié SecNumCloud 3.2 | — | 2026-12-03 |
-| Service Usage | 9 | 9 | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-03 |
-| Spanner | 25 | 25 | — | `spanner_tpc-differences.md` | 2026-12-09 |
+| Service Usage | 9 | 9 | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-10 |
+| Spanner | 25 | 25 | — | `spanner_tpc-differences.md` | 2026-12-10 |
 | Storage Transfer Service | 8 | 8 | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-05 |
 | Terraform | 32 | 32 | — | `terraform_tpc-differences.md` | 2026-12-03 |
 | VPC | 7 | 7 | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-05 |
@@ -311,6 +311,7 @@ The following table summarizes the most recent sovereign cloud release notes ext
 | Date | Product | Type | Summary |
 |---|---|---|---|
 | December 09, 2026 | **Google Kubernetes Engine** | `Feature` | Network endpoint group (NEG) pre-provisioning is generally available in GKE version 1.36.2-gke.3104000 or later. You can create empty zonal `GCE_VM_IP_PORT` NEGs in specific zones, or in all zones in a region, when you create a Service, regardless of whether the cluster has nodes in those zones. To pre-provision NEGs, add the `zones` parameter to the `cloud.google.com/neg` Service annotation. Pre-provisioning lets you automate infrastructure deployments, such as attaching NEGs to backend services, without waiting for workloads to deploy. For more information, see Pre-provisioning empty NEGs (`/kubernetes-engine/docs/how-to/standalone-neg#pre-provisioning`). |
+| December 08, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R52) Version updates:** GKE cluster versions have been updated. |
 | December 03, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R50) Version updates:** GKE cluster versions have been updated. |
 | December 02, 2026 | **Spanner** | `Feature` | Spanner is available in your Google Cloud Dedicated universe. For more information, see Spanner differences in the Google Cloud Dedicated universe versus Google Cloud (`/spanner/docs/tpc-differences`). |
 | December 01, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: Service producers can reserve static internal IPv4 or IPv6 addresses from a network attachment's subnet (`/vpc/docs/about-private-service-connect-interfaces#static-ip-addresses`) for Private Service Connect interfaces. Reserved addresses persist when producers delete or replace a VM or interface, keeping the IP address available for reuse. |
@@ -321,7 +322,6 @@ The following table summarizes the most recent sovereign cloud release notes ext
 | November 17, 2026 | **Cloud SQL for MySQL** | `Feature` | Blue-green deployments for Cloud SQL for MySQL are [generally available](https://documentation.s3ns.fr/products#product-launch-stages). |
 | November 16, 2026 | **Cloud Build** | `Announcement` | Cloud Build is now available in Google Cloud. For more information, see Cloud Build differences in Google Cloud versus Google Cloud (`/build/docs/tpc-differences`). |
 | November 13, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R48) Version updates:** GKE cluster versions have been updated. |
-| November 12, 2026 | **Compute Engine** | `Feature` | **Generally available**: In a managed instance group (MIG) with instance flexibility, you can override the instance template's disk and minimum CPU platform properties per instance selection. Overriding these properties lets you combine machine types that require different disk types, boot images, or CPU platforms in a single MIG. For more information, see About instance flexibility in MIGs (`/compute/docs/instance-groups/about-instance-flexibility`). |
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:END -->
 
 ---
