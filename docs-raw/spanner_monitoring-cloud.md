@@ -1,7 +1,7 @@
 # Monitor instances with Cloud Monitoring
 
 Source: https://berlin.devsitetest.how/spanner/docs/monitoring-cloud
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -141,7 +141,7 @@ Guides
 This document describes how to use the Cloud Monitoring console to monitor
 your Spanner instances.
 
-The Cloud Monitoring console provides several monitoring tools for
+The Monitoring console provides several monitoring tools for
 Spanner:
 
 - A *curated dashboard*, which shows pre-made charts for your
@@ -154,12 +154,12 @@ as well as [charts in custom dashboards](/monitoring/charts)
 - *Alerts*, which notify you if a metric exceeds a threshold that you specify
 
 If you prefer to monitor Spanner programmatically, use the [Cloud
-Client Libraries for Cloud Monitoring](/monitoring/docs/reference/libraries) to
+Client Libraries for Monitoring](/monitoring/docs/reference/libraries) to
 retrieve metrics.
 
-## Use the Cloud Monitoring curated dashboard
+## Use the Monitoring curated dashboard
 
-Cloud Monitoring provides you with a curated dashboard that summarizes key
+Monitoring provides you with a curated dashboard that summarizes key
 information about your Spanner instances, including:
 
 - *Incidents*: User-created monitoring alerts that are open, active, or
@@ -209,16 +209,16 @@ metrics**.
 In the **Select a breakdown** drop-down list, select the database that you
 want to examine.
 
-The Cloud Monitoring console displays charts for the database.
+The Monitoring console displays charts for the database.
 
 ## Create custom charts for Spanner metrics
 
-You can use Cloud Monitoring to create custom charts for
+You can use Monitoring to create custom charts for
 Spanner metrics. You can use the Metrics Explorer to create
 temporary, ad-hoc charts, or you can create charts that appear on custom
 dashboards.
 
-In particular, Cloud Monitoring lets you create a custom chart that shows
+In particular, Monitoring lets you create a custom chart that shows
 whether two or more metrics are correlated with each other. For example, you can
 check for a correlation between [CPU utilization](/spanner/docs/cpu-utilization) and
 [latency](/spanner/docs/latency-guide) in a Spanner instance, which might indicate
@@ -294,7 +294,7 @@ Spanner instance. If both metrics are higher than expected at the
 same time, you can
 [take additional steps to correct the issue](/spanner/docs/latency-metrics).
 
-For more information about creating custom charts, see the [Cloud Monitoring
+For more information about creating custom charts, see the [Monitoring
 documentation](/monitoring/charts).
 
 ## Create alerts for Spanner metrics
@@ -1027,4 +1027,4 @@ metrics for Spanner.
 - [Use the Google Cloud Dedicated console](/spanner/docs/monitoring-console) to get a quick view of
 the most important metrics for your instance.
 
-- Learn more about [Cloud Monitoring](/monitoring/docs).
+- Learn more about [Monitoring](/monitoring/docs).

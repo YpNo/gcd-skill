@@ -1,7 +1,7 @@
 # Model garden overview
 
 Source: https://berlin.devsitetest.how/gemini-enterprise-agent-platform/models/model-garden/explore-models
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/gemini/platform/tpc-differences) for more details.
 

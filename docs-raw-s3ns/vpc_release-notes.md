@@ -1,7 +1,7 @@
 # VPC release notes
 
 Source: https://documentation.s3ns.fr/vpc/docs/release-notes
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/vpc/docs/tpc-differences) for more details.
 
@@ -180,6 +180,20 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 10, 2026
+
+
+Feature 
+
+
+**General Availability**: Service producers can enable [VPC-scoped DNS
+resolution](/vpc/docs/about-private-service-connect-interfaces#dns) for Private
+Service Connect interfaces. Producer workloads can resolve records in Cloud DNS
+private zones that are visible to the consumer's VPC network and reach internal
+resources by using their domain names.
 
 
 

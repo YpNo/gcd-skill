@@ -1,7 +1,7 @@
 # Get asset histories
 
 Source: https://berlin.devsitetest.how/asset-inventory/docs/get-asset-history
-Last updated: 2026-12-08
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/asset-inventory/docs/tpc-differences) for more details.
 
@@ -1188,7 +1188,7 @@ import com.google.cloud.asset.v1.[AssetServiceClient](https://berlin.devsitetest
 import com.google.cloud.asset.v1.[BatchGetAssetsHistoryRequest](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BatchGetAssetsHistoryRequest.html) ; 
 import com.google.cloud.asset.v1.[BatchGetAssetsHistoryResponse](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BatchGetAssetsHistoryResponse.html) ; 
 import com.google.cloud.asset.v1.[ContentType](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) ; 
-import com.google.cloud.asset.v1.[ProjectName](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) ; 
+import com.google.cloud.asset.v1.[ProjectName](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) ; 
 import com.google.cloud.asset.v1.[TimeWindow](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.TimeWindow.html) ; 
 import java.util.Arrays ; 
 
@@ -1201,12 +1201,12 @@ public static void main ( [ String ](https://berlin.devsitetest.how/java/docs/re
 // Asset names, e.g.: "//storage.googleapis.com/[BUCKET_NAME]" 
 [ String ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) [] assetNames = args [ 0 ] . [ split ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_split_com_google_cloud_firestore_pipeline_expressions_Expression_) ( "," ); 
 try ( [ AssetServiceClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) client = [ AssetServiceClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) . create ()) { 
-[ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) parent = [ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) . of ( projectId ); 
+[ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) parent = [ ProjectName ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) . of ( projectId ); 
 [ ContentType ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) contentType = [ ContentType ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) . RESOURCE ; 
 [ TimeWindow ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.TimeWindow.html) readTimeWindow = [ TimeWindow ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.TimeWindow.html) . newBuilder (). build (); 
 [ BatchGetAssetsHistoryRequest ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BatchGetAssetsHistoryRequest.html) request = 
 [ BatchGetAssetsHistoryRequest ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BatchGetAssetsHistoryRequest.html) . newBuilder () 
-. setParent ( [ parent ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html#com_google_cloud_accessapproval_v1_ProjectName_toString__) ()) 
+. setParent ( [ parent ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html#com_google_cloud_asset_v1_ProjectName_toString__) ()) 
 . addAllAssetNames ( Arrays . asList ( assetNames )) 
 . setContentType ( contentType ) 
 . setReadTimeWindow ( readTimeWindow ) 

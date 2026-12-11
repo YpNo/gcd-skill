@@ -1,7 +1,7 @@
 # Set up the Google Cloud CLI for Google Cloud Dedicated
 
 Source: https://berlin.devsitetest.how/docs/get-started-tpc/setup-gcloud
-Last updated: 2026-12-08
+Last updated: 2026-12-11
 
 - 
 
@@ -132,7 +132,7 @@ Install the gcloud CLI, following the instructions for your OS.
 
 
 - Confirm that you have a supported version of Python. The Google Cloud CLI requires
-Python 3.10 to 3.15. The x86_64 and Arm Linux packages include
+Python 3.11 to 3.15. The x86_64 and Arm Linux packages include
 a bundled Python interpreter that will be preferred by default. For
 information on how to choose and configure your Python interpreter, see the 
 [`gcloud topic startup` documentation](/sdk/gcloud/reference/topic/startup).

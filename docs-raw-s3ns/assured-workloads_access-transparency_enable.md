@@ -1,7 +1,7 @@
 # Verify that Access Transparency is enabled
 
 Source: https://documentation.s3ns.fr/assured-workloads/access-transparency/docs/enable
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 - 
 

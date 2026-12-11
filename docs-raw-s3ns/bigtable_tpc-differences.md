@@ -1,7 +1,7 @@
 # Bigtable in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/bigtable/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-11
 
 - 
 
@@ -225,7 +225,7 @@ instance must use the same type of storage.
 
 
 
-Tiered storage is unavailable.
+Tiered storage and the in-memory tier are unavailable.
 
 | 
 |

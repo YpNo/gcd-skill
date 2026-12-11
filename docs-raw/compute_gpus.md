@@ -1,7 +1,7 @@
 # GPU machine types
 
 Source: https://berlin.devsitetest.how/compute/docs/gpus
-Last updated: 2026-12-09
+Last updated: 2026-12-11
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/compute/docs/tpc-differences) for more details.
 
@@ -851,7 +851,8 @@ GPU memory (GB HBM3) |
 1,872 | 
 6,000 | 
 5 | 
-600 (`asia-south1` and `northamerica-northeast2`) or 400 (all other [A3 Edge regions](/compute/docs/gpus/gpu-regions-zones#view-using-table)) | 
+800 (`asia-south1` and
+`northamerica-northeast2`) or 400 (all other [A3 Edge regions](/compute/docs/regions-zones/gpu-regions-zones#view-using-table)) | 
 8 | 
 640 | 
 |

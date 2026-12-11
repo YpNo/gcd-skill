@@ -1,7 +1,7 @@
 # Gemini platform in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/gemini/platform/tpc-differences
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 - 
 

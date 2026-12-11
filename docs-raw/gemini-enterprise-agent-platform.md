@@ -1,7 +1,7 @@
 # Gemini platform
 
 Source: https://berlin.devsitetest.how/gemini-enterprise-agent-platform
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/gemini/platform/tpc-differences) for more details.
 
