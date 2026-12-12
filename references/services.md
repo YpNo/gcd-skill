@@ -254,7 +254,7 @@ Total scraped pages: **493** (Berlin GCD) / **492** (France S3NS).
 | Service / Documentation Hub | Berlin Pages | S3NS Pages | S3NS SecNumCloud 3.2 | Differences Guide | Last Updated |
 |---|---:|---:|---|---|---|
 | Access Context Manager | 8 | 8 | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-10 |
-| Access Transparency | 7 | 7 | Qualification en cours | — | 2026-12-10 |
+| Access Transparency | 7 | 7 | Qualification en cours | — | 2026-12-12 |
 | Agent Platform (Gemini Enterprise Agent Platform) | 6 | 6 | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-11 |
 | API Keys | 4 | 4 | — | — | 2026-12-10 |
 | Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-10 |
@@ -275,16 +275,16 @@ Total scraped pages: **493** (Berlin GCD) / **492** (France S3NS).
 | Cloud Quotas | 29 | 29 | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-11 |
 | Cloud Router | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-03 |
 | Cloud Run | 14 | 14 | Qualification en cours | `run_tpc-differences.md` | 2026-12-10 |
-| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-11 |
+| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-12 |
 | Cloud Storage | 10 | 10 | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-05 |
 | Cloud VPN | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-03 |
 | Compute Engine | 12 | 12 | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-11 |
 | Container-Optimized OS | 3 | 3 | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-10 |
 | Filestore | 16 | 16 | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-10 |
-| Gemini platform | 1 | 1 | — | `gemini_platform_tpc-differences.md` | 2026-12-10 |
+| Gemini platform | 1 | 1 | — | `gemini_platform_tpc-differences.md` | 2026-12-11 |
 | Google Cloud CLI (gcloud SDK) | 2 | 2 | — | — | 2026-12-11 |
 | Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-10 |
-| IAM | 18 | 18 | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-10 |
+| IAM | 18 | 18 | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-11 |
 | Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | `composer_tpc-differences.md` | 2026-12-10 |
 | Managed Service for Apache Spark (Dataproc) | 10 | 10 | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-10 |
 | Network Service Tiers | 3 | 3 | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-03 |
@@ -297,7 +297,7 @@ Total scraped pages: **493** (Berlin GCD) / **492** (France S3NS).
 | Spanner | 25 | 25 | — | `spanner_tpc-differences.md` | 2026-12-10 |
 | Storage Transfer Service | 8 | 8 | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-05 |
 | Terraform | 32 | 32 | — | `terraform_tpc-differences.md` | 2026-12-10 |
-| VPC | 7 | 7 | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-10 |
+| VPC | 7 | 7 | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-12 |
 | VPC Service Controls | 3 | 3 | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-12-08 |
 <!-- AUTO-SYNC:DISCOVERED-PRODUCTS-TABLE:END -->
 
@@ -310,6 +310,9 @@ The following table summarizes the most recent sovereign cloud release notes ext
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:START -->
 | Date | Product | Type | Summary |
 |---|---|---|---|
+| December 11, 2026 | **Google Kubernetes Engine** | `Security` | A privilege escalation vulnerability in Google Kubernetes Engine (GKE) allows a principal with limited permissions to obtain the permissions of a more privileged IAM service account in the same Google Cloud project. |
+| December 11, 2026 | **Google Kubernetes Engine** | `Security` | A vulnerability (CVE-2026-126533) was discovered in Kubernetes `kube-controller-manager` and `client-go`'s metadata client. This vulnerability could enable cluster-wide privilege escalation on GKE Standard and root privilege escalation on GKE Autopilot nodes. |
+| December 11, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: You can use Private Service Connect propagated connections (`/vpc/docs/about-propagated-connections`) with endpoints that access published services (`/vpc/docs/about-accessing-vpc-hosted-services-endpoints`). With propagated connections, consumer VPC spokes connected to the same Network Connectivity Center hub can privately access published services through endpoints in another consumer VPC spoke. |
 | December 10, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R53) Version updates:** GKE cluster versions have been updated. |
 | December 10, 2026 | **Google Kubernetes Engine** | `Feature` | In GKE version 1.37.3-gke.1094000 or later (which includes Cloud Storage FUSE version 4.0 or later), the Cloud Storage FUSE CSI driver enables the gRPC protocol by default to increase data throughput and reduce network overhead when you create a cluster or newly enable the driver for all machine types. On existing clusters that already have the driver enabled and upgrade to version 1.37.3-gke.1094000 or later, the driver enables the gRPC protocol by default on supported [high-performance machine types](https://documentation.s3ns.fr/storage/docs/cloud-storage-fuse/automated-configurations), while standard machine types continue to use the HTTP/1.1 protocol. |
 | December 10, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: Service producers can enable VPC-scoped DNS resolution (`/vpc/docs/about-private-service-connect-interfaces#dns`) for Private Service Connect interfaces. Producer workloads can resolve records in Cloud DNS private zones that are visible to the consumer's VPC network and reach internal resources by using their domain names. |
@@ -319,9 +322,6 @@ The following table summarizes the most recent sovereign cloud release notes ext
 | December 02, 2026 | **Spanner** | `Feature` | Spanner is available in your Google Cloud Dedicated universe. For more information, see Spanner differences in the Google Cloud Dedicated universe versus Google Cloud (`/spanner/docs/tpc-differences`). |
 | December 01, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: Service producers can reserve static internal IPv4 or IPv6 addresses from a network attachment's subnet (`/vpc/docs/about-private-service-connect-interfaces#static-ip-addresses`) for Private Service Connect interfaces. Reserved addresses persist when producers delete or replace a VM or interface, keeping the IP address available for reuse. |
 | November 30, 2026 | **Filestore** | `Change` | Filestore enforces server-side validation for snapshot IDs on snapshot creation requests across all service tiers that support snapshots. Snapshot IDs must use allowed characters, be 1 to 64 characters long, and stay within the 77-character combined maximum with the file share name. |
-| November 30, 2026 | **Google Kubernetes Engine** | `Change` | No GKE 1.36 version is currently available in the Stable channel. The [2026-R46](#2026-r46-version-updates) and [2026-R47](#2026-r47-version-updates) version updates listed 1.36 versions, including 1.36.4-gke.2046003, for the Stable channel. These versions aren't available. |
-| November 23, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R49) Version updates:** GKE cluster versions have been updated. |
-| November 18, 2026 | **Google Kubernetes Engine** | `Issue` | In GKE versions 1.35, 1.36, and 1.37, enabling application-layer secrets encryption (`/kubernetes-engine/docs/how-to/encrypting-secrets`) on a new or existing cluster whose control plane stores cluster state in Spanner encrypts only Kubernetes Secrets (`ENCRYPTED`) instead of all Kubernetes API objects (`ALL_OBJECTS_ENCRYPTION_ENABLED`). |
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:END -->
 
 ---

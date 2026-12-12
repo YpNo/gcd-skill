@@ -310,9 +310,9 @@
   "/assured-workloads/access-transparency/docs/supported-services": {
     "title": "Supported services",
     "filename": "assured-workloads_access-transparency_supported-services.md",
-    "size": 18765,
+    "size": 18955,
     "url": "https://documentation.s3ns.fr/assured-workloads/access-transparency/docs/supported-services",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-12"
   },
   "/bigquery/docs": {
     "title": "BigQuery documentation",
@@ -359,14 +359,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 79863,
+    "size": 79868,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 138047,
+    "size": 138052,
     "url": "https://documentation.s3ns.fr/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-10"
   },
@@ -387,7 +387,7 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42428,
+    "size": 42433,
     "url": "https://documentation.s3ns.fr/bigquery/docs/quickstarts/quickstart-client-libraries",
     "last_updated": "2026-12-10"
   },
@@ -408,7 +408,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 160196,
+    "size": 160206,
     "url": "https://documentation.s3ns.fr/bigquery/docs/tables",
     "last_updated": "2026-12-10"
   },
@@ -485,7 +485,7 @@
   "/bigtable/docs/reference/libraries": {
     "title": "Bigtable client libraries",
     "filename": "bigtable_reference_libraries.md",
-    "size": 35134,
+    "size": 35143,
     "url": "https://documentation.s3ns.fr/bigtable/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -809,7 +809,7 @@
     "filename": "compute_disks_hyperdisks.md",
     "size": 29001,
     "url": "https://documentation.s3ns.fr/compute/docs/disks/hyperdisks",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
   },
   "/compute/docs/gpus": {
     "title": "GPU machine types",
@@ -2020,7 +2020,7 @@
     "filename": "gemini-enterprise-agent-platform.md",
     "size": 1412,
     "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
   },
   "/gemini-enterprise-agent-platform/machine-learning/model-registry/introduction": {
     "title": "Introduction to Model Registry",
@@ -2053,16 +2053,16 @@
   "/gemini-enterprise-agent-platform/tpc-differences": {
     "title": "Gemini platform in Cloud de Confiance versus Google Cloud",
     "filename": "gemini-enterprise-agent-platform_tpc-differences.md",
-    "size": 7380,
+    "size": 7182,
     "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
   },
   "/gemini/platform/tpc-differences": {
     "title": "Gemini platform in Cloud de Confiance versus Google Cloud",
     "filename": "gemini_platform_tpc-differences.md",
-    "size": 7363,
+    "size": 7165,
     "url": "https://documentation.s3ns.fr/gemini/platform/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
   },
   "/iam/docs": {
     "title": "Identity and Access Management documentation",
@@ -2076,7 +2076,7 @@
     "filename": "iam_attach-service-accounts.md",
     "size": 20593,
     "url": "https://documentation.s3ns.fr/iam/docs/attach-service-accounts",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
   },
   "/iam/docs/configuring-temporary-access": {
     "title": "Configure temporary access",
@@ -2102,9 +2102,9 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 89940,
+    "size": 90066,
     "url": "https://documentation.s3ns.fr/iam/docs/granting-changing-revoking-access",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
   },
   "/iam/docs/manage-access-other-resources": {
     "title": "Manage access to resources that accept allow policies",
@@ -2298,7 +2298,7 @@
   "/kubernetes-engine/docs/release-notes": {
     "title": "GKE release notes",
     "filename": "kubernetes-engine_release-notes.md",
-    "size": 1575635,
+    "size": 1576012,
     "url": "https://documentation.s3ns.fr/kubernetes-engine/docs/release-notes",
     "last_updated": "2026-12-10"
   },
@@ -2711,9 +2711,9 @@
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 239332,
+    "size": 240647,
     "url": "https://documentation.s3ns.fr/release-notes",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-12"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -3238,7 +3238,7 @@
     "filename": "sql_release-notes.md",
     "size": 65448,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-12"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
@@ -3418,7 +3418,7 @@
   "/vpc/docs/release-notes": {
     "title": "VPC release notes",
     "filename": "vpc_release-notes.md",
-    "size": 24108,
+    "size": 24570,
     "url": "https://documentation.s3ns.fr/vpc/docs/release-notes",
     "last_updated": "2026-12-10"
   },
@@ -3432,9 +3432,9 @@
   "/vpc/docs/tpc-differences": {
     "title": "VPC in Cloud de Confiance versus Google Cloud",
     "filename": "vpc_tpc-differences.md",
-    "size": 6133,
+    "size": 6164,
     "url": "https://documentation.s3ns.fr/vpc/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-12"
   },
   "/vpc/docs/vpc-peering": {
     "title": "VPC Network Peering",

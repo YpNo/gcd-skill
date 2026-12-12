@@ -183,6 +183,21 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+## December 11, 2026
+
+
+Feature 
+
+
+**General Availability**: You can use [Private Service Connect propagated
+connections](/vpc/docs/about-propagated-connections) with [endpoints that access
+published services](/vpc/docs/about-accessing-vpc-hosted-services-endpoints).
+With propagated connections, consumer VPC spokes connected to the same Network
+Connectivity Center hub can privately access published services through
+endpoints in another consumer VPC spoke.
+
+
+
 ## December 10, 2026
 
 

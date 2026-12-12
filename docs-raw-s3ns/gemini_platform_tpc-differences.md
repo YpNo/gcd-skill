@@ -1,7 +1,7 @@
 # Gemini platform in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/gemini/platform/tpc-differences
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 - 
 
@@ -73,26 +73,6 @@ AI and ML
 
 Gemini platform
 
-](https://documentation.s3ns.fr/gemini-enterprise-agent-platform)
-
-
-
-
-
-
-- 
-
-
-
-
-
-
-
-
-[
-
-Overview
-
 ](https://documentation.s3ns.fr/gemini/platform)
 
 
@@ -124,14 +104,14 @@ Overview
 
 
 
-Gemini platform is a platform for building, deploying, and managing generative AI applications.
+The Gemini platform is a platform for building, deploying, and managing generative AI applications.
 This page describes the differences between the
 Cloud de Confiance and Google Cloud versions of Gemini platform.
 
 
 
 For more detailed information about Gemini platform, see the
-[Gemini platform overview](/gemini-enterprise-agent-platform/overview) and the rest of the
+[Gemini platform overview](/gemini/platform/overview) and the rest of the
 Gemini platform documentation.
 
 
@@ -150,12 +130,12 @@ Some notable differences include the following:
 
 
 
-- Only [Model Garden](/gemini-enterprise-agent-platform/models/model-garden/explore-models),
-[Model Registry on Gemini Enterprise Agent Platform](/gemini-enterprise-agent-platform/machine-learning/model-registry/introduction),
-and [Online inference (predictions)](/gemini-enterprise-agent-platform/machine-learning/predictions)
-are available in Cloud de Confiance. Other components and features of Gemini platform are unavailable.
+- Only the [model garden](/gemini/platform/models/model-garden),
+the [model registry](/gemini/platform/machine-learning/model-registry/introduction),
+and [Online inference (predictions)](/gemini/platform/machine-learning/predictions)
+are available in Cloud de Confiance. Other components and features of the Gemini platform are unavailable.
 
-- The Agent Platform SDK (Vertex AI SDK) and Google Gen AI SDK are unavailable. Supported interfaces are the Cloud de Confiance console, the Google Cloud CLI (`gcloud` CLI), and the REST API.
+- The Gemini platform SDK and the Google Gen AI SDK are unavailable. Supported interfaces are the Cloud de Confiance console, the Google Cloud CLI (`gcloud` CLI), and the REST API.
 
 - Open first-party and third-party models (such as Gemma and Mistral) are available. Gemini and other proprietary models are unavailable.
 
@@ -197,20 +177,20 @@ Feature support differences |
 | 
 **SDK and client interfaces** | 
 
-The Agent Platform SDK (Vertex AI SDK) and Google Gen AI SDK are unavailable in Cloud de Confiance. Supported interfaces are the Cloud de Confiance console, the gcloud CLI (`gcloud` CLI), and the REST API.
+The Gemini platform SDK and the Google Gen AI SDK are unavailable in Cloud de Confiance. Supported interfaces are the Cloud de Confiance console, the gcloud CLI (`gcloud` CLI), and the REST API.
 | 
 |
 
 | 
 **Unavailable components** | 
 
-The following components of Gemini platform are unavailable in Cloud de Confiance: all components other than Model Garden, Model Registry, and Online inference.
+The following components of the Gemini platform are unavailable in Cloud de Confiance: all components other than the model garden, the model registry, and Online inference.
 | 
 |
 
 
 
-#### Model Garden
+#### Model garden
 
 
 
@@ -262,7 +242,7 @@ The following actions are unavailable:
 
 - Model evaluation
 
-- "Try it Out" (Agent Studio feature)
+- "Try it Out" (a studio feature)
 
 - One-click deployment of external models directly from Hugging Face Hub
 
@@ -280,13 +260,13 @@ Only self-deploy options are available. Model-as-a-Service is unavailable.
 | 
 **Deployment targets** | 
 
-Deploying models from Model Garden to Google Kubernetes Engine (GKE) is unavailable (only deployment to an Gemini platform endpoint is supported).
+Deploying models from the model garden to Google Kubernetes Engine (GKE) is unavailable (only deployment to a Gemini platform endpoint is supported).
 | 
 |
 
 
 
-#### Model Registry
+#### Model registry
 
 
 
@@ -300,7 +280,7 @@ Functionality differences |
 | 
 **Unavailable registry actions** | 
 
-The following actions are unavailable in Model Registry in Cloud de Confiance:
+The following actions are unavailable in the model registry in Cloud de Confiance:
 
 
 
@@ -308,7 +288,7 @@ The following actions are unavailable in Model Registry in Cloud de Confiance:
 
 - Train a new model version
 
-- Register BigQuery ML models in Model Registry
+- Register BigQuery ML models in the model registry
 
 - Batch inference
 
@@ -388,7 +368,7 @@ Integration differences |
 | 
 **BigQuery ML integration** | 
 
-You can't register BigQuery ML models in Model Registry in Cloud de Confiance.
+You can't register BigQuery ML models in the model registry in Cloud de Confiance.
 | 
 |
 

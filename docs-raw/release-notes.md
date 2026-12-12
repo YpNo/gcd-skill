@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://berlin.devsitetest.how/release-notes
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -118,6 +118,48 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 11, 2026
+
+**Google Kubernetes Engine**
+
+Security 
+
+
+A privilege escalation vulnerability in Google Kubernetes Engine (GKE) allows
+a principal with limited permissions to obtain the permissions of a more
+privileged IAM service account in the same Google Cloud project.
+
+For more information, see the
+[GCP-2026-097 security bulletin](https://berlin.devsitetest.how/kubernetes-engine/security-bulletins#gcp-2026-097).
+
+
+
+Security 
+
+
+A vulnerability (CVE-2026-126533) was discovered in Kubernetes
+`kube-controller-manager` and `client-go`'s metadata client. This vulnerability
+could enable cluster-wide privilege escalation on GKE Standard and root
+privilege escalation on GKE Autopilot nodes.
+
+For more information, see the
+[GCP-2026-095 security bulletin](https://berlin.devsitetest.how/kubernetes-engine/security-bulletins#gcp-2026-095).
+
+
+**Virtual Private Cloud**
+
+Feature 
+
+
+**General Availability**: You can use [Private Service Connect propagated
+connections](/vpc/docs/about-propagated-connections) with [endpoints that access
+published services](/vpc/docs/about-accessing-vpc-hosted-services-endpoints).
+With propagated connections, consumer VPC spokes connected to the same Network
+Connectivity Center hub can privately access published services through
+endpoints in another consumer VPC spoke.
 
 
 
