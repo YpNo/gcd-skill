@@ -184,7 +184,7 @@
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 97480,
+    "size": 97329,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-10"
   },
@@ -359,7 +359,7 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 79868,
+    "size": 79859,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
@@ -485,7 +485,7 @@
   "/bigtable/docs/reference/libraries": {
     "title": "Bigtable client libraries",
     "filename": "bigtable_reference_libraries.md",
-    "size": 35143,
+    "size": 35134,
     "url": "https://documentation.s3ns.fr/bigtable/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -2102,7 +2102,7 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 90066,
+    "size": 89922,
     "url": "https://documentation.s3ns.fr/iam/docs/granting-changing-revoking-access",
     "last_updated": "2026-12-11"
   },
@@ -2405,63 +2405,63 @@
     "filename": "managed-spark.md",
     "size": 3788,
     "url": "https://documentation.s3ns.fr/managed-spark/docs",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/gcloud-installation": {
     "title": "gcloud CLI",
     "filename": "managed-spark_gcloud-installation.md",
     "size": 1406,
     "url": "https://documentation.s3ns.fr/managed-spark/docs/gcloud-installation",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/guides/images": {
     "title": "Create a Managed Service for Apache Spark custom image",
     "filename": "managed-spark_guides_images.md",
     "size": 23790,
     "url": "https://documentation.s3ns.fr/managed-spark/docs/guides/images",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/quickstarts/update-cluster-console": {
     "title": "Quickstart: Create a cluster by using the Cloud de Confiance console",
     "filename": "managed-spark_quickstarts_update-cluster-console.md",
     "size": 8898,
     "url": "https://documentation.s3ns.fr/managed-spark/docs/quickstarts/update-cluster-console",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/reference/libraries": {
     "title": "Dataproc client libraries",
     "filename": "managed-spark_reference_libraries.md",
     "size": 22819,
     "url": "https://documentation.s3ns.fr/managed-spark/docs/reference/libraries",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/release-notes": {
     "title": "Managed Service for Apache Spark release notes",
     "filename": "managed-spark_release-notes.md",
     "size": 2302,
     "url": "https://documentation.s3ns.fr/managed-spark/docs/release-notes",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/support/diagnose-command": {
     "title": "View cluster diagnostic data",
     "filename": "managed-spark_support_diagnose-command.md",
     "size": 16289,
     "url": "https://documentation.s3ns.fr/managed-spark/docs/support/diagnose-command",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/tpc-differences": {
     "title": "Managed Service for Apache Spark in Cloud de Confiance versus Google Cloud",
     "filename": "managed-spark_tpc-differences.md",
     "size": 6896,
     "url": "https://documentation.s3ns.fr/managed-spark/docs/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/tutorials/bigquery-connector-mapreduce-example": {
     "title": "Write a MapReduce job with the BigQuery connector",
     "filename": "managed-spark_tutorials_bigquery-connector-mapreduce-example.md",
     "size": 21641,
     "url": "https://documentation.s3ns.fr/managed-spark/docs/tutorials/bigquery-connector-mapreduce-example",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/tutorials/gcs-connector-spark-tutorial": {
     "title": "Use the Cloud Storage connector with Apache Spark",
@@ -2713,7 +2713,7 @@
     "filename": "release-notes.md",
     "size": 240647,
     "url": "https://documentation.s3ns.fr/release-notes",
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-13"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -3238,7 +3238,7 @@
     "filename": "sql_release-notes.md",
     "size": 65448,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-13"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",

@@ -184,7 +184,7 @@
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 98200,
+    "size": 98049,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-10"
   },
@@ -359,7 +359,7 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 80146,
+    "size": 80137,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
@@ -485,7 +485,7 @@
   "/bigtable/docs/reference/libraries": {
     "title": "Bigtable client libraries",
     "filename": "bigtable_reference_libraries.md",
-    "size": 35220,
+    "size": 35211,
     "url": "https://berlin.devsitetest.how/bigtable/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -2109,7 +2109,7 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 90443,
+    "size": 90299,
     "url": "https://berlin.devsitetest.how/iam/docs/granting-changing-revoking-access",
     "last_updated": "2026-12-11"
   },
@@ -2412,63 +2412,63 @@
     "filename": "managed-spark.md",
     "size": 3791,
     "url": "https://berlin.devsitetest.how/managed-spark/docs",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/gcloud-installation": {
     "title": "gcloud CLI",
     "filename": "managed-spark_gcloud-installation.md",
     "size": 1418,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/gcloud-installation",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/guides/images": {
     "title": "Create a Managed Service for Apache Spark custom image",
     "filename": "managed-spark_guides_images.md",
     "size": 23854,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/guides/images",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/quickstarts/update-cluster-console": {
     "title": "Quickstart: Create a cluster by using the Google Cloud Dedicated console",
     "filename": "managed-spark_quickstarts_update-cluster-console.md",
     "size": 8954,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/quickstarts/update-cluster-console",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/reference/libraries": {
     "title": "Dataproc client libraries",
     "filename": "managed-spark_reference_libraries.md",
     "size": 22870,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/reference/libraries",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/release-notes": {
     "title": "Managed Service for Apache Spark release notes",
     "filename": "managed-spark_release-notes.md",
     "size": 2340,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/release-notes",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/support/diagnose-command": {
     "title": "View cluster diagnostic data",
     "filename": "managed-spark_support_diagnose-command.md",
     "size": 16373,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/support/diagnose-command",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/tpc-differences": {
     "title": "Managed Service for Apache Spark in Google Cloud Dedicated versus Google Cloud",
     "filename": "managed-spark_tpc-differences.md",
     "size": 6994,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/tutorials/bigquery-connector-mapreduce-example": {
     "title": "Write a MapReduce job with the BigQuery connector",
     "filename": "managed-spark_tutorials_bigquery-connector-mapreduce-example.md",
     "size": 21659,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/tutorials/bigquery-connector-mapreduce-example",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-13"
   },
   "/managed-spark/docs/tutorials/gcs-connector-spark-tutorial": {
     "title": "Use the Cloud Storage connector with Apache Spark",
@@ -2720,7 +2720,7 @@
     "filename": "release-notes.md",
     "size": 241949,
     "url": "https://berlin.devsitetest.how/release-notes",
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-13"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -3245,7 +3245,7 @@
     "filename": "sql_release-notes.md",
     "size": 65515,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-13"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
