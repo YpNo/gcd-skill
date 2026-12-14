@@ -1,7 +1,7 @@
 # Add a secret version
 
 Source: https://documentation.s3ns.fr/secret-manager/docs/add-secret-version
-Last updated: 2026-12-05
+Last updated: 2026-12-11
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/secret-manager/docs/tpc-differences) for more details.
 
@@ -357,7 +357,7 @@ Click **Add new version**.
 
 
 
-Before using any of the command data below,
+Before using any of the command data,
 make the following replacements:
 
 
@@ -460,7 +460,7 @@ Replace the following:
 
 
 
-Before using any of the command data below,
+Before using any of the command data,
 make the following replacements:
 
 
@@ -1549,7 +1549,7 @@ On Compute Engine or GKE, you must
 require "google/cloud/secret_manager" 
 
 # Create a Secret Manager client. 
-client = Google :: Cloud :: [ SecretManager ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html) . [ secret_manager_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html)
+client = Google :: Cloud :: [ SecretManager ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager-v1beta1/latest/Google-Cloud-SecretManager.html) . [ secret_manager_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html)
 
 # Build the resource name of the secret version. 
 name = client . secret_path project : project_id , secret : secret_id 

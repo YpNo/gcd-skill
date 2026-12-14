@@ -1,7 +1,7 @@
 # Create a secret
 
 Source: https://berlin.devsitetest.how/secret-manager/docs/creating-and-accessing-secrets
-Last updated: 2026-12-05
+Last updated: 2026-12-11
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/secret-manager/docs/tpc-differences) for more details.
 
@@ -586,7 +586,7 @@ Click **Create secret**.
 
 
 
-Before using any of the command data below,
+Before using any of the command data,
 make the following replacements:
 
 
@@ -1701,7 +1701,7 @@ On Compute Engine or GKE, you must
 require "google/cloud/secret_manager" 
 
 # Create a Secret Manager client. 
-client = Google :: Cloud :: [ SecretManager ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html) . [ secret_manager_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html)
+client = Google :: Cloud :: [ SecretManager ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-secret_manager-v1beta1/latest/Google-Cloud-SecretManager.html) . [ secret_manager_service ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html)
 
 # Build the resource name of the parent project. 
 parent = client . project_path project : project_id 

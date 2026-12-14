@@ -1820,14 +1820,14 @@ variable to `s3nsapis.fr`.
 
 
 ```
-from google.cloud import [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest)
+from google.cloud import asset_v1 
 
 # TODO project_id = 'Your Google Cloud Project ID' 
 # TODO dump_file_path = 'Your asset dump file path' 
 
-client = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = asset_v1 . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 parent = f "projects/ { project_id } " 
-output_config = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ OutputConfig ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
+output_config = asset_v1 . [ OutputConfig ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
 output_config . gcs_destination . uri = dump_file_path 
 request_options = { "parent" : parent , "output_config" : output_config } 
 

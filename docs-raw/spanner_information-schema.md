@@ -1,7 +1,7 @@
 # Information schema for GoogleSQL-dialect databases
 
 Source: https://berlin.devsitetest.how/spanner/docs/information-schema
-Last updated: 2026-12-09
+Last updated: 2026-12-14
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -3964,6 +3964,23 @@ WHERE
 s . schema_name = '' 
 AND s . option_name IN ( 'optimizer_version' , 
 'optimizer_statistics_package' ) 
+```
+
+
+Returns the default transaction isolation level and read lock mode for the
+database: 
+
+
+```
+SELECT 
+s . option_name , 
+s . option_value 
+FROM 
+information_schema . database_options s 
+WHERE 
+s . schema_name = '' 
+AND s . option_name IN ( 'default_transaction_isolation' , 
+'default_read_lock_mode' ) 
 ```
 
 

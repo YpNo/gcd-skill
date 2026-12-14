@@ -1,7 +1,7 @@
 # Filestore overview
 
 Source: https://documentation.s3ns.fr/filestore/docs/overview
-Last updated: 2026-12-10
+Last updated: 2026-12-14
 
 - 
 
@@ -245,10 +245,10 @@ For help understanding which protocol may be right for you, see
 
 ## Connectivity
 
-Filestore instances can connect to any clients that are on the same VPC
-network, including [Shared VPC networks](/vpc/docs/shared-vpc). You can
-also connect to clients on remote networks, such as an on-premises machine,
-using
+Clients on the same VPC network, including
+[Shared VPC networks](/vpc/docs/shared-vpc), can connect to
+Filestore instances. Clients on remote networks, such as on-premises
+machines, can also connect to Filestore instances using
 [Cloud VPN](/network-connectivity/docs/vpn/concepts/overview) or
 [Cloud Interconnect](/network-connectivity/docs/interconnect/concepts/overview).
 

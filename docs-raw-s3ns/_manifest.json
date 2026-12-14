@@ -177,28 +177,28 @@
   "/asset-inventory/docs/client-libraries": {
     "title": "Cloud Asset Inventory client libraries",
     "filename": "asset-inventory_client-libraries.md",
-    "size": 20099,
+    "size": 19950,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/client-libraries",
     "last_updated": "2026-12-10"
   },
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 97329,
+    "size": 97256,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-10"
   },
   "/asset-inventory/docs/export-cloud-storage": {
     "title": "Export asset metadata to Cloud Storage",
     "filename": "asset-inventory_export-cloud-storage.md",
-    "size": 37736,
+    "size": 37512,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/export-cloud-storage",
     "last_updated": "2026-12-10"
   },
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 32852,
+    "size": 32553,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-10"
   },
@@ -247,7 +247,7 @@
   "/asset-inventory/docs/search-resources": {
     "title": "Search for resources",
     "filename": "asset-inventory_search-resources.md",
-    "size": 50798,
+    "size": 50649,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/search-resources",
     "last_updated": "2026-12-10"
   },
@@ -359,14 +359,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 79859,
+    "size": 79851,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 138052,
+    "size": 138044,
     "url": "https://documentation.s3ns.fr/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-10"
   },
@@ -387,7 +387,7 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42433,
+    "size": 42425,
     "url": "https://documentation.s3ns.fr/bigquery/docs/quickstarts/quickstart-client-libraries",
     "last_updated": "2026-12-10"
   },
@@ -408,7 +408,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 160206,
+    "size": 160190,
     "url": "https://documentation.s3ns.fr/bigquery/docs/tables",
     "last_updated": "2026-12-10"
   },
@@ -1563,7 +1563,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 134610,
+    "size": 134912,
     "url": "https://documentation.s3ns.fr/docs/quotas/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -1649,7 +1649,7 @@
     "filename": "storage.md",
     "size": 1228,
     "url": "https://documentation.s3ns.fr/docs/storage",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/terraform": {
     "title": "Terraform on Google Cloud documentation",
@@ -1789,7 +1789,7 @@
     "filename": "terraform_getting-support.md",
     "size": 3718,
     "url": "https://documentation.s3ns.fr/docs/terraform/getting-support",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/terraform/iac-overview": {
     "title": "Infrastructure as Code on Cloud de Confiance",
@@ -1962,9 +1962,9 @@
   "/filestore/docs/overview": {
     "title": "Filestore overview",
     "filename": "filestore_overview.md",
-    "size": 9448,
+    "size": 9450,
     "url": "https://documentation.s3ns.fr/filestore/docs/overview",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/filestore/docs/reference/rest": {
     "title": "Cloud Filestore API",
@@ -2048,7 +2048,7 @@
     "filename": "gemini-enterprise-agent-platform_overview.md",
     "size": 1289,
     "url": "https://documentation.s3ns.fr/gemini-enterprise-agent-platform/overview",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-14"
   },
   "/gemini-enterprise-agent-platform/tpc-differences": {
     "title": "Gemini platform in Cloud de Confiance versus Google Cloud",
@@ -2200,23 +2200,23 @@
   "/kms/docs/creating-keys": {
     "title": "Create a key",
     "filename": "kms_creating-keys.md",
-    "size": 164656,
+    "size": 164596,
     "url": "https://documentation.s3ns.fr/kms/docs/creating-keys",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/kms/docs/destroy-restore": {
     "title": "Destroy and restore key versions",
     "filename": "kms_destroy-restore.md",
-    "size": 39002,
+    "size": 38982,
     "url": "https://documentation.s3ns.fr/kms/docs/destroy-restore",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/kms/docs/importing-a-key": {
     "title": "Import a key version into Cloud KMS",
     "filename": "kms_importing-a-key.md",
     "size": 93833,
     "url": "https://documentation.s3ns.fr/kms/docs/importing-a-key",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/kms/docs/reference/rest": {
     "title": "Cloud Key Management Service (KMS) API",
@@ -2235,9 +2235,9 @@
   "/kms/docs/retrieve-public-key": {
     "title": "Retrieve a public key",
     "filename": "kms_retrieve-public-key.md",
-    "size": 22378,
+    "size": 22368,
     "url": "https://documentation.s3ns.fr/kms/docs/retrieve-public-key",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/kms/docs/tpc-differences": {
     "title": "Cloud KMS in Cloud de Confiance versus Google Cloud",
@@ -2319,9 +2319,9 @@
   "/load-balancing/docs/release-notes": {
     "title": "Cloud Load Balancing release notes",
     "filename": "load-balancing_release-notes.md",
-    "size": 21831,
+    "size": 21703,
     "url": "https://documentation.s3ns.fr/load-balancing/docs/release-notes",
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-12-10"
   },
   "/load-balancing/docs/tpc-differences": {
     "title": "Cloud Load Balancing in Cloud de Confiance versus Google Cloud",
@@ -2354,7 +2354,7 @@
   "/logging/docs/reference/libraries": {
     "title": "Logging client libraries",
     "filename": "logging_reference_libraries.md",
-    "size": 27445,
+    "size": 27427,
     "url": "https://documentation.s3ns.fr/logging/docs/reference/libraries",
     "last_updated": "2026-12-11"
   },
@@ -2389,9 +2389,9 @@
   "/logging/docs/view/logs-viewer-interface": {
     "title": "View and analyze log entries",
     "filename": "logging_view_logs-viewer-interface.md",
-    "size": 39502,
+    "size": 40516,
     "url": "https://documentation.s3ns.fr/logging/docs/view/logs-viewer-interface",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-14"
   },
   "/logging/docs/write-query-log-entries-gcloud": {
     "title": "Quickstart: Write and query log entries with the gcloud CLI",
@@ -2480,9 +2480,9 @@
   "/monitoring/docs/reference/libraries": {
     "title": "Monitoring client libraries",
     "filename": "monitoring_reference_libraries.md",
-    "size": 38859,
+    "size": 38838,
     "url": "https://documentation.s3ns.fr/monitoring/docs/reference/libraries",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/monitoring/docs/release-notes": {
     "title": "Monitoring release notes",
@@ -2510,7 +2510,7 @@
     "filename": "nat_release-notes.md",
     "size": 1848,
     "url": "https://documentation.s3ns.fr/nat/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/nat/docs/tpc-differences": {
     "title": "Cloud NAT in Cloud de Confiance versus Google Cloud",
@@ -2650,7 +2650,7 @@
     "filename": "pubsub_create-topic.md",
     "size": 24799,
     "url": "https://documentation.s3ns.fr/pubsub/docs/create-topic",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/monitoring": {
     "title": "Monitor Pub/Sub in Cloud Monitoring",
@@ -2676,9 +2676,9 @@
   "/pubsub/docs/publisher": {
     "title": "Publish messages to topics",
     "filename": "pubsub_publisher.md",
-    "size": 72820,
+    "size": 72829,
     "url": "https://documentation.s3ns.fr/pubsub/docs/publisher",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/release-notes": {
     "title": "Pub/Sub release notes",
@@ -2706,14 +2706,14 @@
     "filename": "pubsub_troubleshooting.md",
     "size": 33537,
     "url": "https://documentation.s3ns.fr/pubsub/docs/troubleshooting",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 240647,
+    "size": 212483,
     "url": "https://documentation.s3ns.fr/release-notes",
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2783,7 +2783,7 @@
     "filename": "resource-manager_tags_tags-creating-and-managing.md",
     "size": 76440,
     "url": "https://documentation.s3ns.fr/resource-manager/docs/tags/tags-creating-and-managing",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/tpc-differences": {
     "title": "Resource Manager in Cloud de Confiance versus Google Cloud",
@@ -2797,56 +2797,56 @@
     "filename": "run.md",
     "size": 2203,
     "url": "https://documentation.s3ns.fr/run/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/about-execution-environments": {
     "title": "Select an execution environment for services",
     "filename": "run_about-execution-environments.md",
     "size": 13024,
     "url": "https://documentation.s3ns.fr/run/docs/about-execution-environments",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/configuring": {
     "title": "Configure Cloud Run services",
     "filename": "run_configuring.md",
     "size": 11496,
     "url": "https://documentation.s3ns.fr/run/docs/configuring",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/configuring/static-outbound-ip": {
     "title": "Static outbound IP address",
     "filename": "run_configuring_static-outbound-ip.md",
     "size": 10504,
     "url": "https://documentation.s3ns.fr/run/docs/configuring/static-outbound-ip",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/container-contract": {
     "title": "Container runtime contract",
     "filename": "run_container-contract.md",
     "size": 26231,
     "url": "https://documentation.s3ns.fr/run/docs/container-contract",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/deploying": {
     "title": "Deploy container images to Cloud Run services",
     "filename": "run_deploying.md",
     "size": 51095,
     "url": "https://documentation.s3ns.fr/run/docs/deploying",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/execute/jobs-on-schedule": {
     "title": "Execute jobs on a schedule",
     "filename": "run_execute_jobs-on-schedule.md",
     "size": 6372,
     "url": "https://documentation.s3ns.fr/run/docs/execute/jobs-on-schedule",
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/overview/what-is-cloud-run": {
     "title": "What is Cloud Run",
     "filename": "run_overview_what-is-cloud-run.md",
     "size": 9637,
     "url": "https://documentation.s3ns.fr/run/docs/overview/what-is-cloud-run",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/quickstarts": {
     "title": "Quickstarts",
@@ -2860,35 +2860,35 @@
     "filename": "run_reference_container-contract.md",
     "size": 26241,
     "url": "https://documentation.s3ns.fr/run/docs/reference/container-contract",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/reference/iam/roles": {
     "title": "Cloud Run IAM roles",
     "filename": "run_reference_iam_roles.md",
     "size": 51328,
     "url": "https://documentation.s3ns.fr/run/docs/reference/iam/roles",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/release-notes": {
     "title": "Cloud Run release notes",
     "filename": "run_release-notes.md",
     "size": 1830,
     "url": "https://documentation.s3ns.fr/run/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/resource-model": {
     "title": "Deployment options and resource model",
     "filename": "run_resource-model.md",
     "size": 7067,
     "url": "https://documentation.s3ns.fr/run/docs/resource-model",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/run/docs/tpc-differences": {
     "title": "Cloud Run in Cloud de Confiance versus Google Cloud",
     "filename": "run_tpc-differences.md",
     "size": 7104,
     "url": "https://documentation.s3ns.fr/run/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/sdk/docs": {
     "title": "Google Cloud SDK documentation",
@@ -2921,16 +2921,16 @@
   "/secret-manager/docs/add-secret-version": {
     "title": "Add a secret version",
     "filename": "secret-manager_add-secret-version.md",
-    "size": 25020,
+    "size": 25016,
     "url": "https://documentation.s3ns.fr/secret-manager/docs/add-secret-version",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-11"
   },
   "/secret-manager/docs/creating-and-accessing-secrets": {
     "title": "Create a secret",
     "filename": "secret-manager_creating-and-accessing-secrets.md",
-    "size": 25404,
+    "size": 25406,
     "url": "https://documentation.s3ns.fr/secret-manager/docs/creating-and-accessing-secrets",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-11"
   },
   "/secret-manager/docs/overview": {
     "title": "Secret Manager overview",
@@ -2942,9 +2942,9 @@
   "/secret-manager/docs/reference/libraries": {
     "title": "Secret Manager client libraries",
     "filename": "secret-manager_reference_libraries.md",
-    "size": 34684,
+    "size": 34692,
     "url": "https://documentation.s3ns.fr/secret-manager/docs/reference/libraries",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/secret-manager/docs/reference/rest": {
     "title": "Secret Manager API",
@@ -3068,9 +3068,9 @@
   "/spanner/docs/create-manage-instances": {
     "title": "Create and manage instances",
     "filename": "spanner_create-manage-instances.md",
-    "size": 155782,
+    "size": 155722,
     "url": "https://documentation.s3ns.fr/spanner/docs/create-manage-instances",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/spanner/docs/create-query-database-console": {
     "title": "Create and query a database in the Cloud de Confiance console",
@@ -3084,14 +3084,14 @@
     "filename": "spanner_dataflow-connector.md",
     "size": 22726,
     "url": "https://documentation.s3ns.fr/spanner/docs/dataflow-connector",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/spanner/docs/dml-tasks": {
     "title": "Insert, update, and delete data using data manipulation language (DML)",
     "filename": "spanner_dml-tasks.md",
-    "size": 167652,
+    "size": 168042,
     "url": "https://documentation.s3ns.fr/spanner/docs/dml-tasks",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/spanner/docs/editions-overview": {
     "title": "Spanner editions overview",
@@ -3119,7 +3119,7 @@
     "filename": "spanner_graph_set-up.md",
     "size": 39258,
     "url": "https://documentation.s3ns.fr/spanner/docs/graph/set-up",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/spanner/docs/import-export-csv": {
     "title": "Import and export data in CSV format",
@@ -3131,16 +3131,16 @@
   "/spanner/docs/information-schema": {
     "title": "Information schema for GoogleSQL-dialect databases",
     "filename": "spanner_information-schema.md",
-    "size": 73120,
+    "size": 73427,
     "url": "https://documentation.s3ns.fr/spanner/docs/information-schema",
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-14"
   },
   "/spanner/docs/modify-mutation-api": {
     "title": "Insert, update, and delete data using mutations",
     "filename": "spanner_modify-mutation-api.md",
     "size": 70336,
     "url": "https://documentation.s3ns.fr/spanner/docs/modify-mutation-api",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/spanner/docs/monitoring-cloud": {
     "title": "Monitor instances with Cloud Monitoring",
@@ -3166,9 +3166,9 @@
   "/spanner/docs/reference/libraries": {
     "title": "Spanner client libraries",
     "filename": "spanner_reference_libraries.md",
-    "size": 28197,
+    "size": 28287,
     "url": "https://documentation.s3ns.fr/spanner/docs/reference/libraries",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/spanner/docs/reference/postgresql/overview": {
     "title": "The PostgreSQL language in Spanner",
@@ -3210,7 +3210,7 @@
     "filename": "spanner_release-notes.md",
     "size": 25286,
     "url": "https://documentation.s3ns.fr/spanner/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/spanner/docs/tpc-differences": {
     "title": "Spanner in Cloud de Confiance versus Google Cloud",
@@ -3238,7 +3238,7 @@
     "filename": "sql_release-notes.md",
     "size": 65448,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
@@ -3259,14 +3259,14 @@
     "filename": "storage-transfer_create-transfers.md",
     "size": 43746,
     "url": "https://documentation.s3ns.fr/storage-transfer/docs/create-transfers",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/storage-transfer/docs/libraries": {
     "title": "Storage Transfer Service client libraries",
     "filename": "storage-transfer_libraries.md",
     "size": 35009,
     "url": "https://documentation.s3ns.fr/storage-transfer/docs/libraries",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/storage-transfer/docs/overview": {
     "title": "Storage Transfer Service",
@@ -3308,70 +3308,70 @@
     "filename": "storage.md",
     "size": 2961,
     "url": "https://documentation.s3ns.fr/storage/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/creating-buckets": {
     "title": "Create a bucket",
     "filename": "storage_creating-buckets.md",
-    "size": 32374,
+    "size": 32389,
     "url": "https://documentation.s3ns.fr/storage/docs/creating-buckets",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/discover-object-storage-console": {
     "title": "Quickstart: Discover object storage with the Cloud de Confiance console",
     "filename": "storage_discover-object-storage-console.md",
     "size": 8395,
     "url": "https://documentation.s3ns.fr/storage/docs/discover-object-storage-console",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/json_api": {
     "title": "Cloud Storage JSON API overview",
     "filename": "storage_json_api.md",
     "size": 10549,
     "url": "https://documentation.s3ns.fr/storage/docs/json_api",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/reference/libraries": {
     "title": "Cloud Storage client libraries",
     "filename": "storage_reference_libraries.md",
-    "size": 22508,
+    "size": 22519,
     "url": "https://documentation.s3ns.fr/storage/docs/reference/libraries",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/release-notes": {
     "title": "Cloud Storage release notes",
     "filename": "storage_release-notes.md",
     "size": 13602,
     "url": "https://documentation.s3ns.fr/storage/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/tpc-differences": {
     "title": "Cloud Storage in Cloud de Confiance versus Google Cloud",
     "filename": "storage_tpc-differences.md",
     "size": 5475,
     "url": "https://documentation.s3ns.fr/storage/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 37647,
+    "size": 37658,
     "url": "https://documentation.s3ns.fr/storage/docs/troubleshooting",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/uploading-objects": {
     "title": "Upload objects from a file system",
     "filename": "storage_uploading-objects.md",
-    "size": 46258,
+    "size": 46273,
     "url": "https://documentation.s3ns.fr/storage/docs/uploading-objects",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-14"
   },
   "/storage/docs/xml-api/overview": {
     "title": "XML API overview",
     "filename": "storage_xml-api_overview.md",
     "size": 8469,
     "url": "https://documentation.s3ns.fr/storage/docs/xml-api/overview",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/vpc-service-controls/docs": {
     "title": "VPC Service Controls documentation",
@@ -3404,21 +3404,21 @@
   "/vpc/docs/create-modify-vpc-networks": {
     "title": "Quickstart: Create and manage VPC networks",
     "filename": "vpc_create-modify-vpc-networks.md",
-    "size": 81642,
+    "size": 81643,
     "url": "https://documentation.s3ns.fr/vpc/docs/create-modify-vpc-networks",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-10"
   },
   "/vpc/docs/flow-logs": {
     "title": "VPC Flow Logs",
     "filename": "vpc_flow-logs.md",
-    "size": 14666,
+    "size": 14760,
     "url": "https://documentation.s3ns.fr/vpc/docs/flow-logs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-14"
   },
   "/vpc/docs/release-notes": {
     "title": "VPC release notes",
     "filename": "vpc_release-notes.md",
-    "size": 24570,
+    "size": 24846,
     "url": "https://documentation.s3ns.fr/vpc/docs/release-notes",
     "last_updated": "2026-12-10"
   },

@@ -1,7 +1,7 @@
 # Cloud Load Balancing release notes
 
 Source: https://documentation.s3ns.fr/load-balancing/docs/release-notes
-Last updated: 2026-12-08
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/load-balancing/docs/tpc-differences) for more details.
 
@@ -183,24 +183,235 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
-## May 22, 2026
+## December 08, 2026
+
+
+Breaking 
+
+
+Cloud Load Balancing is enforcing a 180 KiB maximum combined size for client
+request `Cookie` headers in HTTP/2 requests to the following services:
+
+- Regional external Application Load Balancer
+
+- Regional internal Application Load Balancer
+
+The limit applies to incoming requests as follows:
+
+- HTTP/2 `cookie` request headers: Clients can send cookies in a single `cookie`
+header field or across multiple `cookie` header fields. The load balancer or
+proxy limits the combined size of all `cookie` request headers to
+180 KiB, while the request URL and all other HTTP/2 request headers
+remain limited to 60 KiB combined. When an HTTP/2 request's combined
+`cookie` headers exceed 180 KiB, the load balancer or proxy now rejects
+the request by resetting the stream with an HTTP/2 `RST_STREAM` frame or by
+returning an HTTP `431 Request Header Fields Too Large` status code.
+
+- Response headers: Backend `Set-Cookie` response headers aren't affected by
+this change.
+
+- HTTP/1.1 requests: This change doesn't affect HTTP/1.1 traffic. For HTTP/1.1
+requests, the combined size of the request URL and all request headers
+(including `Cookie` headers) remains limited to 60 KiB.
+
+**What you should do:** Review your client request patterns to stay within
+HTTP/2 header limits:
+
+- Verify that the combined size of all `cookie` headers in any HTTP/2 request
+doesn't exceed 180 KiB.
+
+- Keep the total header size under 60 KiB where possible.
+
+- Audit applications that set large or accumulating session, SSO, or
+identity-token cookies (such as OAuth or OIDC state cookies or JWTs). Where
+possible, move large state into server-side storage and store only a
+reference ID in the cookie.
+
+For more information, see [Header size for
+Application Load Balancers](/load-balancing/docs/quotas#https-lb-header-limits).
+
+
+
+## November 23, 2026
 
 
 Feature 
 
 
-Application Load Balancers now support the configuration of a
-[traffic duration](/load-balancing/docs/backend-service#applb-csm-traffic-duration)
-setting when you add backends to backend services. You can configure this
-setting as `SHORT` or `LONG` based on the response time needed by backends to
-complete HTTP requests.
+Support for IPv6-only backends is available in
+[Preview](https://documentation.s3ns.fr/products#product-launch-stages) for regional
+Application Load Balancers and regional proxy Network Load Balancers.
 
-Application Load Balancers also support the use of the
-[*in-flight* balancing mode](/load-balancing/docs/backend-service#bmtc-inflight)
-that lets you configure the load balancer's traffic distribution to supported
-backends when requests take more than a second to complete.
+You can route client IPv4 or IPv6 traffic over IPv6 to IPv6-only VM instance
+group backends and zonal network endpoint group (NEG) backends with
+`GCE_VM_IP_PORT` endpoints. To use IPv6-only backends, set the backend service's
+IP address selection policy (`ipAddressSelectionPolicy`) to `IPV6_ONLY`.
+Regional load balancers require a dual-stack (`IPV4_IPV6`)
+proxy-only subnet.
 
-This feature is in **General availability**.
+For more information, see the following documentation:
+
+- [IPv6 for Application Load Balancers and proxy Network Load Balancers](/load-balancing/docs/ipv6)
+
+- [Backend services overview](/load-balancing/docs/backend-service#supported-backends-scheme)
+
+- [Proxy-only subnets for Envoy-based load balancers](/load-balancing/docs/proxy-only-subnets#dual_stack_proxy_only)
+
+
+
+
+## November 06, 2026
+
+
+Feature 
+
+
+Frontend configuration for load balancing incoming IPv6 traffic is now generally
+available (GA) for the following load balancers:
+
+- Regional external Application Load Balancer
+
+- Regional external proxy Network Load Balancer
+
+- Regional internal Application Load Balancer
+
+- Regional internal proxy Network Load Balancer
+
+To support client IPv6 traffic, you can configure the proxy-only subnet with a
+stack type of either `IPV4_ONLY` or `IPV4_IPV6` (dual-stack).
+
+For more information, see the following documentation:
+
+- [Forwarding rules overview](/load-balancing/docs/forwarding-rule-concepts)
+
+- [IPv6 for Application Load Balancers and proxy Network Load Balancers](/load-balancing/docs/ipv6)
+
+- [Proxy-only subnets for Envoy-based load balancers](/load-balancing/docs/proxy-only-subnets#proxy_only_subnet_create)
+
+
+
+
+## October 27, 2026
+
+
+Feature 
+
+
+Regular expression URL rewrites (`regexRewrite`) for route rules in URL maps are
+now **generally available** (GA) for Application Load Balancers. You can use
+regular expression pattern rewrite actions to rewrite URL paths by substituting
+or removing URL path components before forwarding requests to your backends.
+
+This feature is available in:
+
+- 
+
+Regional external Application Load Balancers
+
+- 
+
+Regional internal Application Load Balancers
+
+For more information, see [Regular expression URL rewrites for route
+rules](/load-balancing/docs/url-map-concepts#regex-url-rewrite).
+
+
+
+## October 12, 2026
+
+
+Feature 
+
+
+Regular expression matchers in host and route rules in URL maps are now **generally available** (GA).
+
+You can now use regular expressions (regex) matchers to configure more flexible and precise traffic routing rules within URL maps for Application Load Balancers. This feature allows you to leverage the power of RE2 syntax for matching on:
+
+- **URL Paths:** Using the `regexMatch` field within `routeRules`.
+
+- **HTTP Headers:** Using the `regexMatch` field within `headerMatches` in `routeRules`.
+
+- **HTTP Query Parameters:** Using the `regexMatch` field within `queryParameterMatches` in `routeRules`.
+
+This feature is available in:
+
+- Regional internal Application Load Balancers
+
+- Regional external Application Load Balancers
+
+For more information, see [URL map concepts: Regular expressions matchers in host and route rules](/load-balancing/docs/url-map-concepts#regex-support).
+
+
+
+## August 26, 2026
+
+
+Feature 
+
+
+SSL policy cross-project referencing for regional SSL policies is now
+available for regional Application Load Balancers in **Preview**. You can use
+cross-project referencing to define and maintain a central regional SSL policy
+in an administrative project and reference it from regional target HTTPS
+proxies in different projects.
+
+You can use cross-project referencing with the following load balancers:
+
+- Regional external Application Load Balancer
+
+- Regional internal Application Load Balancer
+
+For more information, see
+[Cross-project SSL policy referencing](/load-balancing/docs/ssl-policies-concepts#cross-project-referencing).
+
+
+
+## August 04, 2026
+
+
+Feature 
+
+
+Regular expression URL rewrites (`regexRewrite`) for route rules in URL maps are
+now available for regional external and regional internal
+Application Load Balancers. You can use regular expression
+pattern rewrite actions to rewrite URL paths by substituting or removing URL
+path components before forwarding requests to your backends.
+
+For more information, see [Regular expression URL rewrites for route
+rules](/load-balancing/docs/url-map-concepts#regex-url-rewrite).
+
+This feature is in **Preview**.
+
+
+
+## May 26, 2026
+
+
+Feature 
+
+
+Frontend configuration for load balancing incoming IPv6 traffic is now supported
+for the following load balancers:
+
+- Regional external Application Load Balancer
+
+- Regional external proxy Network Load Balancer
+
+- Regional internal Application Load Balancer
+
+- Regional internal proxy Network Load Balancer
+
+This feature is in **Preview**.
+
+For more information, see the following documentation:
+
+- [Forwarding rules overview](/load-balancing/docs/forwarding-rule-concepts)
+
+- [IPv6 for Application Load Balancers and proxy Network Load Balancers](/load-balancing/docs/ipv6)
+
+- [Proxy-only subnets for Envoy-based load balancers](/load-balancing/docs/proxy-only-subnets#proxy_only_subnet_create)
+
 
 
 
@@ -216,25 +427,39 @@ is generally available (GA).
 For more information, see [Zonal affinity for internal passthrough Network Load Balancers](/load-balancing/docs/internal/zonal-affinity). 
 
 
-## January 23, 2026
+## December 03, 2025
 
 
 Feature 
 
 
-Application Load Balancers now support the configuration of a
-[traffic duration](/load-balancing/docs/backend-service#applb-csm-traffic-duration)
-setting when you add backends to the backend services. You can configure this
-setting as `SHORT` or `LONG` based on the response time needed by backends to
-complete HTTP requests.
+**Regular expressions matchers in host and route rules in URL maps**
 
-Application Load Balancers also support the use of a new
-[*in-flight* balancing mode](/load-balancing/docs/backend-service#bmtc-inflight)
-that lets you configure the load balancer's traffic distribution to supported
-backends when requests take more than a second to complete.
+You can now use regular expressions to configure more flexible and precise
+traffic routing rules within URL maps for Application Load Balancer. This feature
+lets you leverage the power of RE2 syntax for matching on:
 
-This feature is available in **Preview**.
+- **Route rules**: Within `pathMatchers`, the `matchRules` array now supports a
+`regexMatch` field to validate the URL path against a specified regex pattern.
 
+- **Header matches**: Within `matchRules`, the `headerMatches` array now
+supports a `regexMatch` field for pattern matching against HTTP header values.
+
+- **Query parameter matches**: Within `matchRules`, the `queryParameterMatches`
+array now supports a `regexMatch` field for pattern matching against HTTP
+query parameters values.
+
+This feature is available for the following load balancers:
+
+- Regional internal Application Load Balancer
+
+- Regional external Application Load Balancer
+
+For more details on usage and syntax, see [URL map concepts: Regular expressions
+matchers in host and route
+rules](/load-balancing/docs/url-map-concepts#regex-support).
+
+This feature is in **Preview.** 
 
 
 ## October 29, 2025
@@ -255,13 +480,67 @@ regional IPv6 forwarding rule. For more information, see the following:
 This feature is in **General availability**. 
 
 
+## October 06, 2025
+
+
+Feature 
+
+
+Percentage-based request mirroring is now supported for the regional external Application Load Balancers. By default, the mirrored backend service receives all requests, even if the original traffic is being split between multiple weighted backend services. You
+can now configure the mirrored backend service to receive only a percentage of the
+requests by using the `mirrorPercent` flag to specify the percentage of
+requests to be mirrored, expressed as a value between 0 and 100.0.
+
+For an example, see [Set up traffic management for regional external Application Load Balancers](/load-balancing/docs/https/setting-up-reg-traffic-mgmt#mirror_traffic).
+
+This feature is available in **General availability**.
+
+
+
+## July 09, 2025
+
+
+Feature 
+
+
+Regional Application Load Balancers and regional proxy Network Load Balancers now support TLS certificates with large key sizes. Previously, these load balancers supported only certificates with RSA-2048 or ECDSA P-256 key types. With this update, you can now use Compute Engine regional self-managed SSL certificates with RSA-3072 and RSA-4096 keys.
+
+For more information, see the documentation for [Supported key types](/load-balancing/docs/ssl-certificates#key-types).
+
+This capability is now in **General Availability**.
+
+
+
+## April 29, 2025
+
+
+Feature 
+
+
+Regional Application Load Balancers and regional proxy Network Load Balancers now support deployments where the load balancer frontend and the load balancer backend use different VPC networks. This is supported without the use of a [Shared VPC deployment](/vpc/docs/shared-vpc).
+
+Connectivity between the load balancer's VPC network and the backend VPC network must be configured using either VPC Network Peering, Cloud VPN tunnels, or Cloud Interconnect VLAN attachments.
+
+For more details, see the following pages:
+
+- [External Application Load Balancer overview](/load-balancing/docs/https#backends_and_networks)
+
+- [Internal Application Load Balancer overview](/load-balancing/docs/l7-internal#backend-networks)
+
+- [External Proxy Network Load Balancer overview](/load-balancing/docs/tcp#backend-networks)
+
+- [Internal Proxy Network Load Balancer overview](/load-balancing/docs/tcp/internal-proxy#backend-networks)
+
+
+
+
 ## February 20, 2025
 
 
 Feature 
 
 
-Cleartext HTTP/2 over TCP, also known as H2C, lets you use HTTP/2 without TLS. H2C is supported by internal and external Application Load Balancers for both of the following connections:
+Cleartext HTTP/2 over TCP, also known as H2C, lets you use HTTP/2 without TLS. H2C is supported by regional internal and regional external Application Load Balancers for both of the following connections:
 
 - 
 
@@ -288,67 +567,13 @@ This feature is now [generally available (GA)](https://documentation.s3ns.fr/pro
 
 
 
-## February 18, 2025
-
-
-Feature 
-
-
-TLS 1.3 early data is now supported on the target HTTPS proxy of global external Application Load Balancers and classic Application Load Balancers.
-
-TLS 1.3 early data, also known as *zero-round-trip time (0-RTT) data*, can improve application performance for resumed connections by 30 to 50%.
-
-For details, see [TLS 1.3 early data support](/load-balancing/docs/https#tls-early-data-support).
-
-This feature is available in **General Availability**.
-
-
-
-## January 24, 2025
-
-
-Announcement 
-
-
-**Changes to RSA certificate requirements coming April 28, 2025**
-
-We're changing how Application Load Balancers establish TLS connections to backends. This change fixes a problem where the keyUsage extension of RSA certificates is not being validated consistently and might allow a certificate that should have been rejected based on the keyUsage configuration.
-
-**What you need to do**
-
-*Starting April 28, 2025*, RSA certificates that don't meet the keyUsage configuration requirements will no longer be considered valid for establishing TLS connections. We recommend that you check whether your backends' RSA certificates are invalid, and replace them with valid certificates if needed.
-
-A valid RSA certificate is one that has the X509v3 Key Usage extension and includes both the Digital Signature and Key Encipherment parameters.
-
-To identify an invalid RSA certificate, perform the following steps:
-
-- 
-
-First confirm that the certificate type is RSA by running the following command. 
-
-`openssl x509 -text -in cert.crt | grep "Public Key Algorithm"`. 
-
-For RSA certificates, this should output `rsaEncryption`. If it is a non-RSA certificate (for example, EC), you don't need to take any more action at this time.
-
-- 
-
-If it is an RSA certificate, examine the Key Usage configuration by running the following command:
-
-`openssl x509 -text -in cert.crt | grep -A1 "X509v3 Key Usage"`
-
-For a valid RSA certificate, the correct value is `Digital Signature, Key Encipherment`. If either of these values is not present, the RSA certificate is invalid.
-
-For more information about the X.509 certificate format, see [RFC 5280 Key Usage](https://datatracker.ietf.org/doc/html/rfc5280#section-4.2.1.3).
-
-
-
 ## November 20, 2024
 
 
 Feature 
 
 
-Regional external Application Load Balancers, cross-region internal Application Load Balancers, regional internal Application Load Balancers, regional internal proxy Network Load Balancers, cross-region internal proxy Network Load Balancers, and regional external proxy Network Load Balancers now support IPv4 and IPv6 (dual-stack) backends.
+Regional external Application Load Balancers, regional internal Application Load Balancers, regional internal proxy Network Load Balancers, and regional external proxy Network Load Balancers now support IPv4 and IPv6 (dual-stack) backends.
 
 The following backends have dual-stack support:
 
@@ -362,10 +587,6 @@ For details, see the following pages:
 
 - [IPv6 overview](/load-balancing/docs/ipv6)
 
-- [Convert your existing Application Load Balancer to IPv6](/load-balancing/docs/https/convert-applb-dualstack)
-
-- [Convert your existing proxy Network Load Balancer to IPv6](/load-balancing/docs/tcp/convert-proxynetlb-dualstack)
-
 This feature is available in **General Availability**.
 
 
@@ -376,7 +597,7 @@ This feature is available in **General Availability**.
 Feature 
 
 
-Percentage-based request mirroring is now supported for the cross-region and regional internal Application Load Balancers. By default, the mirrored backend service receives all requests, even if the
+Percentage-based request mirroring is now supported for the regional internal Application Load Balancers. By default, the mirrored backend service receives all requests, even if the
 original traffic is being split between multiple weighted backend services. You
 can now configure the mirrored backend service to receive only a percentage of the
 requests by using the `mirrorPercent` flag to specify the percentage of
@@ -412,7 +633,7 @@ This feature is available in **General Availability**.
 Feature 
 
 
-Percentage-based request mirroring is now supported for the global and regional external Application Load Balancers (classic is not supported). By default, the mirrored backend service receives all requests, even if the
+Percentage-based request mirroring is now supported for the regional external Application Load Balancers. By default, the mirrored backend service receives all requests, even if the
 original traffic is being split between multiple weighted backend services. You
 can now configure the mirrored backend service to receive only a percentage of the
 requests by using the `mirrorPercent` flag to specify the percentage of
@@ -434,79 +655,21 @@ Support for [IPv6 static routes](/vpc/docs/static-routes#static-route-next-hops)
 
 
 
-## October 30, 2024
-
-
-Feature 
-
-
-Service Extensions plugins are available for Google Cloud Application Load Balancers, excluding Classic, in **Preview**.
-
-Service Extensions plugins help you insert WebAssembly (Wasm) plugins in a fully managed serverless environment directly into the data path of Application Load Balancers. 
-
-For details, see [Plugins for Cloud Load Balancing](/service-extensions/docs/overview#integration-lb-plugins).
-
-
-
 ## October 29, 2024
 
 
 Feature 
 
 
-All the Application Load Balancers, except the classic Application Load Balancer, now support stateful cookie-based session affinity. When you use stateful cookie-based affinity, the load balancer includes an HTTP cookie in the `Set-Cookie` header in response to the initial HTTP request. With stateful session affinity, customers can preserve stickiness to the selected backend.
+Regional external Application Load Balancers and regional internal Application Load Balancers now support stateful cookie-based session affinity. When you use stateful cookie-based affinity, the load balancer includes an HTTP cookie in the `Set-Cookie` header in response to the initial HTTP request. With stateful session affinity, customers can preserve stickiness to the selected backend.
 
-For details, see [Stateful cookie-based session affinity](/load-balancing/docs/backend-service#stateful-session-affinity).
+For details, see the following:
+
+- External Application Load Balancers: [Stateful cookie-based session affinity](/load-balancing/docs/https/request-distribution#stateful-session-affinity)
+
+- Internal Application Load Balancers: [Stateful cookie-based session affinity](/load-balancing/docs/l7-internal#stateful-session-affinity)
 
 This capability is in **General Availability**.
-
-
-
-## October 28, 2024
-
-
-Feature 
-
-
-To take advantage of the new features of the global external Application Load Balancer, you can now migrate your classic Application Load Balancer resources to the global external Application Load Balancer infrastructure.
-
-To migrate to the global external Application Load Balancer, you change the load balancing scheme of your load balancing resources—specifically, the backend services and forwarding rules—from `EXTERNAL` to `EXTERNAL_MANAGED`. You can also rollback resources to the classic Application Load Balancer infrastructure, as long as you do so within 90 days of changing the load balancing scheme.
-
-For more details on the migration process, see the following pages:
-
-- [Migration overview](/load-balancing/docs/https/migrate-to-global)
-
-- [Migrate resources from classic to global external Application Load Balancer](/load-balancing/docs/https/migrate-from-classic-global)
-
-- [Roll back migrated resources to classic Application Load Balancer](/load-balancing/docs/https/roll-back-migrated-resources)
-
-This capability is available in **Preview**.
-
-
-
-## October 24, 2024
-
-
-Feature 
-
-
-Global external Application Load Balancers and global external proxy Network Load Balancers can now load balance IPv6 traffic. The following backends have dual-stack support:
-
-- VM instance groups
-
-- Zonal NEGs (`GCE_VM_IP_PORT` endpoints)
-
-You can also convert your existing single-stack load balancers from IPv4-only to dual stack (IPv4 and IPv6) deployments. 
-
-For details, see the following pages:
-
-- [IPv6 overview](/load-balancing/docs/ipv6)
-
-- [Convert your existing Application Load Balancer to IPv6](/load-balancing/docs/https/convert-applb-dualstack)
-
-- [Convert your existing proxy Network Load Balancer to IPv6](/load-balancing/docs/tcp/convert-proxynetlb-dualstack)
-
-This feature is available in **General Availability**.
 
 
 
@@ -525,33 +688,6 @@ This feature is available in **Preview**.
 
 
 ## October 18, 2024
-
-
-Change 
-
-
-Previously, the classic external Application Load Balancer had lenient HTTP/2 request parsing 
-that did not reject requests containing certain invalid characters in the request path. The same requests would have been rejected if they had arrived over HTTP/1 or HTTP/3.
-
-Now, all HTTP requests, including HTTP/2 requests, are rejected if the path contains a character that isn't one of the following:
-
-- 
-
-An allowed ASCII character specified in [RFC 3986](https://datatracker.ietf.org/doc/html/rfc3986), sections 3.3 and 3.4.
-
-- 
-
-One of the following special allowed characters: `[ ] { } | ^`
-
-All other characters must be properly [URL encoded](https://www.w3schools.com/tags/ref_urlencode.ASP).
-
-You can identify rejected requests in the proxy logs by looking for the following:
-
-- `responseCode`: 400
-
-- `response_code_details`: `invalid_http2_client_request_path`
-
-
 
 
 Feature 
@@ -573,81 +709,15 @@ Previously, only Standard Tier support was available in the Console.
 Feature 
 
 
-The regional external Application Load Balancers, cross-region internal Application Load Balancers, regional internal Application Load Balancers, now support a configurable *client HTTP keepalive timeout*. The client HTTP keepalive timeout represents the maximum amount of time that a TCP connection can be idle between the (downstream) client and the target HTTP(S) proxy.
+The regional external Application Load Balancers and regional internal Application Load Balancers now support a configurable *client HTTP keepalive timeout*. The client HTTP keepalive timeout represents the maximum amount of time that a TCP connection can be idle between the (downstream) client and the target HTTP(S) proxy.
 
 For details, see
 
-- External Application Load Balancers: [Client HTTP keepalive timeout](/load-balancing/docs/https#http-keepalive-timeout)
+- External Application Load Balancers: [Client HTTP keepalive timeout](/load-balancing/docs/https/setting-up-reg-ext-https-lb#update-keepalive-timeout)
 
 - Internal Application Load Balancers: [Client HTTP keepalive timeout](/load-balancing/docs/l7-internal#http-keepalive-timeout)
 
 This capability is available in **General Availability**.
-
-
-
-## September 16, 2024
-
-
-Feature 
-
-
-Envoy-based Application Load Balancers now support authorization policies that let you establish access control checks for incoming traffic. For details, see [Authorization policy](/load-balancing/docs/auth-policy/auth-policy-overview).
-
-This feature is available in **Preview**.
-
-
-
-## August 28, 2024
-
-
-Deprecated 
-
-
-**The Global external Application Load Balancer and the Classic Application Load Balancer will no longer support TLS sessionID resumption. They continue to support modern forms of TLS resumption.**
-
-The TLS protocol supports an optimization which allows a client reconnecting to a server with which it has communicated before to perform a cheaper *abbreviated handshake*. This optimization is available in several modes, which include the modern [PSK](https://datatracker.ietf.org/doc/html/rfc8446#section-2.2) and [ticket](https://datatracker.ietf.org/doc/html/rfc5077) mechanisms, as well as the long-obsolete [sessionID](https://datatracker.ietf.org/doc/html/rfc5246) mechanism.
-
-The Global external Application Load Balancer and the Classic Application Load Balancer are the only Google Cloud products that currently support the obsolete sessionID mechanism.
-
-This sessionID mechanism is going to be disabled over the next 4-5 weeks. Clients that currently make use of sessionID will transparently fall back to full TLS handshakes. To recover the performance optimization gains, we recommend that you upgrade clients to modern TLS libraries which support the PSK or ticket mechanisms.
-
-
-
-## August 05, 2024
-
-
-Feature 
-
-
-Regional external Application Load Balancer, regional internal Application Load Balancer, and cross-region internal Application Load Balancer support mutual TLS (mTLS).
-
-With mTLS, the load balancer requests that the client send a certificate to authenticate itself during the TLS handshake with the load balancer. You can configure a trust store to validate the client certificate's chain of trust.
-
-For details, see the following:
-
-- [Mutual TLS authentication](/load-balancing/docs/mtls)
-
-- [Set up mutual TLS with user-provided certificates](/load-balancing/docs/https/setting-up-mtls-ccm)
-
-- [Set up mutual TLS with a private CA](/load-balancing/docs/https/setting-up-mtls-ca-ccm)
-
-This capability is in **General Availability**.
-
-The global external Application Load Balancer and the classic Application Load Balancer already support frontend mTLS (General Availability).
-
-
-
-## July 31, 2024
-
-
-Feature 
-
-
-Cloud Load Balancing now supports failover for global, classic, and regional external Application Load Balancers. Failover is handled by creating two or more regional external Application Load Balancers in the regions where you want the traffic to failover to. *Only regional external Application Load Balancers can be used as failover backup load balancers.*
-
-For details, see [Failover for external Application Load Balancers](/load-balancing/docs/https/applb-failover-overview).
-
-This feature is available in **Preview**.
 
 
 
@@ -657,9 +727,13 @@ This feature is available in **Preview**.
 Feature 
 
 
-All the Application Load Balancers, except the classic Application Load Balancer, now support *stateful cookie-based session affinity*. When you use stateful cookie-based affinity, the load balancer includes an HTTP cookie in the `Set-Cookie` response header of the initial HTTP request. 
+Regional external Application Load Balancers and regional internal Application Load Balancers now support *stateful cookie-based session affinity*. When you use stateful cookie-based affinity, the load balancer includes an HTTP cookie in the `Set-Cookie` response header of the initial HTTP request. 
 
-For details, see [Stateful cookie-based session affinity](/load-balancing/docs/backend-service#stateful-session-affinity).
+For details, see the following:
+
+- External Application Load Balancers: [Stateful cookie-based session affinity](/load-balancing/docs/https/request-distribution#stateful-session-affinity)
+
+- Internal Application Load Balancers: [Stateful cookie-based session affinity](/load-balancing/docs/l7-internal#stateful-session-affinity)
 
 This capability is in **Preview**.
 
@@ -671,7 +745,7 @@ This capability is in **Preview**.
 Feature 
 
 
-Regional external Application Load Balancers, cross-region internal Application Load Balancers, regional internal Application Load Balancers, regional internal proxy Network Load Balancers, cross-region internal proxy Network Load Balancers, and regional external proxy Network Load Balancers support IPv4 and IPv6 (dual-stack) backends.
+Regional external Application Load Balancers, regional internal Application Load Balancers, regional internal proxy Network Load Balancers, and regional external proxy Network Load Balancers support IPv4 and IPv6 (dual-stack) backends.
 
 Ingress IPv4 traffic can now be proxied over an IPv4 or IPv6 connection to the IPv4 and IPv6 (dual-stack) backends.
 
@@ -685,37 +759,9 @@ You can now convert the load balancers from IPv4 based deployments to dual stack
 
 For details, see:
 
-- 
-
-[IPv6 overview](/load-balancing/docs/ipv6)
-
-- 
-
-[Convert Application Load Balancer to IPv6](/load-balancing/docs/https/convert-applb-dualstack)
-
-- 
-
-[Convert proxy Network Load Balancer to IPv6](/load-balancing/docs/tcp/convert-proxynetlb-dualstack)
+- [IPv6 overview](/load-balancing/docs/ipv6)
 
 This feature is available in **Preview**.
-
-
-
-## July 15, 2024
-
-
-Feature 
-
-
-Cloud Load Balancing introduces advanced cost, latency, and resiliency optimizations for your global external Application Load Balancers. These include the following capabilities:
-
-- You can use a *service load balancing policy* to customize the parameters that influence how traffic is distributed within the backends associated with a backend service (for example, load balancing algorithm and auto-capacity draining).
-
-- You can designate specific backends as *preferred backends*.
-
-For details, see [Advanced load balancing optimizations](/load-balancing/docs/service-lb-policy).
-
-This feature is in **General Availability**.
 
 
 
