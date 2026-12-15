@@ -1,7 +1,7 @@
 # Container-Optimized OS release notes
 
 Source: https://documentation.s3ns.fr/container-optimized-os/docs/release-notes
-Last updated: 2026-12-10
+Last updated: 2026-12-14
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/container-optimized-os/docs/tpc-differences) for more details.
 
@@ -198,13 +198,23 @@ Release notes |
 
 
 | 
-COS 138 DEV | 
+COS 139 DEV | 
 `cos-cloud` | 
 `cos-dev` | 
 `cos-arm64-dev` | 
 Google | 
 To Be Defined | 
 [dev](/container-optimized-os/docs/release-notes/dev) | 
+|
+
+| 
+COS 138 BETA | 
+`cos-cloud` | 
+`cos-beta` | 
+`cos-arm64-beta` | 
+Google | 
+To Be Defined | 
+[milestone 138](/container-optimized-os/docs/release-notes/m138) | 
 |
 
 | 

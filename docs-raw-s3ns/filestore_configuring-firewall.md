@@ -1,7 +1,7 @@
 # Configure firewall rules
 
 Source: https://documentation.s3ns.fr/filestore/docs/configuring-firewall
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/filestore/docs/tpc-differences) for more details.
 
@@ -194,26 +194,17 @@ Before you begin, verify the following:
 
 ### Windows
 
-- 
-
 Confirm that the client is allowed to communicate with the Filestore
-instance and that the local firewall is not blocking the required ports.
+instance and that the local firewall isn't blocking the required ports.
 To open all required NFS ports, run the following command in PowerShell:
 
 
 ```
 '111' , '2046' , '2049' , '2050' , '4045' | % { 
-C: \W indows \s ystem32 \n etsh.exe advfirewall firewall add rule name = "NFS Shares allow TCP/UDP port $( $_ ) " dir = IN action = ALLOW protocol = TCP,UDP localport = $( $_ ) 
+C :\ Windows \ system32 \ netsh . exe advfirewall firewall add rule name = "NFS Shares allow TCP port $( $_ ) " dir = IN action = ALLOW protocol = TCP localport =$( $_ ) 
+C :\ Windows \ system32 \ netsh . exe advfirewall firewall add rule name = "NFS Shares allow UDP port $( $_ ) " dir = IN action = ALLOW protocol = UDP localport =$( $_ ) 
 } 
 ```
-
-
-- 
-
-[Check current port settings](/filestore/docs/setting-nfs-ports#current-ports)
-to determine what ports the `statd` and `nlockmgr` daemons use on the
-client. Make note of them for later use.
-
 
 
 ### Linux

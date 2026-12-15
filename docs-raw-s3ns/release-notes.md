@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://documentation.s3ns.fr/release-notes
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -118,6 +118,31 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 14, 2026
+
+**Google Kubernetes Engine**
+
+Feature 
+
+
+The `reconcileConnections` field on the ServiceAttachment custom resource is
+generally available in Standard and Autopilot clusters that run GKE version
+1.36.0-gke.2459000 or later. Use this field to control whether updates to the
+Private Service Connect consumer allow and reject lists apply to existing
+connections as well as new ones. For more information, see [ServiceAttachment fields](https://documentation.s3ns.fr/kubernetes-engine/docs/how-to/internal-load-balancing-across-vpc-net#fields).
+
+
+**Virtual Private Cloud**
+
+Feature 
+
+
+**General Availability**: VPC Flow Logs adds the `encryption_details` field
+to report the encryption state of traffic flows. For more information, see
+[EncryptionDetails field format](/vpc/docs/about-flow-logs-records#encryption-details).
 
 
 

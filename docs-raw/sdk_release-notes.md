@@ -1,7 +1,7 @@
 # Google Cloud CLI - Release Notes
 
 Source: https://berlin.devsitetest.how/sdk/docs/release-notes
-Last updated: 2026-12-09
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/sdk/docs/tpc-differences) for more details.
 
@@ -140,6 +140,365 @@ Resources
 
 
 Copyright 2014-2026 Google Inc. All rights reserved.
+
+Subscribe to these release notes at [https://groups.google.com/forum/#!forum/google-cloud-sdk-announce](https://groups.google.com/forum/#!forum/google-cloud-sdk-announce).
+
+## 596.0.0 (2026-12-15)
+
+### Breaking Changes
+
+- **(Google Cloud CLI)** Deprecated Python 3.10. The minimum supported Python version is Python 3.11.
+
+- **(Google Cloud CLI)** Google Cloud CLI will drop support for 32-bit platforms by the end of
+January 2027. Migrate to a 64-bit platform to continue receiving updates.
+
+- **(Google Cloud CLI)** Google Cloud CLI will exclusively use its managed Python interpreter
+starting February 2027, regardless of `CLOUDSDK_PYTHON`,
+`CLOUDSDK_BQ_PYTHON`, and `CLOUDSDK_GSUTIL_PYTHON`. Unset these variables to
+test with the default managed interpreter now.
+
+- **(BigQuery)** Removed the deprecated `--s3_service_directory_service` flag from
+`bq mk --connection` and `bq update --connection` while keeping the
+recommended `--service_directory_service` flag.
+
+- **(BigQuery)** Changed `--udf_resource` and `--view_udf_resource` to read a local file only
+when the whole flag value is a file path, requiring the flag to be repeated
+for multiple local files while still accepting comma-separated Cloud Storage
+(`gs://`) URIs.
+
+- **(Cloud Data Catalog)** Removed `gcloud data-catalog entries star` and
+`gcloud data-catalog entries unstar` commands.
+
+- **(Cloud Data Catalog)** Removed `gcloud data-catalog entry-groups` command group. Use
+`gcloud dataplex entry-groups` instead.
+
+- **(Cloud Data Catalog)** Removed `gcloud data-catalog tag-templates` command group. Use
+`gcloud dataplex aspect-types` instead.
+
+- **(Cloud Data Catalog)** Removed `gcloud data-catalog tags` command group. Use
+`gcloud dataplex entries` instead.
+
+- **(Cloud Data Catalog)** Removed `gcloud data-catalog entries create`,
+`gcloud data-catalog entries update`, and
+`gcloud data-catalog entries delete` commands. Use `gcloud dataplex entries`
+instead.
+
+- **(Cloud Data Catalog)** Removed `gcloud data-catalog entries` command group, including
+`gcloud data-catalog entries describe`, `gcloud data-catalog entries list`,
+and `gcloud data-catalog entries lookup`. Use `gcloud dataplex entries`
+instead.
+
+- **(Cloud Data Catalog)** Removed `gcloud data-catalog search` command. Use
+`gcloud dataplex entries search` instead.
+
+- **(Cluster Director)** Updated `gcloud cluster-director clusters import` and
+`gcloud beta cluster-director clusters import` to validate fields inside
+`computeResources`, `networkResources`, `storageResources`, and other map
+entries. Import now rejects fields there that `create` and `update` don't
+support, such as `terminalStorageClass`, and
+`gcloud cluster-director clusters export` and
+`gcloud beta cluster-director clusters export` now omit them. To import or
+export these fields, use `gcloud alpha cluster-director clusters import` and
+`gcloud alpha cluster-director clusters export`.
+
+- **(Cluster Director)** Updated `gcloud beta cluster-director clusters export` and
+`gcloud cluster-director clusters export` to omit output-only fields inside
+map fields, such as `networkResources` and `storageResources`. Updated
+`gcloud beta cluster-director clusters import` and
+`gcloud cluster-director clusters import` to reject these fields. To import
+a file exported with an earlier version of the `gcloud` CLI, export the
+cluster again with this version first.
+
+### AI Platform
+
+- Added `--ignore-conflicts` flag to
+`gcloud ai semantic-governance-policies create` and
+`gcloud ai semantic-governance-policies update` to save a policy without
+checking it for conflicts with other policies on its agent.
+
+- Updated `gcloud ai semantic-governance-policies create` and
+`gcloud ai semantic-governance-policies update` to list the conflicting
+policies when the conflict check blocks a save.
+
+### Agent Identity
+
+- Promoted `gcloud agent-identity auth-providers resolve-authorization` to GA.
+
+### Assured Workloads
+
+- Added `--kaj-enrollment-type` flag to `gcloud assured workloads create` and
+`gcloud assured workloads update` to configure Key Access Transparency (KAT)
+enrollment for Assured Workloads V2.
+
+### Audit Manager
+
+- Added Regional Endpoints (REP) support for `gcloud audit-manager` commands.
+
+### BigLake
+
+- Added `--update-from-file` flag to
+`gcloud beta biglake iceberg views update` to support committing view
+updates from a JSON or YAML file.
+
+- Added `--update-representations` and `--remove-representations` flags to
+`gcloud beta biglake iceberg views update` to support adding, updating, and
+removing SQL view representations.
+
+### BigQuery
+
+- Updated `bqms` packaged component to use 0.2.46 of the BigQuery Migration
+Service CLI.
+
+- Fixed `bq update --connection` to populate `updateMask` when updating
+`crossCloudCacheOptions` in `--properties` for AWS and Azure connections.
+
+- Added validation of resource IDs and outgoing request URLs, rejecting `.` or
+`..` path segments, control characters, and reserved URL delimiters (such as
+`/`, `?`, `#`, `%`, backslashes, and `:` outside project IDs).
+
+- Added `--edition`, `--reservations`, and `--capacity_commitments` flags to
+`bq update` for upgrading the edition of reservations and capacity
+commitments in place.
+
+- Fixed an issue with reading cached config when `--nouse_gcloud_config` flag
+is used.
+
+- Added a warning when `bq` defaults to the `googleapis.com` universe domain
+because the universe domain cannot be determined. This occurs when the
+`gcloud` CLI configuration cannot be loaded or `--nouse_gcloud_config` is
+set, and neither `--universe_domain` nor `--api` is set. This will be an
+error in a future release. To resolve the warning, set `--universe_domain`
+(for example, `--universe_domain=googleapis.com`) on the command line or in
+the `.bigqueryrc` file.
+
+- Fixed example CEL expressions in `bq mk --reservation_assignment` and
+`bq update --reservation_assignment` help text to reference `job.labels`
+instead of `job.label`.
+
+- Added validation of `--location` flag so the flag values may only contain
+letters, digits and hyphens.
+
+- Improved handling for authentication flags when using the `gcloud` CLI
+delegation.
+
+- Updated the bundled `requests` (2.27.1 to 2.34.2), `urllib3` (1.26.9 to
+2.8.0) and `httplib2` (0.18.1 to 0.32.0) libraries. This removes the
+`RequestsDependencyWarning` printed on every command, and `httplib2` now
+uses the bundled `certifi` CA bundle by default, the same as `requests` and
+the Google Cloud CLI.
+
+- Added validation of the project and dataset IDs passed to `bq truncate`, and
+changed it to read table metadata from the project named in the identifier
+instead of the default project.
+
+- Fixed `bq ls` printing no output when `--format=csv` is set.
+
+- Added `--secret_manager_managed_params` flag to `bq mk --transfer_config`
+and `bq update --transfer_config` to specify parameters stored in Secret
+Manager.
+
+- Redacted credentials and all transfer configuration parameter values from
+the output of `--httplib2_debuglevel` and `--apilog`.
+
+- Added cleanup of the temporary files that hold the mTLS client certificate
+and key when `bq` exits or is terminated.
+
+- Redacted the values of credential flags from the output of `--debug_mode`.
+
+- Removed the `Authorization` header for requests that follow an HTTP redirect
+when `--nouse_google_auth` is used, the same as with the default
+`--use_google_auth`.
+
+- Added a check of the resumable upload URL that the server returns when
+`bq load` uploads a local file. The upload now fails before any file data is
+sent if that URL is not on the origin of the upload request and is not an
+HTTPS URL in the universe domain.
+
+- Removed the flag value from the error that `bq mk --connection` and
+`bq update --connection` print when `--properties`,
+`--connection_credential` or `--connector_configuration` is not valid JSON.
+
+- Added support for reading the JSON of `--connection_credential`,
+`--connector_configuration` and `--params` from a file in `bq mk` and
+`bq update`. When the value of one of these flags is the name of a file, the
+JSON is read from that file, which keeps credentials off the command line.
+
+- Changed the `version_info` prompt of `bq mk --transfer_config`,
+`bq update --transfer_config --update_credentials` and scheduled `bq query`
+to hide the value that is entered on a terminal.
+
+- Changed the files that `--apilog` creates so that only their owner can read
+and write them.
+
+### Cloud Backup DR
+
+- Added `backup-labels` property to `--backup-rule`, `--add-backup-rule`, and
+`--backup-rules-from-file` in `gcloud backup-dr backup-plans create` and
+`gcloud backup-dr backup-plans update`.
+
+### Cloud Bigtable
+
+- Added support for `--deletion-protection`, `--enable-automated-backup`,
+`--automated-backup-retention-period`, and `--automated-backup-locations`
+flags to `gcloud bigtable instances tables restore` to allow customizing
+properties on the restored table.
+
+- Rebuilt `cbt` (1.25.13).
+
+### Cloud Bigtable Emulator
+
+- Rebuilt Cloud Bigtable Emulator (`cbtemulator`) with updated dependencies
+and updated `Mutation.MergeToCell.input` validation to require
+`bytes_value`.
+
+### Cloud Build
+
+- Added `--worker-ranked-machine-series` flag to
+`gcloud builds worker-pools create` and `gcloud builds worker-pools update`
+to prioritize machine series when provisioning workers.
+
+- Added `--clear-worker-ranked-machine-series` flag to
+`gcloud builds worker-pools update` to clear the configured ranked machine
+series list.
+
+- Added support for non-default universes to `gcloud builds`.
+
+### Cloud Dataflow
+
+- Promoted `--cloud-build-worker-pool` flag of `gcloud dataflow flex-template
+build` to GA.
+
+### Cloud Filestore
+
+- Added `gcloud beta filestore volume-pools` and
+`gcloud beta filestore volume-pools volumes` command groups, which are used
+to create and manage Filestore volume pools and volumes.
+
+### Cloud Run
+
+- Fixed an issue where console links printed by `gcloud run jobs` and
+`gcloud run worker-pools` commands ignored the configured
+`core/universe_domain` property.
+
+### Cloud Spanner Emulator
+
+- Updated Cloud Spanner emulator to v1.5.61. For more information, see
+[https://github.com/GoogleCloudPlatform/cloud-spanner-emulator](https://github.com/GoogleCloudPlatform/cloud-spanner-emulator).
+
+### Cloud Storage
+
+- Fixed `gcloud storage cp` and `gcloud storage mv` with `--preserve-symlinks`
+so downloads traversing symlinks inside the destination directory are
+skipped and leaf destination symlinks are replaced rather than followed.
+
+- Fixed `gcloud storage rsync` handling of existing object and file names that
+contain line breaks or `#`.
+
+- Fixed local destination path normalization and directory containment checks
+in `gcloud storage rsync`, `gcloud storage cp`, and `gcloud storage mv` when
+downloading cloud objects.
+
+- Fixed writing through pre-existing destination symlinks instead of rejecting
+them.
+
+- Fixed an issue where resuming an interrupted `gcloud storage` upload with a
+different `--storage-class` reused the previous upload session or completed
+temporary components instead of starting a new upload with the requested
+storage class.
+
+- Fixed `gcloud storage rsync` failing with `Invalid argument` on Windows
+when `storage/convert_incompatible_windows_path_characters` is disabled.
+
+- Updated gsutil component to 5.39.
+
+### Cluster Director
+
+- Added a warning to `gcloud cluster-director clusters create` and
+`gcloud cluster-director clusters update` when cluster nodes would use a
+service account with over-privileged project roles, such as the Compute
+Engine default service account with `roles/editor`.
+
+- Added a warning to `gcloud beta cluster-director clusters create` and
+`gcloud beta cluster-director clusters update` when cluster nodes would use
+a service account with over-privileged project roles, such as the Compute
+Engine default service account with `roles/editor`.
+
+### Compute Engine
+
+- Fixed an issue where `gcloud compute disks snapshot` ignored
+`--guest-flush` for regional disks in beta and GA.
+
+- Fixed an issue where `gcloud compute target-https-proxies create` and
+`gcloud compute target-https-proxies update` with
+`--certificate-manager-certificates` ignored `core/universe_domain` when
+`api_endpoint_overrides/certificatemanager` was unset.
+
+- Promoted `--connection-preference` flag of
+`gcloud compute network-attachments update` to beta and GA to support
+changing the connection preference of a network attachment from
+`ACCEPT_AUTOMATIC` to `ACCEPT_MANUAL`.
+
+### Device Run
+
+- Promoted `gcloud device-run sessions submit xctest` to beta.
+
+- Increased the maximum `--xctest-timeout` for `gcloud device-run sessions
+submit xctest` from `1h` to `3h`.
+
+- Added `--performance-metrics` and `--performance-metrics-target-package`
+flags to `gcloud beta device-run sessions submit instrumentation` to collect
+application performance metrics during test execution.
+
+### Kubernetes Engine
+
+- Added `--target-node-version` flag to
+`gcloud beta container clusters create` and
+`gcloud beta container clusters create-auto`, and `--target-node-version`
+and `--clear-target-node-version` flags to
+`gcloud beta container clusters update`, to set or clear the declarative
+target node version of a cluster.
+
+### Model Armor
+
+- Added `--data-residency-compliant` and `--no-data-residency-compliant` flags
+to `gcloud model-armor floorsettings update` to configure data residency
+compliance on Model Armor floor settings.
+
+### Network Management
+
+- Added `--destination-cloud-run-revision` flag to
+`gcloud network-management connectivity-tests create` and `update`, and
+`--clear-destination-cloud-run-revision` flag to `update`, to support
+Cloud Run worker pool revisions as destination endpoints.
+
+### Orchestration Pipelines
+
+- Added `--params` flag to `gcloud beta orchestration-pipelines trigger` command to pass dynamic parameters to the pipeline for the triggered run.
+
+- Added runner and Cloud Composer Airflow version compatibility checks to `gcloud beta orchestration-pipelines validate` and `gcloud beta orchestration-pipelines deploy`.
+
+### Transfer
+
+- Updated `gcloud transfer agents install` so that an agent installed with
+`--mount-directories` limits transfer jobs to the mounted paths. The command
+now mounts the directories, the logs directory (default `/tmp`), and the
+credentials file (read-only) below `/transfer_root` in the agent container,
+and always passes `--enable-mount-directory` to the agent. The mounted logs
+directory remains read-write and the credentials file remains readable to
+transfer jobs. Paths in transfer jobs do not change. To apply this change to
+an existing agent, install the agent again.
+
+- Updated `gcloud transfer agents install` to report an error when
+`--mount-directories` is specified and a path to mount is empty, contains a
+colon (`:`), resolves to the root of the filesystem, or cannot have its
+symbolic links resolved, or when a symbolic link affects mounting the
+credentials file read-only inside a writable mount. Relative paths in
+`--mount-directories` are now resolved against the current working
+directory.
+
+- Fixed an issue in `gcloud transfer agents install` where agent logs were not
+written to the directory specified by `--logs-directory` when
+`--mount-directories` was also specified.
 
 Subscribe to these release notes at [https://groups.google.com/forum/#!forum/google-cloud-sdk-announce](https://groups.google.com/forum/#!forum/google-cloud-sdk-announce).
 

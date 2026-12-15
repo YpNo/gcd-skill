@@ -1,7 +1,7 @@
 # Container runtime contract
 
 Source: https://berlin.devsitetest.how/run/docs/reference/container-contract
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -444,8 +444,8 @@ down an instance.
 
 If one or more Cloud Run containers exceed the
 [total container memory limit](/run/docs/configuring/services/memory-limits),
-the instance is terminated. All requests that are still processing on the instance
-end with an `HTTP 500` error.
+the instance is terminated. All requests that are still processing on the
+instance end with an `HTTP 500` or `HTTP 503` error.
 
 ### For jobs
 
@@ -514,8 +514,7 @@ When a task exceeds its configured timeout or if the task is canceled, it receiv
 
 A Cloud Run container instance that exceeds the
 [allowed memory limit](/run/docs/configuring/jobs/memory-limits)
-is terminated. All requests that are still processing on the container instance
-end with an `HTTP 500` error.
+is terminated.
 
 If a task exceeds the [task timeout](/run/docs/configuring/task-timeout),
 Cloud Run sends a `SIGTERM` signal indicating the start of a
@@ -680,10 +679,16 @@ Cloud Run jobs always use the second generation execution environment.
 Within the second generation execution environment,
 `/sys/class/dmi/id/product_name` is set to `Google Compute Engine`.
 
-The second generation execution environment runs your service code in a separate
-process namespace, so it starts as the container init process which has special
-process semantics. In the first generation execution environment, your service
-code does not run as the container init process.
+Both execution environments start your container entrypoint as `PID 1`, but
+they handle `PID 1` process semantics differently:
+
+- In the second generation execution environment, `PID 1` follows Linux
+init-process semantics, such as ignoring unhandled `SIGTERM` signals and
+reaping zombie processes.
+
+- In the first generation execution environment, `PID 1` doesn't have Linux
+init-process signal protection, so an unhandled `SIGTERM` signal immediately
+terminates the container.
 
 ### File descriptor limits
 
