@@ -447,7 +447,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-secretmanager" % "2.104.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-secretmanager" % "2.105.0" 
 ```
 
 

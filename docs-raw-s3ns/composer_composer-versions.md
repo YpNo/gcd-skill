@@ -1,7 +1,7 @@
 # Managed Service for Apache Airflow version list
 
 Source: https://documentation.s3ns.fr/composer/docs/composer-versions
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/composer/docs/tpc-differences) for more details.
 
@@ -324,12 +324,39 @@ Notes |
 
 
 | 
+composer-3-airflow-3.3.1-build.14 | 
+3.12.16 | 
+[See packages](/composer/docs/versions-packages#composer-3-airflow-3-3-1-build-14) | 
+December 09, 2026 | 
+December 09, 2027 | 
+Latest build | 
+|
+
+| 
+composer-3-airflow-3.2.2-build.18 | 
+3.12.16 | 
+[See packages](/composer/docs/versions-packages#composer-3-airflow-3-2-2-build-18) | 
+December 09, 2026 | 
+December 09, 2027 | 
+Latest build | 
+|
+
+| 
+composer-3-airflow-2.11.1-build.31 | 
+3.12.16 | 
+[See packages](/composer/docs/versions-packages#composer-3-airflow-2-11-1-build-31) | 
+December 09, 2026 | 
+December 09, 2027 | 
+Latest build, Default build | 
+|
+
+| 
 composer-3-airflow-3.3.1-build.12 | 
 3.12.16 | 
 [See packages](/composer/docs/versions-packages#composer-3-airflow-3-3-1-build-12) | 
 December 02, 2026 | 
 December 02, 2027 | 
-Latest build | 
+| 
 |
 
 | 
@@ -338,7 +365,7 @@ composer-3-airflow-3.2.2-build.16 |
 [See packages](/composer/docs/versions-packages#composer-3-airflow-3-2-2-build-16) | 
 December 02, 2026 | 
 December 02, 2027 | 
-Latest build | 
+| 
 |
 
 | 
@@ -347,7 +374,7 @@ composer-3-airflow-2.11.1-build.29 |
 [See packages](/composer/docs/versions-packages#composer-3-airflow-2-11-1-build-29) | 
 December 02, 2026 | 
 December 02, 2027 | 
-Latest build, Default build | 
+| 
 |
 
 | 
@@ -114615,12 +114642,23 @@ Notes |
 
 
 | 
+composer-2.20.0-airflow-2.11.1 | 
+3.12.16 | 
+[See packages](/composer/docs/versions-packages#composer-2-20-0-airflow-2-11-1) | 
+December 09, 2026 | 
+December 09, 2027 | 
+No plans | 
+Latest version, Default version | 
+|
+
+| 
 composer-2.19.0-airflow-2.11.1 | 
 3.12.16 | 
 [See packages](/composer/docs/versions-packages#composer-2-19-0-airflow-2-11-1) | 
 December 02, 2026 | 
 December 02, 2027 | 
-Latest version, Default version | 
+No plans | 
+| 
 |
 
 | 
@@ -114629,6 +114667,7 @@ composer-2.18.2-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-18-2-airflow-2-11-1) | 
 November 20, 2026 | 
 November 20, 2027 | 
+No plans | 
 Extended upgrade timeline version | 
 |
 
@@ -114638,6 +114677,7 @@ composer-2.18.1-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-18-1-airflow-2-11-1) | 
 November 16, 2026 | 
 November 16, 2027 | 
+No plans | 
 | 
 |
 
@@ -114647,6 +114687,7 @@ composer-2.18.0-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-18-0-airflow-2-11-1) | 
 November 10, 2026 | 
 November 10, 2027 | 
+No plans | 
 | 
 |
 
@@ -114656,6 +114697,7 @@ composer-2.17.17-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-17-airflow-2-11-1) | 
 November 06, 2026 | 
 November 06, 2027 | 
+No plans | 
 | 
 |
 
@@ -114665,6 +114707,7 @@ composer-2.17.16-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-16-airflow-2-11-1) | 
 October 20, 2026 | 
 October 20, 2027 | 
+No plans | 
 | 
 |
 
@@ -114674,6 +114717,7 @@ composer-2.17.15-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-15-airflow-2-11-1) | 
 October 13, 2026 | 
 October 13, 2027 | 
+No plans | 
 | 
 |
 
@@ -114683,6 +114727,7 @@ composer-2.17.14-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-14-airflow-2-11-1) | 
 September 25, 2026 | 
 September 25, 2027 | 
+No plans | 
 Extended upgrade timeline version | 
 |
 
@@ -114692,6 +114737,7 @@ composer-2.17.13-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-13-airflow-2-11-1) | 
 September 02, 2026 | 
 September 02, 2027 | 
+No plans | 
 | 
 |
 
@@ -114701,6 +114747,7 @@ composer-2.17.13-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-13-airflow-2-10-5) | 
 September 02, 2026 | 
 September 02, 2027 | 
+No plans | 
 | 
 |
 
@@ -114710,6 +114757,7 @@ composer-2.17.12-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-12-airflow-2-11-1) | 
 August 26, 2026 | 
 August 26, 2027 | 
+No plans | 
 | 
 |
 
@@ -114719,6 +114767,7 @@ composer-2.17.12-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-12-airflow-2-10-5) | 
 August 26, 2026 | 
 August 26, 2027 | 
+No plans | 
 | 
 |
 
@@ -114728,6 +114777,7 @@ composer-2.17.11-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-11-airflow-2-11-1) | 
 August 20, 2026 | 
 August 20, 2027 | 
+No plans | 
 Extended upgrade timeline version | 
 |
 
@@ -114737,6 +114787,7 @@ composer-2.17.11-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-11-airflow-2-10-5) | 
 August 20, 2026 | 
 August 20, 2027 | 
+No plans | 
 Extended upgrade timeline version | 
 |
 
@@ -114746,6 +114797,7 @@ composer-2.17.10-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-10-airflow-2-11-1) | 
 August 10, 2026 | 
 August 10, 2027 | 
+No plans | 
 | 
 |
 
@@ -114755,6 +114807,7 @@ composer-2.17.10-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-10-airflow-2-10-5) | 
 August 10, 2026 | 
 August 10, 2027 | 
+No plans | 
 | 
 |
 
@@ -114764,6 +114817,7 @@ composer-2.17.9-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-9-airflow-2-11-1) | 
 August 05, 2026 | 
 August 05, 2027 | 
+No plans | 
 Extended upgrade timeline version | 
 |
 
@@ -114773,6 +114827,7 @@ composer-2.17.9-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-9-airflow-2-10-5) | 
 August 05, 2026 | 
 August 05, 2027 | 
+No plans | 
 Extended upgrade timeline version | 
 |
 
@@ -114782,6 +114837,7 @@ composer-2.17.8-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-8-airflow-2-11-1) | 
 July 29, 2026 | 
 July 29, 2027 | 
+No plans | 
 | 
 |
 
@@ -114791,6 +114847,7 @@ composer-2.17.8-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-8-airflow-2-10-5) | 
 July 29, 2026 | 
 July 29, 2027 | 
+No plans | 
 | 
 |
 
@@ -114800,6 +114857,7 @@ composer-2.17.7-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-7-airflow-2-11-1) | 
 July 16, 2026 | 
 July 16, 2027 | 
+No plans | 
 | 
 |
 
@@ -114809,6 +114867,7 @@ composer-2.17.7-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-7-airflow-2-10-5) | 
 July 16, 2026 | 
 July 16, 2027 | 
+No plans | 
 | 
 |
 
@@ -114818,6 +114877,7 @@ composer-2.17.6-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-6-airflow-2-11-1) | 
 July 07, 2026 | 
 July 07, 2027 | 
+No plans | 
 | 
 |
 
@@ -114827,6 +114887,7 @@ composer-2.17.6-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-6-airflow-2-10-5) | 
 July 07, 2026 | 
 July 07, 2027 | 
+No plans | 
 | 
 |
 
@@ -114836,6 +114897,7 @@ composer-2.17.5-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-5-airflow-2-11-1) | 
 June 29, 2026 | 
 June 29, 2027 | 
+No plans | 
 | 
 |
 
@@ -114845,6 +114907,7 @@ composer-2.17.5-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-5-airflow-2-10-5) | 
 June 29, 2026 | 
 June 29, 2027 | 
+No plans | 
 | 
 |
 
@@ -114854,6 +114917,7 @@ composer-2.17.4-airflow-2.11.1 |
 [See packages](/composer/docs/versions-packages#composer-2-17-4-airflow-2-11-1) | 
 June 26, 2026 | 
 June 26, 2027 | 
+No plans | 
 | 
 |
 
@@ -114863,6 +114927,7 @@ composer-2.17.4-airflow-2.10.5 |
 [See packages](/composer/docs/versions-packages#composer-2-17-4-airflow-2-10-5) | 
 June 26, 2026 | 
 June 26, 2027 | 
+No plans | 
 | 
 |
 

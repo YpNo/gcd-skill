@@ -449,7 +449,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-storage" % "2.80.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-storage" % "2.81.0" 
 ```
 
 

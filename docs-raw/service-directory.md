@@ -1,7 +1,7 @@
 # Service Directory documentation
 
 Source: https://berlin.devsitetest.how/service-directory/docs
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/service-directory/docs/tpc-differences) for more details.
 

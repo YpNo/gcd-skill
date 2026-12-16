@@ -444,7 +444,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-spanner" % "6.129.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-spanner" % "6.130.0" 
 ```
 
 

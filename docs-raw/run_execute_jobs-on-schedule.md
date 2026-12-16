@@ -1,7 +1,7 @@
 # Execute jobs on a schedule
 
 Source: https://berlin.devsitetest.how/run/docs/execute/jobs-on-schedule
-Last updated: 2026-12-14
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -229,7 +229,7 @@ Create a `Dockerfile` file and paste the following lines into it:
 
 
 ```
-FROM gcr . io / google . com / cloudsdktool / google - cloud - cli : 536.0.1 
+FROM gcr . io / google . com / cloudsdktool / google - cloud - cli : stable 
 
 RUN apt - get update - y && \
 apt - get install - y python3 - dev python3 - pip python3 - venv && \
@@ -295,9 +295,9 @@ it:
 
 
 ```
-Flask == 3.0.3 
-gunicorn == 23.0.0 
-Werkzeug == 3.0.3 
+Flask ~= 3.1.0 
+gunicorn ~= 27.0.0 
+Werkzeug ~= 3.1.0 
 ```
 
 

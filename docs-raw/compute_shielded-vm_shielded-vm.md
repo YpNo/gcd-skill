@@ -1,7 +1,7 @@
 # Shielded VM overview
 
 Source: https://berlin.devsitetest.how/compute/shielded-vm/docs/shielded-vm
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/compute/shielded-vm/docs/tpc-differences) for more details.
 
@@ -882,9 +882,17 @@ to set a constraint.
 
 ## Limitations
 
-Shielded VM isn't supported on
+- Shielded VM isn't supported on
 [bare-metal instances](/compute/docs/machine-resource#bare-metal-types) with
 the exception of A4X and C4A bare metal instances.
+
+- The [App Engine flexible environment](/appengine/docs/flexible) doesn't create
+Shielded VM instances. If the
+`constraints/compute.requireShieldedVm` organization policy constraint is
+enforced on a project, flexible environment deployments fail. To deploy an app
+in the flexible environment, you must
+[override the organization policy](/organization-policy/create-organization-policies#override_BOOLEAN_CONSTRAINT)
+to disable `constraints/compute.requireShieldedVm` for that project.
 
 ## What's next
 

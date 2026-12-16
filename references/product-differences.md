@@ -52,13 +52,13 @@ All products share these platform-wide constraints:
 | Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-10 | `4208565439` |
 | Pub/Sub | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-10 | `d649238759` |
 | Resource Manager | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-12-10 | `4ae45cb244` |
-| Secret Manager | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-12-03 | `40aa632c10` |
-| Service Usage | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-03 | `c466abb91d` |
-| Spanner | — | `spanner_tpc-differences.md` | 2026-12-03 | `ce5a61820a` |
-| Storage Transfer Service | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-03 | `80ee70db02` |
+| Secret Manager | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-12-10 | `40aa632c10` |
+| Service Usage | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-10 | `c466abb91d` |
+| Spanner | — | `spanner_tpc-differences.md` | 2026-12-10 | `ce5a61820a` |
+| Storage Transfer Service | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-10 | `80ee70db02` |
 | Terraform | — | `terraform_tpc-differences.md` | 2026-12-10 | `bcb0fd2998` |
 | VPC | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-12 | `fba846568b` |
-| VPC Service Controls | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-12-08 | `0b791747d7` |
+| VPC Service Controls | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-12-10 | `0b791747d7` |
 
 </details>
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:END -->
