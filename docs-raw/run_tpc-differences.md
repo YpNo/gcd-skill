@@ -1,7 +1,7 @@
 # Cloud Run in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/run/docs/tpc-differences
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 - 
 
@@ -169,11 +169,6 @@ addresses, then you do not need to configure Cloud NAT.
 
 
 - 
-Deployments from source code are unavailable; you must deploy services or
-jobs from a [container image](/run/docs/resource-model).
-
-
-- 
 Multi-region functionality is unavailable because
 Google Cloud Dedicated has only a single region.
 
@@ -253,6 +248,18 @@ Multi-region features are unavailable.
 |
 
 
+### Cost management
+
+
+
+| 
+**Commitments**
+| 
+Committed Use Discounts (CUD) pricing options are available.
+| 
+|
+
+
 ### Integrations
 
 
@@ -261,7 +268,7 @@ Multi-region features are unavailable.
 **Cloud Build**
 | 
 The integration with Cloud Build to deploy from source code is
-unavailable.
+available.
 | 
 |
 
@@ -271,7 +278,7 @@ unavailable.
 The integration with Cloud Scheduler is unavailable. If you need to
 execute jobs on a schedule, [
 create a job scheduler Cloud Run service that uses cron file
-to schedule jobs](/run/docs/execute/jobs-on-schedule) .
+to schedule jobs](/run/docs/execute/jobs-on-schedule).
 | 
 |
 
@@ -280,6 +287,13 @@ to schedule jobs](/run/docs/execute/jobs-on-schedule) .
 | 
 The integration with Eventarc is unavailable. You cannot use
 Eventarc to trigger Cloud Run services from events.
+| 
+|
+
+| 
+**Pub/Sub triggers**
+| 
+Available. You can configure direct Pub/Sub triggers for your services. Eventarc-based triggers are unavailable.
 | 
 |
 
@@ -347,7 +361,7 @@ and Google APIs, you don't need to configure Cloud NAT.
 | 
 **Deploying from source**
 | 
-Deploying from source code is unavailable. You must build a container
+Deploying from source code is available. You must build a container
 image, push it to Artifact Registry, and deploy the image to
 Cloud Run.
 | 
@@ -356,7 +370,7 @@ Cloud Run.
 | 
 **Cloud Run functions**
 | 
-Cloud Run functions are unavailable.
+Cloud Run functions are available.
 | 
 |
 

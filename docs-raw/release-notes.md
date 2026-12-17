@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://berlin.devsitetest.how/release-notes
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -118,6 +118,34 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 16, 2026
+
+**Google Kubernetes Engine**
+
+Change 
+
+
+This is an update to the release note about GKE 1.36 availability in the Stable
+channel published on November 30, 2026.
+
+GKE version 1.36 (1.36.5-gke.2262002 and 1.36.5-gke.2370002) is now available in
+the Stable channel. To see the versions that are available, run the `gcloud
+container get-server-config` command. For more information, see [Check available and default versions](/kubernetes-engine/versioning#available_versions).
+
+
+
+Change 
+
+
+This is an update to the release note about GKE 1.36 availability in the Stable
+channel published on November 30, 2026.
+
+GKE version 1.36 (1.36.5-gke.2262002 and 1.36.5-gke.2370002) is now available in
+the Stable channel. To see the versions that are available, run the `gcloud
+container get-server-config` command. For more information, see [Check available and default versions](/kubernetes-engine/versioning#available_versions).
 
 
 
@@ -3436,6 +3464,10 @@ For more information, see the following documentation:
 - [Forwarding rules overview](/load-balancing/docs/forwarding-rule-concepts)
 
 - [IPv6 for Application Load Balancers and proxy Network Load Balancers](/load-balancing/docs/ipv6)
+
+- [Convert Application Load Balancer to IPv6](/load-balancing/docs/https/convert-applb-dualstack)
+
+- [Convert Proxy Network Load Balancer to IPv6](/load-balancing/docs/tcp/convert-proxynetlb-dualstack)
 
 - [Proxy-only subnets for Envoy-based load balancers](/load-balancing/docs/proxy-only-subnets#proxy_only_subnet_create)
 

@@ -1,7 +1,7 @@
 # Configure firewall rules
 
 Source: https://documentation.s3ns.fr/filestore/docs/configuring-firewall
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/filestore/docs/tpc-differences) for more details.
 
@@ -138,8 +138,10 @@ Guides
 
 
 
-This page explains when you must configure firewall rules to enable NFS file
-locking.
+To support NFS file locking between Filestore instances and clients,
+you might need to configure Virtual Private Cloud (VPC) firewall rules. You must
+set up these ingress and egress rules when your network restricts the required
+traffic.
 
 ## Conditions that require firewall ingress rule configuration
 

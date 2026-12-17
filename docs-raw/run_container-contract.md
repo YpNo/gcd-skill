@@ -1,7 +1,7 @@
 # Container runtime contract
 
 Source: https://berlin.devsitetest.how/run/docs/container-contract
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -161,6 +161,12 @@ Cloud Run also accepts Zstd compressed container images.
 If deploying a [multi-architecture image](https://www.docker.com/blog/multi-arch-build-and-images-the-simple-way/),
 the [manifest list](https://docs.docker.com/registry/spec/manifest-v2-2/#manifest-list)
 must include `linux/amd64`.
+
+For functions deployed with Cloud Run, you can use one of the
+[Cloud Run runtime base images](/run/docs/configuring/services/runtime-base-images)
+that are published by Google Cloud's buildpacks to receive automatic security and
+maintenance updates. See the
+[Runtime support schedule](/run/docs/runtime-support) the supported runtimes.
 
 ## Container requirements
 

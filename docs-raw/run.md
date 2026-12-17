@@ -1,7 +1,7 @@
 # Cloud Run documentation
 
 Source: https://berlin.devsitetest.how/run/docs
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -118,6 +118,18 @@ Cloud Run
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+Application hosting 
 
 
 
@@ -414,6 +426,28 @@ Deploy container images
 
 
 
+
+
+
+
+
+
+
+
+- 
+
+
+
+
+
+
+[
+
+
+Deploy a function
+
+
+](/run/docs/deploy-functions)
 
 
 

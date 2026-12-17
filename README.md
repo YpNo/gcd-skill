@@ -165,7 +165,7 @@ Every item in the sovereign cloud docs "Technology Areas" menu is covered:
 Each available service has its `tpc-differences` page plus region-specific sub-pages scraped and synchronized into `references/product-differences.md`:
 
 <!-- AUTO-SYNC:COVERAGE-TABLE:START -->
-Total scraped pages: **493** in `docs-raw/` (Berlin GCD) and **492** in `docs-raw-s3ns/` (S3NS Cloud de Confiance).
+Total scraped pages: **494** in `docs-raw/` (Berlin GCD) and **493** in `docs-raw-s3ns/` (S3NS Cloud de Confiance).
 
 | Product | Berlin Pages | S3NS Pages | S3NS SecNumCloud 3.2 | Includes |
 |---|---:|---:|---|---|
@@ -190,7 +190,7 @@ Total scraped pages: **493** in `docs-raw/` (Berlin GCD) and **492** in `docs-ra
 | Cloud NGFW | 3 | 3 | Qualifié SecNumCloud 3.2 | Landing, differences, firewall rules, hierarchical & network policies |
 | Cloud Quotas | 29 | 29 | Qualification en cours | Landing, differences, quota viewing, adjustment requests, REST API |
 | Cloud Router | 2 | 2 | Qualifié SecNumCloud 3.2 | Landing, differences, regional dynamic BGP routing |
-| Cloud Run | 14 | 14 | Qualification en cours | Landing, differences, container services & jobs, Direct VPC egress |
+| Cloud Run | 15 | 15 | Qualification en cours | Landing, differences, container services & jobs, Direct VPC egress |
 | Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | Landing, differences, MySQL & PostgreSQL Enterprise Plus, C3 series |
 | Cloud Storage | 10 | 10 | Qualifié SecNumCloud 3.2 | Landing, differences, single-region buckets, uploads, FUSE, HMAC |
 | Cloud VPN | 2 | 2 | Qualifié SecNumCloud 3.2 | Landing, differences, HA VPN topologies and tunnels |

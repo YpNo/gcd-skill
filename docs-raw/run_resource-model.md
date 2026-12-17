@@ -1,7 +1,7 @@
 # Deployment options and resource model
 
 Source: https://berlin.devsitetest.how/run/docs/resource-model
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -194,9 +194,8 @@ Supported |
 
 You can deploy any container image that adheres to Cloud Run's
 [container runtime contract](/run/docs/container-contract) to a
-Cloud Run
-[service](/run/docs/resource-model#services) or
-[job](/run/docs/resource-model#jobs)
+Cloud Run [service](#services) or
+[job](#jobs)
 
 ## Cloud Run resources
 

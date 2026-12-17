@@ -1,7 +1,7 @@
 # What is Cloud Run
 
 Source: https://documentation.s3ns.fr/run/docs/overview/what-is-cloud-run
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -141,6 +141,16 @@ Guides
 
 Cloud Run is a fully managed application platform for running your code,
 function, or container on top of Google's highly scalable infrastructure.
+
+You can deploy code written in any programming language on
+Cloud Run if you can build a container image from it. In fact,
+building container images is optional. If you're using Go, Node.js, Python,
+Java, .NET, Ruby, or a supported framework you can use the
+[source-based deployment](/run/docs/deploying-source-code) option that builds
+the container for you, using the best practices for the language you're using.
+
+Google has built Cloud Run to work well together with other services
+on Cloud de Confiance by S3NS, so you can build full-featured applications.
 
 In short, Cloud Run lets developers spend their time writing their
 code, and very little time operating, configuring, and scaling their
@@ -298,6 +308,10 @@ Websites and web applications
 Build your web app using your favorite stack, access your SQL database, and render dynamic HTML pages. 
 APIs and microservices 
 You can build a REST API, a GraphQL API, or private microservices communicating over HTTP or gRPC. 
+Asynchronous workloads 
+[Cloud Run functions](/run/docs/resource-model#functions) can respond to asynchronous events, such as a message on a Pub/Sub topic, a change in a Cloud Storage bucket, or a Firebase event. 
+Streaming data processing 
+Cloud Run services can receive messages from [Pub/Sub push subscriptions](/run/docs/triggering/pubsub-push). 
 
 
 ## Cloud Run jobs
@@ -331,6 +345,33 @@ Perform highly parallelized processing of all files in a Cloud Storage bucket.
 Scheduled job 
 Create and send invoices at regular intervals, or save the results of a database query as XML and upload the file every few hours. 
 
+
+## Code is running in a container image
+
+While being familiar with containers is not necessary to deploy your code to a
+Cloud Run, your code always ends up running in sandboxed
+container instances.
+
+In case you're not familiar with containers, here's a short conceptual introduction.
+
+
+
+As the diagram shows, you use source code, assets, and library dependencies to
+build a container image. This image is a package containing everything your
+service needs to run, including build artifacts, assets, system packages, and
+optionally a runtime. Containerized applications are inherently portable and run
+anywhere a container can run. Build artifacts include compiled binaries or
+script files, and runtimes include the Node.js JavaScript runtime or a Java
+virtual machine.
+
+Advanced practitioners value the fact that Cloud Run doesn't
+impose extra burdens on running code, and you can run any binary on
+Cloud Run.
+
+If you want more convenience or want to delegate containerizing their
+application to Google, Cloud Run integrates with the open source
+Google Cloud's buildpacks to offer a
+[source-based deployment](/run/docs/deploying-source-code).
 
 ## What's next
 

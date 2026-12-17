@@ -10,7 +10,7 @@ All products share these platform-wide constraints:
 - **No Cloud Shell:** Install `gcloud` and CLI tools locally or on a sovereign cloud VM.
 
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:START -->
-> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-15`.
+> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-17`.
 
 <details>
 <summary>Tracked <code>tpc-differences</code> inventory (42 guides)</summary>
@@ -36,7 +36,7 @@ All products share these platform-wide constraints:
 | Cloud NGFW | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-10 | `b038ad3e50` |
 | Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-15 | `8ab8f5aa35` |
 | Cloud Router | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-10 | `539f8b73c2` |
-| Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-12-14 | `a9f3e4b762` |
+| Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-12-17 | `aa8d6d98fb` |
 | Cloud SQL | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-15 | `04e0837d24` |
 | Cloud Storage | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-14 | `f5a3d260b4` |
 | Cloud VPN | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-10 | `09d1827aa5` |
@@ -44,9 +44,9 @@ All products share these platform-wide constraints:
 | Container-Optimized OS | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-10 | `e4ae3ed663` |
 | Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-10 | `63ca06de02` |
 | Gemini platform | — | `gemini_platform_tpc-differences.md` | 2026-12-11 | `82272ec58b` |
-| Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-10 | `d79a61c00c` |
-| IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-14 | `b8139f9fcd` |
-| Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-10 | `8b00656c51` |
+| Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-16 | `2829d0a06a` |
+| IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-16 | `b8139f9fcd` |
+| Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-16 | `8b00656c51` |
 | Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-15 | `4fd95170bf` |
 | Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-10 | `2dbc42433d` |
 | Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-10 | `4208565439` |
@@ -415,6 +415,37 @@ All products share these platform-wide constraints:
   - Identity-Aware Proxy (IAP) and Binary Authorization
   - SLO Monitoring, Error Reporting, and Cloud Trace
 
+<!-- AUTO-SYNC:UPSTREAM-DIFFS:run:START -->
+**Latest upstream documentation updates (`2026-12-17`):**
+- You must create a VPC network and specify the VPC network that you want to send traffic to. If you need to send traffic to the public internet, you must also configure Cloud NAT. If your service sends traffic to private addresses, then you do not need to configure Cloud NAT.
+- Multi-region functionality is unavailable because Cloud de Confiance has only a single region.
+- Only deterministic URLs are available for services.
+- GPU configurations aren't available.
+- Deploying Cloud Run functions, Cloud Run worker pools, and Cloud Run instances are not available.
+- The Cloud Run domain mappings feature is unavailable.
+- **Hardware and OS — Execution environment:** Only the [second generation execution environment](https://documentation.s3ns.fr/run/docs/about-execution-environments) is available. The second generation environment provides full Linux compatibility and improved CPU performance.
+- **Hardware and OS — GPUs:** Attaching GPUs to your Cloud Run services or jobs is unavailable.
+- **Availability and disaster recovery — Regions:** Cloud de Confiance has only a [single region](https://documentation.s3ns.fr/docs/get-started-tpc/regions-and-zones). Multi-region features are unavailable.
+- **Cost management — Commitments:** Committed Use Discounts (CUD) pricing options are available.
+- **Integrations — Cloud Build:** The integration with Cloud Build to deploy from source code is available.
+- **Integrations — Cloud Scheduler:** The integration with Cloud Scheduler is unavailable. If you need to execute jobs on a schedule, [ create a job scheduler Cloud Run service that uses cron file to schedule jobs](https://documentation.s3ns.fr/run/docs/execute/jobs-on-schedule).
+- **Integrations — Eventarc:** The integration with Eventarc is unavailable. You cannot use Eventarc to trigger Cloud Run services from events.
+- **Integrations — Pub/Sub triggers:** Available. You can configure direct Pub/Sub triggers for your services. Eventarc-based triggers are unavailable.
+- **Integrations — Identity-Aware Proxy (IAP):** Using IAP to secure your applications is unavailable.
+- **Security and access control — Binary Authorization:** Binary Authorization is unavailable.
+- **Security and access control — Identity-Aware Proxy (IAP):** IAP is unavailable.
+- **Network — Domain mapping:** The Cloud Run domain mappings feature is unavailable.
+- **Network — VPC networking:** Direct VPC egress is available and required. Serverless VPC Access connectors are unavailable.
+- **Network — Accessing the internet:** To send requests to the public internet, you must configure Direct VPC egress and [Cloud NAT](https://documentation.s3ns.fr/run/docs/configuring/static-outbound-ip). If your Cloud Run resource only needs to access private addresses and Google APIs, you don't need to configure Cloud NAT.
+- **Workflows and tools — Deploying from source:** Deploying from source code is available. You must build a container image, push it to Artifact Registry, and deploy the image to Cloud Run.
+- **Workflows and tools — Cloud Run functions:** Cloud Run functions are available.
+- **Workflows and tools — Cloud Run worker pools:** Cloud Run worker pools are unavailable.
+- **Workflows and tools — Cloud Run instances:** Cloud Run instances are unavailable.
+- **Insights and observability — Other observability features:** The following features are unavailable: - SLO Monitoring - Error Reporting - Cloud Trace
+- **Other differences — Service URLs:** Only [ deterministic URLs](https://documentation.s3ns.fr/run/docs/triggering/https-request#deterministic) are supported. This limits the service name to a maximum of 50 characters. Non-deterministic URLs are unavailable.
+- **Other differences — Assigned HTTPS URL:** Cloud Run in Cloud de Confiance uses the `s3nsrun.fr` URL instead of the `run.app` URL.
+<!-- AUTO-SYNC:UPSTREAM-DIFFS:run:END -->
+
 ---
 
 ## Cloud SQL
@@ -720,7 +751,7 @@ Google Accounts, Google Groups, and Cloud Identity are unavailable.
 - Performance HPA profile, VPA InPlaceOrRecreate mode
 
 <!-- AUTO-SYNC:UPSTREAM-DIFFS:kubernetes-engine:START -->
-**Latest upstream documentation updates (`2026-11-19`):**
+**Latest upstream documentation updates (`2026-12-16`):**
 - **GKE modes:** Only GKE Autopilot clusters are available. GKE Standard clusters are unavailable.
 - **Storage:** Only Hyperdisk Balanced storage types are available. Other storage types are unavailable.
 - **Compute Engine virtual machines:** Only the C3 and A3 machine series are available. Other machine types are unavailable.
@@ -741,7 +772,7 @@ Google Accounts, Google Groups, and Cloud Identity are unavailable.
 - **Integrations — Cloud Storage:** Transferring data from Cloud Storage by using GKE Volume Populator is unavailable.
 - **Integrations — Cloud Storage FUSE:** The [Cloud Storage FUSE](https://documentation.s3ns.fr/kubernetes-engine/docs/concepts/cloud-storage-fuse-csi-driver) CSI driver is supported on clusters and node pools running GKE version 1.36.0-gke.1266000 or later. Configuration requirements depend on your GKE version: - **GKE version 1.36.0-gke.2684000 or later**: specify the `skipCSIBucketAccessCheck: "true"` volume attribute. The `custom-endpoint` mount option is not required because the CSI driver automatically discovers the storage endpoint. - **GKE versions between 1.36.0-gke.1266000 and 1.36.0-gke.2684000**: specify both the `skipCSIBucketAccessCheck: "true"` volume attribute and the `custom-endpoint` mount option. To configure these settings: - Specify the `skipCSIBucketAccessCheck: "true"` volume attribute in the PersistentVolume specification or Pod's ephemeral storage volume attributes. For example: `` volumeAttributes : skipCSIBucketAccessCheck : "true" `` - *(Versions between 1.36.0-gke.1266000 and 1.36.0-gke.2684000 only)* Specify the `custom-endpoint` mount option in the volume's `mountOptions`, either in a Pod's ephemeral storage volume or in a PersistentVolume, to point to the Cloud Storage API endpoint for your environment: `storage.s3nsapis.fr:443`. You can use either the [CLI flag format](https://documentation.s3ns.fr/storage/docs/cloud-storage-fuse/cli-options#custom-endpoint) or the [configuration file format](https://documentation.s3ns.fr/storage/docs/cloud-storage-fuse/config-file#format-and-fields). Both formats are parsed directly by the driver as mount options, so you don't need to supply a separate configuration file. - **CLI format**: `custom-endpoint=storage.s3nsapis.fr:443` - **Configuration file format**: `gcs-connection:custom-endpoint:storage.s3nsapis.fr:443` For more information about specifying mount options, see [Configure mount options](https://documentation.s3ns.fr/kubernetes-engine/docs/how-to/cloud-storage-fuse-csi-driver-perf#mount-options).
 - **Integrations — Filestore:** The [Filestore CSI driver](https://documentation.s3ns.fr/kubernetes-engine/docs/how-to/persistent-volumes/filestore-csi-driver) is available only with the Filestore regional service tier by [creating a custom StorageClass](https://documentation.s3ns.fr/kubernetes-engine/docs/how-to/persistent-volumes/filestore-csi-driver#storage-class). Automatically installed Filestore StorageClasses and Filestore multishares for GKE are unavailable. For more information, see the [Filestore differences page](https://documentation.s3ns.fr/filestore/docs/tpc-differences).
-- **Security — Security features:** The following security features are unavailable: - GKE security posture - Binary Authorization for GKE - Confidential Google Kubernetes Engine Nodes - GKE control plane authority - Policy Controller - Agent Identity for GKE (Preview)
+- **Security — Security features:** The following security features are unavailable: - GKE security posture - Binary Authorization for GKE - Confidential Google Kubernetes Engine Nodes - GKE control plane authority - Policy Controller - Agent Identity for GKE
 - **Security — Authentication:** Connect gateway is unavailable.
 - **Security — Workload identity:** Workload identity pool domains (and the Kubernetes principal identifiers that use them) are specified slightly differently in Google Cloud and Cloud de Confiance by S3NS, using `s3ns.svc.id.goog` rather than `svc.id.goog`. So, for example, when specifying a Kubernetes ServiceAccount using Workload Identity Federation for GKE in an [IAM policy](https://documentation.s3ns.fr/kubernetes-engine/docs/concepts/workload-identity#kubernetes-resources-iam-policies), you use `.../ PROJECT_ID .s3ns.svc.id.goog/subject/ns/ NAMESPACE /sa/ KUBERNETES_SERVICE_ACCOUNT `.
 - **Security — Node security:** Secure kernel module loading is unavailable.

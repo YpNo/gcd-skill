@@ -1,7 +1,7 @@
 # Troubleshoot slow performance
 
 Source: https://berlin.devsitetest.how/filestore/docs/troubleshooting
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/filestore/docs/tpc-differences) for more details.
 
@@ -139,8 +139,10 @@ Guides
 
 
 
-This page provides troubleshooting information to help address slow performance
-issues you might encounter while using Filestore.
+If your Filestore instances experience slow performance, you can
+troubleshoot and resolve common operational bottlenecks across your storage
+environment. This document helps you address issues such as client VM sizing,
+mount options, and capacity limits.
 
 ## Slow read or write performance
 

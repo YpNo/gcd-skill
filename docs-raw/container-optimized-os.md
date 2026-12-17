@@ -1,7 +1,7 @@
 # Container-Optimized OS from Google documentation
 
 Source: https://berlin.devsitetest.how/container-optimized-os/docs
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/container-optimized-os/docs/tpc-differences) for more details.
 
@@ -109,6 +109,9 @@ Compute Engine
 Container-Optimized OS
 
 ](https://berlin.devsitetest.how/container-optimized-os/docs)
+
+
+
 
 
 

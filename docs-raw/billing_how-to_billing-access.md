@@ -1,7 +1,7 @@
 # Cloud Billing access control and permissions
 
 Source: https://berlin.devsitetest.how/billing/docs/how-to/billing-access
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/billing/docs/tpc-differences) for more details.
 
@@ -221,127 +221,80 @@ The following predefined Cloud Billing IAM roles let you
 use access control to enforce separation of duties:
 
 
+Predefined Cloud Billing IAM roles, purposes, levels, and use cases 
+
 
 | 
 Role | 
 Purpose | 
 Level | 
-Use Case | 
+Use case | 
 |
 
-| 
-[
-**Billing Account Creator**](/billing/docs/how-to/billing-access#billing.creator)
 
-(`roles/billing.creator`) | 
+
+| 
+[Billing Account Creator](/billing/docs/how-to/billing-access#billing.creator) (`roles/billing.creator`) | 
 Create new self-serve (online) billing accounts. | 
 Organization | 
-Use this role for initial billing setup or to allow creation of additional
-billing accounts.
 
-Users must have this role to sign up for Google Cloud Dedicated with a credit card
-using their corporate identity.
 
-**Tip**: Minimize the number of users who have this role to help
-prevent proliferation of untracked cloud spend in your organization.
+
+Use this role for initial billing setup or to allow creation of additional billing accounts.
+
+
+
+Users must have this role to sign up for Google Cloud Dedicated with a credit card using their corporate identity.
+
+
+
+**Tip:** Minimize the number of users who have this role to help prevent proliferation of untracked cloud spend in your organization.
+
 | 
 |
 
 | 
-[
-**Billing Account Administrator**](/billing/docs/how-to/billing-access#billing.admin)
-
-(`roles/billing.admin`)
-| 
+[Billing Account Administrator](/billing/docs/how-to/billing-access#billing.admin) (`roles/billing.admin`) | 
 Manage billing accounts (but not create them). | 
-Organization or billing account. | 
-This role is an owner role for a billing account. Admins can add and edit
-payment methods, update payments profile info including
-mailing addresses, configure billing exports, view cost information, make
-a manual payment, link and unlink projects, and manage other user roles on the billing account. By default, the person who creates the Cloud Billing account is a Billing Account Administrator for the Cloud Billing
-account.
-| 
+Organization or billing account | 
+This role is an owner role for a billing account. Admins can add and edit payment methods, update payments profile info including mailing addresses, configure billing exports, view cost information, make a manual payment, link and unlink projects, and manage other user roles on the billing account. By default, the person who creates the Cloud Billing account is a Billing Account Administrator for the Cloud Billing account. | 
 |
 
 | 
-[
-**Billing Account Costs Manager**](/billing/docs/how-to/billing-access#billing.costsManager)
-
-(`roles/billing.costsManager`) | 
-Manage budgets and view and export cost information of billing accounts
-(but not pricing information). | 
-Organization or billing account. | 
-Create, edit, and delete budgets, view billing account cost information
-and transactions, and manage the export of billing cost data to
-BigQuery. Doesn't confer the right to export *pricing* data
-or view *custom pricing* in the **Pricing** page. Doesn't allow the
-linking or unlinking of projects or otherwise managing the properties of the
-billing account.
-| 
+[Billing Account Costs Manager](/billing/docs/how-to/billing-access#billing.costsManager) (`roles/billing.costsManager`) | 
+Manage budgets and view and export cost information of billing accounts (but not pricing information). | 
+Organization or billing account | 
+Create, edit, and delete budgets, view billing account cost information and transactions, and manage the export of billing cost data to BigQuery. Doesn't confer the right to export *pricing* data or view *custom pricing* in the **Pricing** page. Doesn't allow the linking or unlinking of projects or otherwise managing the properties of the billing account. | 
 |
 
 | 
-[
-**Billing Account Viewer**](/billing/docs/how-to/billing-access#billing.viewer)
-
-(`roles/billing.viewer`) | 
+[Billing Account Viewer](/billing/docs/how-to/billing-access#billing.viewer) (`roles/billing.viewer`) | 
 View billing account cost information and transactions. | 
-Organization or billing account. | 
-Billing Account Viewer access is usually granted to finance teams. It
-provides read access to cost and payment information, but doesn't confer the
-right to link or unlink projects or otherwise manage the properties of the
-billing account. | 
+Organization or billing account | 
+Billing Account Viewer access is usually granted to finance teams. It provides read access to cost and payment information, but doesn't confer the right to link or unlink projects or otherwise manage the properties of the billing account. | 
 |
 
 | 
-[
-**Project Billing Costs Manager**](/billing/docs/how-to/billing-access#billing.projectCostsManager)
-
-(`roles/billing.projectCostsManager`) | 
+[Project Billing Costs Manager](/billing/docs/how-to/billing-access#billing.projectCostsManager) (`roles/billing.projectCostsManager`) | 
 View billing account cost information scoped to projects. | 
-Organization or billing account. | 
-When granted in conjunction with
-[
-cost view permissions on *projects*](/billing/docs/how-to/custom-roles#cost_information),
-Project Billing Costs Manager provides access to billing information scoped to
-the projects to which the user has cost access. Billing information scoped
-to projects includes access to Reports, FinOps hub, Budgets and alerts, and
-Anomalies.
-| 
+Organization or billing account | 
+When granted in conjunction with [cost view permissions on *projects*](/billing/docs/how-to/custom-roles#cost_information), Project Billing Costs Manager provides access to billing information scoped to the projects to which the user has cost access. Billing information scoped to projects includes access to Reports, FinOps hub, Budgets and alerts, and Anomalies. | 
 |
 
 | 
-[
-**Billing Account User**](/billing/docs/how-to/billing-access#billing.user)
-
-(`roles/billing.user`) | 
+[Billing Account User](/billing/docs/how-to/billing-access#billing.user) (`roles/billing.user`) | 
 Link projects to billing accounts. | 
-Organization or billing account. | 
-This role has very restricted permissions, so you can grant it broadly.
-When granted in combination with Project Creator, the two roles let users
-create new projects linked to the billing account on which the Billing
-Account User role is granted. Or, when granted in combination with the
-Project Billing Manager role, the two roles let users link and unlink
-projects on the billing account on which the Billing Account User role is
-granted.
-| 
+Organization or billing account | 
+This role has very restricted permissions, so you can grant it broadly. When granted in combination with Project Creator, the two roles let users create new projects linked to the billing account on which the Billing Account User role is granted. Or, when granted in combination with the Project Billing Manager role, the two roles let users link and unlink projects on the billing account on which the Billing Account User role is granted. | 
 |
 
 | 
-[
-**Project Billing Manager**](/billing/docs/how-to/billing-access#billing.projectManager)
-
-(`roles/billing.projectManager`)
-| 
+[Project Billing Manager](/billing/docs/how-to/billing-access#billing.projectManager) (`roles/billing.projectManager`) | 
 Link and unlink the project to and from a billing account. | 
-Organization, folder, or project. | 
-When granted in combination with the Billing Account User role, the
-Project Billing Manager role lets users attach the project to the
-billing account, but doesn't grant any rights over resources. Project Owners
-can use this role to let someone else manage the billing for the
-project without granting them resource access.
-| 
+Organization, folder, or project | 
+When granted in combination with the Billing Account User role, the Project Billing Manager role lets users attach the project to the billing account, but doesn't grant any rights over resources. Project Owners can use this role to let someone else manage the billing for the project without granting them resource access. | 
 |
+
 
 
 The following table lists the details of the predefined IAM
@@ -2012,187 +1965,288 @@ account or the projects.
 Combine IAM roles as follows to meet the needs of a variety
 of scenarios.
 
+The following table shows role assignments for a small-to-medium enterprise with a preference for centralized control:
+
+
+Scenario: Small-to-medium enterprise with a preference for centralized control 
 
 
 | 
-Scenario: Small-to-medium enterprise with a preference
-for centralized control. | 
+User type | 
+Billing IAM roles | 
+Billing activities | 
 |
 
-| 
-**User type** | 
-**Billing IAM roles** | 
-**Billing activities** | 
-|
+
 
 | 
-**CEO** | 
+CEO | 
 Billing Account Administrator | 
+
+
+
 Manage payment instrument.
 
-View and approve invoices. | 
+
+
+View and approve invoices.
+
+| 
 |
 
 | 
-**CTO** | 
+CTO | 
+
+
+
 Billing Account Administrator
 
-Project Creator | 
+
+
+Project Creator
+
+| 
+
+
+
 Set budget alerts.
+
+
 
 View spend.
 
-Create new billable projects. | 
+
+
+Create new billable projects.
+
+| 
 |
 
 | 
-**Development teams** | 
+Development teams | 
 None | 
 None | 
 |
 
 
 
+The following table shows role assignments for a small-to-medium enterprise with a preference for delegated authority:
+
+
+Scenario: Small-to-medium enterprise with a preference for delegated authority 
+
 
 | 
-Scenario: Small-to-medium enterprise with a preference for
-delegated authority. | 
+User type | 
+Billing IAM roles | 
+Billing activities | 
 |
 
-| 
-**User type** | 
-**Billing IAM roles** | 
-**Billing activities** | 
-|
+
 
 | 
-**CEO** | 
+CEO | 
 Billing Account Administrator | 
+
+
+
 Manage payment instrument.
 
-Delegate authority. | 
+
+
+Delegate authority.
+
+| 
 |
 
 | 
-**CFO** | 
+CFO | 
 Billing Account Administrator | 
+
+
+
 Set budget alerts.
 
-View spend. | 
+
+
+View spend.
+
+| 
 |
 
 | 
-**Accounts payable** | 
+Accounts payable | 
 Billing Account Viewer | 
 View and approve invoices. | 
 |
 
 | 
-**Development teams** | 
+Development teams | 
+
+
+
 Billing Account User
 
-Project Creator | 
+
+
+Project Creator
+
+| 
 Create new billable projects. | 
 |
 
 
 
+The following table shows role assignments for an organization with separate financial planning and procurement functions:
+
+
+Scenario: Separate financial planning and procurement functions 
+
 
 | 
-Scenario: Separate financial planning and procurement
-functions | 
+User type | 
+Billing IAM roles | 
+Billing activities | 
 |
 
-| 
-**User type** | 
-**Billing IAM roles** | 
-**Billing activities** | 
-|
+
 
 | 
-**Procurement or Central IT** | 
+Procurement or Central IT | 
 Billing Account Administrator | 
+
+
+
 Manage payment instrument.
+
+
 
 Set budget alerts.
 
-Communicate spend to development teams. | 
+
+
+Communicate spend to development teams.
+
+| 
 |
 
 | 
-**Financial planning** | 
+Financial planning | 
 Billing Account Viewer | 
+
+
+
 View billing reports.
+
+
 
 Process exports.
 
-Communicate with CxO. | 
+
+
+Communicate with CxO.
+
+| 
 |
 
 | 
-**Accounts payable** | 
+Accounts payable | 
 Billing Account Viewer | 
 Approve invoices. | 
 |
 
 | 
-**Development teams** | 
+Development teams | 
+
+
+
 Billing Account User
 
-Project Creator | 
+
+
+Project Creator
+
+| 
 Create new billable projects. | 
 |
 
 
 
+The following table shows role assignments for a development agency:
+
+
+Scenario: Development agency 
+
 
 | 
-Scenario: Development agency | 
+User type | 
+Billing IAM roles | 
+Billing activities | 
 |
 
-| 
-**User type** | 
-**Billing IAM roles** | 
-**Billing activities** | 
-|
+
 
 | 
-**CEO** | 
+CEO | 
 Billing Account Administrator | 
+
+
+
 Manage payment instrument.
 
-Delegate authority. | 
+
+
+Delegate authority.
+
+| 
 |
 
 | 
-**CFO** | 
+CFO | 
 Billing Account Administrator | 
+
+
+
 Set budget alerts.
+
+
 
 View spend.
 
-Approve invoices. | 
+
+
+Approve invoices.
+
+| 
 |
 
 | 
-**Project lead** | 
+Project lead | 
+
+
+
 Billing Account User
 
-Project Creator | 
+
+
+Project Creator
+
+| 
 Create new billable projects. | 
 |
 
 | 
-**Project development team** | 
+Project development team | 
 None | 
 Develop within existing projects. | 
 |
 
 | 
-**Client** | 
+Client | 
 Project Billing Manager | 
 Take payment ownership of the project when it's completed. | 
 |
+
 
 
 ## How to update Cloud Billing permissions
