@@ -1,7 +1,7 @@
 # Spanner client libraries
 
 Source: https://berlin.devsitetest.how/spanner/docs/reference/libraries
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -1187,12 +1187,12 @@ fmt . Printf ( "Got value %v\n" , i )
 
 ```
 // Imports the Google Cloud client library 
-import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
-import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) ; 
-import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) ; 
-import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) ; 
-import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
-import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) ; 
+import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
+import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) ; 
+import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) ; 
+import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) ; 
+import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
+import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) ; 
 
 /** 
 * A quick start code for Cloud Spanner. It demonstrates how to setup the Cloud Spanner client and 
@@ -1206,27 +1206,27 @@ System . err . println ( "Usage: QuickStartSample " );
 return ; 
 } 
 // Instantiates a client 
-[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) options = [ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder (). build (); 
-[ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) spanner = [ options ](https://berlin.devsitetest.how/java/docs/reference/pgadapter/latest/com.google.cloud.spanner.pgadapter.statements.IntermediateStatement.html#com_google_cloud_spanner_pgadapter_statements_IntermediateStatement_options) . getService (); 
+[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) options = [ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder (). build (); 
+[ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) spanner = [ options ](https://berlin.devsitetest.how/java/docs/reference/pgadapter/latest/com.google.cloud.spanner.pgadapter.statements.IntermediateStatement.html#com_google_cloud_spanner_pgadapter_statements_IntermediateStatement_options) . getService (); 
 
 // Name of your instance & database. 
 String instanceId = args [ 0 ] ; 
 String databaseId = args [ 1 ] ; 
 try { 
 // Creates a database client 
-[ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
-spanner . [ getDatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html#com_google_cloud_spanner_Spanner_getDatabaseClient_com_google_cloud_spanner_DatabaseId_) ( DatabaseId . of ( options . getProjectId (), instanceId , databaseId )); 
+[ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
+spanner . [ getDatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html#com_google_cloud_spanner_Spanner_getDatabaseClient_com_google_cloud_spanner_DatabaseId_) ( DatabaseId . of ( options . getProjectId (), instanceId , databaseId )); 
 // Queries the database 
-[ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) resultSet = dbClient . [ singleUse ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_singleUse__) (). executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . of ( "SELECT 1" )); 
+[ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) resultSet = dbClient . [ singleUse ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_singleUse__) (). executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . of ( "SELECT 1" )); 
 
 System . out . println ( "\n\nResults:" ); 
 // Prints the results 
-while ( resultSet . [ next ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html#com_google_cloud_spanner_ResultSet_next__) ()) { 
+while ( resultSet . [ next ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html#com_google_cloud_spanner_ResultSet_next__) ()) { 
 System . out . printf ( "%d\n\n" , resultSet . getLong ( 0 )); 
 } 
 } finally { 
 // Closes the client which will free up the resources used 
-spanner . [ close ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html#com_google_cloud_spanner_Spanner_close__) (); 
+spanner . [ close ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html#com_google_cloud_spanner_Spanner_close__) (); 
 } 
 } 
 } 
@@ -1574,7 +1574,7 @@ require "google/cloud/spanner"
 project_id = "YOUR_PROJECT_ID" 
 
 # Instantiates a client 
-spanner = Google :: Cloud :: [ Spanner ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-spanner-admin-database-v1/latest/Google-Cloud-Spanner.html) . new project : project_id 
+spanner = Google :: Cloud :: [ Spanner ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-spanner/latest/Google-Cloud-Spanner.html) . new project : project_id 
 
 # Your Cloud Spanner instance ID 
 instance_id = "my-instance" 

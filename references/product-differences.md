@@ -29,15 +29,15 @@ All products share these platform-wide constraints:
 | Cloud DNS | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-10 | `fbb94d9e80` |
 | Cloud Interconnect | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-12-10 | `e8eefa543b` |
 | Cloud KMS | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-12-10 | `407d108d82` |
-| Cloud Load Balancing | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-12-10 | `0b3869431a` |
-| Cloud Logging | Qualifié SecNumCloud 3.2 | `logging_tpc-differences.md` | 2026-12-10 | `3c7ede3f89` |
+| Cloud Load Balancing | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-12-17 | `5487b9d8f1` |
+| Cloud Logging | Qualifié SecNumCloud 3.2 | `logging_tpc-differences.md` | 2026-12-16 | `3c7ede3f89` |
 | Cloud Monitoring | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-12-10 | `64c4c68e30` |
 | Cloud NAT | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-12-10 | `355f0cd2d2` |
 | Cloud NGFW | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-10 | `b038ad3e50` |
 | Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-15 | `8ab8f5aa35` |
 | Cloud Router | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-10 | `539f8b73c2` |
-| Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-12-17 | `aa8d6d98fb` |
-| Cloud SQL | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-15 | `04e0837d24` |
+| Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-12-17 | `ec587dfbb9` |
+| Cloud SQL | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-17 | `04e0837d24` |
 | Cloud Storage | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-14 | `f5a3d260b4` |
 | Cloud VPN | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-10 | `09d1827aa5` |
 | Compute Engine | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-10 | `1cb083ae41` |
@@ -54,7 +54,7 @@ All products share these platform-wide constraints:
 | Resource Manager | Qualifié SecNumCloud 3.2 | `resource-manager_tpc-differences.md` | 2026-12-10 | `4ae45cb244` |
 | Secret Manager | Qualification en cours | `secret-manager_tpc-differences.md` | 2026-12-10 | `40aa632c10` |
 | Service Usage | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-10 | `c466abb91d` |
-| Spanner | — | `spanner_tpc-differences.md` | 2026-12-10 | `ce5a61820a` |
+| Spanner | — | `spanner_tpc-differences.md` | 2026-12-17 | `ce5a61820a` |
 | Storage Transfer Service | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-10 | `80ee70db02` |
 | Terraform | — | `terraform_tpc-differences.md` | 2026-12-10 | `bcb0fd2998` |
 | VPC | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-12 | `fba846568b` |
@@ -354,6 +354,27 @@ All products share these platform-wide constraints:
   - Certificate Manager and Google-managed SSL certificates (use self-managed certificates)
   - Service Extensions
 
+<!-- AUTO-SYNC:UPSTREAM-DIFFS:load-balancing:START -->
+**Latest upstream documentation updates (`2026-12-17`):**
+- **Load balancers — Load balancers:** Cloud de Confiance by S3NS has a single region, so only the following regional load balancers are available: - Regional internal Application Load Balancer - Regional external Application Load Balancer - Regional internal proxy Network Load Balancer - Regional external proxy Network Load Balancer - Internal passthrough Network Load Balancer - External passthrough Network Load Balancer Global and classic load balancers aren't available.
+- **Load balancer resources — Load balancer components:** Only regional resources that are used by regional load balancers are available in Cloud de Confiance by S3NS. For example, regional IP addresses, regional backend services, regional forwarding rules, regional target proxies, and regional URL maps are available. The global versions of these resources aren't available. Exceptions to this are the legacy global HTTP health checks which are required for target pool-based external passthrough Network Load Balancers, and firewall rules which are always global.
+- **Load balancer resources — Backends:** The following backend types aren't available: - Backend buckets that reference Cloud Storage buckets - Serverless NEGs (Cloud Run, Cloud Run functions, and App Engine aren't available in Cloud de Confiance by S3NS) - Global internet NEGs
+- **Availability and disaster recovery — Regions and zones:** Cloud de Confiance by S3NS has only a single region, though with multiple zones. Multi-region features and cross-region failover aren't available. Load balancers with backends deployed across multiple zones for resiliency are available.
+- **Networking features — Network Service Tiers:** Standard Tier isn't available in Cloud de Confiance by S3NS. All load balancers and their resources use Premium Tier.
+- **Networking features — VPC networks:** - Because there's only one region in Cloud de Confiance by S3NS, auto mode networks contain only one subnet. - There is no default network created when you create a project. Some guides assume that you have a default network. If you need a default network you can [ manually create an equivalent auto mode network called `default`](https://documentation.s3ns.fr/vpc/docs/create-modify-vpc-networks#create-default-network). See the [VPC documentation](https://documentation.s3ns.fr/vpc/docs/tpc-differences) to learn more about which VPC features are available in Cloud de Confiance by S3NS.
+- **Networking features — Routing and traffic management:** The following features are not available: - Service load balancing policies - In-flight balancing mode - Custom metrics balancing mode
+- **Networking features — Cloud Interconnect:** Partner Interconnect and Cross-Cloud Interconnect aren't available. See the [Cloud Interconnect documentation](https://documentation.s3ns.fr/network-connectivity/docs/interconnect/concepts/overview) to learn more.
+- **Security and access control — Cloud Armor:** See the [Cloud Armor documentation](https://documentation.s3ns.fr/armor/docs/tpc-differences) to learn which Cloud Armor features are available in Cloud de Confiance by S3NS.
+- **Security and access control — TLS/SSL certificates:** The following types of SSL certificates aren't available in Cloud de Confiance by S3NS: - Certificate Manager certificates and certificate maps - Compute Engine Google-managed certificates (global and regional) - Compute Engine self-managed certificates (global only)
+- **Security and access control — Other security features:** The following security features aren't available in Cloud de Confiance by S3NS: - Authorization policies - Frontend and backend mTLS - Global SSL policies - Post-quantum key exchange in SSL policies
+- **Other cross-product integrations — Cloud CDN:** Not available
+- **Other cross-product integrations — Media CDN:** Not available
+- **Other cross-product integrations — Certificate Manager:** Not available
+- **Other cross-product integrations — Service Extensions:** Not available
+- **Other cross-product integrations — Network Intelligence Center:** Not available
+- **Other cross-product integrations — Cloud Service Mesh:** Not available
+- **Other cross-product integrations — Cloud Trace:** Not available
+<!-- AUTO-SYNC:UPSTREAM-DIFFS:load-balancing:END -->
 
 ---
 
@@ -421,7 +442,7 @@ All products share these platform-wide constraints:
 - Multi-region functionality is unavailable because Cloud de Confiance has only a single region.
 - Only deterministic URLs are available for services.
 - GPU configurations aren't available.
-- Deploying Cloud Run functions, Cloud Run worker pools, and Cloud Run instances are not available.
+- Deploying Cloud Run worker pools and Cloud Run instances aren't available.
 - The Cloud Run domain mappings feature is unavailable.
 - **Hardware and OS — Execution environment:** Only the [second generation execution environment](https://documentation.s3ns.fr/run/docs/about-execution-environments) is available. The second generation environment provides full Linux compatibility and improved CPU performance.
 - **Hardware and OS — GPUs:** Attaching GPUs to your Cloud Run services or jobs is unavailable.

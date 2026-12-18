@@ -1,7 +1,7 @@
 # AI and ML
 
 Source: https://documentation.s3ns.fr/docs/ai-ml
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 - 
 
@@ -1006,7 +1006,7 @@ Provide model monitoring for feature skew and drift.
 
 
 #### [
-Vertex AI TensorBoard
+TensorBoard in Gemini
 ](/gemini-enterprise-agent-platform/machine-learning/experiments/tensorboard-introduction)
 
 

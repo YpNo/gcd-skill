@@ -1,7 +1,7 @@
 # Compute Engine release notes
 
 Source: https://documentation.s3ns.fr/compute/docs/release-notes
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/compute/docs/tpc-differences) for more details.
 
@@ -193,6 +193,22 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 17, 2026
+
+
+Feature 
+
+
+**Generally available**: You can add a customer-managed encryption key (CMEK) to
+an existing disk, standard snapshot, or archive snapshot that's protected by a
+Google Cloud-powered key. Adding a CMEK to an existing resource
+doesn't require downtime.
+
+For more information, see
+[Add CMEKs to resources that are protected with Google Cloud-powered keys](/compute/docs/disks/disk-encryption#add-cmek).
 
 
 

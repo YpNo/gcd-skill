@@ -1,7 +1,7 @@
 # Create and manage tables
 
 Source: https://berlin.devsitetest.how/bigtable/docs/managing-tables
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigtable/docs/tpc-differences) for more details.
 
@@ -1977,6 +1977,8 @@ modify the table's automated backup configuration. You can enable or disable
 automated backup, configure hot automated backups on SSD instances, change the
 retention period to up to 90 days, or, in Enterprise
 Plus edition, select the clusters where Bigtable stores backups.
+You can also enable automated backup when you
+[restore from a backup to a new table](/bigtable/docs/managing-backups#restoring-backup).
 For more information, see [Use automated backup](/bigtable/docs/managing-backups#use-automated-backup).
 
 ## Enable, disable, or configure a change stream
@@ -2131,14 +2133,15 @@ You can optionally check the status of the `undelete` operation in the
 
 ## Modify deletion protection
 
-You can enable or disable deletion protection for a table if you are a principal
-in a role that includes the `bigtable.tables.update` permission, such as
-`roles/bigtable.admin`. Deletion protection prevents the deletion of the table,
-all column families in the table, and the instance that contains the table.
+You can enable or disable deletion protection on an existing table if you are a
+principal in a role that includes the `bigtable.tables.update` permission, such
+as `roles/bigtable.admin`. Deletion protection prevents the deletion of the
+table, all column families in the table, and the instance that contains the
+table.
 
-Enabling deletion protection for a table does not enable it for
+Enabling deletion protection for a table doesn't enable it for
 authorized views of the table. Similarly, disabling a table's deletion
-protection does not disable it for authorized views of the table. You must
+protection doesn't disable it for authorized views of the table. You must
 [update the table's authorized views](/bigtable/docs/control-access-with-authorized-views#modify-authorized-view)
 separately.
 
@@ -2217,7 +2220,7 @@ Replace the following:
 
 ### cbt
 
-You are not able to use the 
+You can't use the 
 `cbt` CLI
 to enable or disable deletion
 protection.

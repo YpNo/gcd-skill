@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://documentation.s3ns.fr/release-notes
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -121,19 +121,140 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+## December 17, 2026
+
+**Compute Engine**
+
+Feature 
+
+
+**Generally available**: You can add a customer-managed encryption key (CMEK) to
+an existing disk, standard snapshot, or archive snapshot that's protected by a
+Google-owned and managed key. Adding a CMEK to an existing resource
+doesn't require downtime.
+
+For more information, see
+[Add CMEKs to resources that are protected by Google-owned and managed keys](/compute/docs/disks/disk-encryption#add-cmek).
+
+
+
 ## December 16, 2026
 
 **Google Kubernetes Engine**
 
 Change 
 
+#### (2026-R54) Version updates
 
-This is an update to the release note about GKE 1.36 availability in the Stable
-channel published on November 30, 2026.
+GKE cluster versions have been updated.
 
-GKE version 1.36 (1.36.5-gke.2262002 and 1.36.5-gke.2370002) is now available in
-the Stable channel. To see the versions that are available, run the `gcloud
-container get-server-config` command. For more information, see [Check available and default versions](/kubernetes-engine/versioning#available_versions).
+**New versions available for upgrades and new clusters.**
+
+The following versions are now available for new GKE clusters, and for
+manual control plane upgrades and node upgrades for existing clusters. For more
+information about versioning and upgrades, see [GKE versioning and
+support](https://documentation.s3ns.fr/kubernetes-engine/versioning) and [About GKE
+cluster upgrades](https://documentation.s3ns.fr/kubernetes-engine/upgrades).
+
+
+
+
+
+### Rapid channel
+
+
+
+
+- The following versions are now available in the Rapid channel:
+
+- [1.34.13-gke.1419000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+- [Alpha version](https://documentation.s3ns.fr/kubernetes-engine/versioning#alpha-versions) 1.38.0-gke.6318000+preview is now available for GKE alpha clusters in the Rapid channel.
+
+- Alpha version 1.38.0-gke.5695000+preview is no longer available in the Rapid channel.
+
+
+
+
+### Regular channel
+
+
+
+
+- The following versions are now available in the Regular channel:
+
+- [1.34.13-gke.1260000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1260000)
+
+- [1.35.11-gke.1059000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-11-gke-1059000)
+
+- [1.36.6-gke.1403000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1403000)
+
+- [1.37.3-gke.1094000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-3-gke-1094000)
+
+
+
+
+### Stable channel
+
+
+
+
+There are no new releases in the Stable channel.
+
+
+
+
+### Extended channel
+
+
+
+
+- The following versions are now available in the Extended channel:
+
+- [1.32.13-gke.3519000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3519000)
+
+- [1.33.13-gke.2792000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2792000)
+
+
+
+
+### No channel (deprecated)
+
+
+
+
+- The following versions are now available:
+
+- [1.34.13-gke.1419000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+- The following node versions are now available:
+
+- [1.32.13-gke.3519000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3519000)
+
+- [1.33.13-gke.2792000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2792000)
+
+- [1.34.13-gke.1419000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+
+
 
 
 
@@ -146,6 +267,108 @@ channel published on November 30, 2026.
 GKE version 1.36 (1.36.5-gke.2262002 and 1.36.5-gke.2370002) is now available in
 the Stable channel. To see the versions that are available, run the `gcloud
 container get-server-config` command. For more information, see [Check available and default versions](/kubernetes-engine/versioning#available_versions).
+
+
+
+Change 
+
+#### (2026-R54) Version updates
+
+There are no new releases in the Stable channel.
+
+
+
+Change 
+
+
+This is an update to the release note about GKE 1.36 availability in the Stable
+channel published on November 30, 2026.
+
+GKE version 1.36 (1.36.5-gke.2262002 and 1.36.5-gke.2370002) is now available in
+the Stable channel. To see the versions that are available, run the `gcloud
+container get-server-config` command. For more information, see [Check available and default versions](/kubernetes-engine/versioning#available_versions).
+
+
+
+Change 
+
+#### (2026-R54) Version updates
+
+- The following versions are now available in the Regular channel:
+
+- [1.34.13-gke.1260000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1260000)
+
+- [1.35.11-gke.1059000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-11-gke-1059000)
+
+- [1.36.6-gke.1403000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1403000)
+
+- [1.37.3-gke.1094000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-3-gke-1094000)
+
+
+
+
+Change 
+
+#### (2026-R54) Version updates
+
+- The following versions are now available in the Rapid channel:
+
+- [1.34.13-gke.1419000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+- [Alpha version](https://documentation.s3ns.fr/kubernetes-engine/versioning#alpha-versions) 1.38.0-gke.6318000+preview is now available for GKE alpha clusters in the Rapid channel.
+
+- Alpha version 1.38.0-gke.5695000+preview is no longer available in the Rapid channel.
+
+
+
+
+Change 
+
+#### (2026-R54) Version updates
+
+- The following versions are now available:
+
+- [1.34.13-gke.1419000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+- The following node versions are now available:
+
+- [1.32.13-gke.3519000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3519000)
+
+- [1.33.13-gke.2792000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2792000)
+
+- [1.34.13-gke.1419000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+
+
+
+Change 
+
+#### (2026-R54) Version updates
+
+- The following versions are now available in the Extended channel:
+
+- [1.32.13-gke.3519000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3519000)
+
+- [1.33.13-gke.2792000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2792000)
+
 
 
 
@@ -175,6 +398,19 @@ to report the encryption state of traffic flows. For more information, see
 
 
 ## December 11, 2026
+
+**Confidential VM**
+
+Feature 
+
+
+Support for Intel Trust Domain Extensions (Intel TDX) on
+[C3](/compute/docs/general-purpose-machines#c3_series) standard machine types
+(`c3-standard-*`), including [Google Cloud
+Attestation](/confidential-computing/docs/attestation), is generally available
+([GA](https://documentation.s3ns.fr/products#product-launch-stages)) for Confidential
+VM.
+
 
 **Google Kubernetes Engine**
 

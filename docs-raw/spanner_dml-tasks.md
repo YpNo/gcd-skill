@@ -1,7 +1,7 @@
 # Insert, update, and delete data using data manipulation language (DML)
 
 Source: https://berlin.devsitetest.how/spanner/docs/dml-tasks
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -3847,12 +3847,12 @@ return err
 
 
 ```
-import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
-import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) ; 
-import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) ; 
-import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) ; 
-import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
-import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) ; 
+import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
+import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) ; 
+import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) ; 
+import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) ; 
+import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
+import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) ; 
 
 public class InsertUsingDmlReturningSample { 
 
@@ -3865,20 +3865,20 @@ insertUsingDmlReturning ( projectId , instanceId , databaseId );
 } 
 
 static void insertUsingDmlReturning ( String projectId , String instanceId , String databaseId ) { 
-try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) spanner = 
-[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
+try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) spanner = 
+[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
 . setProjectId ( projectId ) 
 . build () 
 . getService ()) { 
-final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
-spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
+final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
+spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
 // Insert records into the SINGERS table and returns the 
 // generated column FullName of the inserted records using 
 // ‘THEN RETURN FullName’. 
 // It is also possible to return all columns of all the 
 // inserted records by using ‘THEN RETURN *’. 
 dbClient 
-. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
+. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
 . run ( 
 transaction - > { 
 String sql = 
@@ -3890,7 +3890,7 @@ String sql =
 
 // readWriteTransaction.executeQuery(..) API should be used for executing 
 // DML statements with RETURNING clause. 
-try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
+try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
 while ( resultSet . next ()) { 
 System . out . println ( resultSet . getString ( 0 )); 
 } 
@@ -4414,12 +4414,12 @@ return err
 
 
 ```
-import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
-import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) ; 
-import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) ; 
-import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) ; 
-import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
-import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) ; 
+import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
+import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) ; 
+import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) ; 
+import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) ; 
+import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
+import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) ; 
 
 public class PgInsertUsingDmlReturningSample { 
 
@@ -4432,20 +4432,20 @@ insertUsingDmlReturning ( projectId , instanceId , databaseId );
 } 
 
 static void insertUsingDmlReturning ( String projectId , String instanceId , String databaseId ) { 
-try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) spanner = 
-[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
+try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) spanner = 
+[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
 . setProjectId ( projectId ) 
 . build () 
 . getService ()) { 
-final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
-spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
+final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
+spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
 // Insert records into SINGERS table and returns the 
 // generated column FullName of the inserted records 
 // using ‘RETURNING FullName’. 
 // It is also possible to return all columns of all the 
 // inserted records by using ‘RETURNING *’. 
 dbClient 
-. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
+. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
 . run ( 
 transaction - > { 
 String sql = 
@@ -4457,7 +4457,7 @@ String sql =
 
 // readWriteTransaction.executeQuery(..) API should be used for executing 
 // DML statements with RETURNING clause. 
-try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
+try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
 while ( resultSet . next ()) { 
 System . out . println ( resultSet . getString ( 0 )); 
 } 
@@ -4989,12 +4989,12 @@ return err
 
 
 ```
-import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
-import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) ; 
-import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) ; 
-import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) ; 
-import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
-import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) ; 
+import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
+import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) ; 
+import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) ; 
+import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) ; 
+import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
+import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) ; 
 
 public class UpdateUsingDmlReturningSample { 
 
@@ -5007,13 +5007,13 @@ updateUsingDmlReturning ( projectId , instanceId , databaseId );
 } 
 
 static void updateUsingDmlReturning ( String projectId , String instanceId , String databaseId ) { 
-try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) spanner = 
-[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
+try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) spanner = 
+[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
 . setProjectId ( projectId ) 
 . build () 
 . getService ()) { 
-final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
-spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
+final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
+spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
 // Update MarketingBudget column for records satisfying 
 // a particular condition and returns the modified 
 // MarketingBudget column of the updated records using 
@@ -5021,7 +5021,7 @@ spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java
 // It is also possible to return all columns of all the 
 // updated records by using ‘THEN RETURN *’. 
 dbClient 
-. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
+. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
 . run ( 
 transaction - > { 
 String sql = 
@@ -5032,7 +5032,7 @@ String sql =
 
 // readWriteTransaction.executeQuery(..) API should be used for executing 
 // DML statements with RETURNING clause. 
-try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
+try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
 while ( resultSet . next ()) { 
 System . out . printf ( "%d\n" , resultSet . getLong ( 0 )); 
 } 
@@ -5547,12 +5547,12 @@ return err
 
 
 ```
-import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
-import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) ; 
-import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) ; 
-import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) ; 
-import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
-import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) ; 
+import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
+import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) ; 
+import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) ; 
+import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) ; 
+import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
+import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) ; 
 
 public class PgUpdateUsingDmlReturningSample { 
 
@@ -5565,13 +5565,13 @@ updateUsingDmlReturning ( projectId , instanceId , databaseId );
 } 
 
 static void updateUsingDmlReturning ( String projectId , String instanceId , String databaseId ) { 
-try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) spanner = 
-[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
+try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) spanner = 
+[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
 . setProjectId ( projectId ) 
 . build () 
 . getService ()) { 
-final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
-spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
+final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
+spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
 // Update MarketingBudget column for records satisfying 
 // a particular condition and returns the modified 
 // MarketingBudget column of the updated records using 
@@ -5579,7 +5579,7 @@ spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java
 // It is also possible to return all columns of all the 
 // updated records by using ‘RETURNING *’. 
 dbClient 
-. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
+. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
 . run ( 
 transaction - > { 
 String sql = 
@@ -5590,7 +5590,7 @@ String sql =
 
 // readWriteTransaction.executeQuery(..) API should be used for executing 
 // DML statements with RETURNING clause. 
-try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
+try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
 while ( resultSet . next ()) { 
 System . out . printf ( "%d\n" , resultSet . getLong ( 0 )); 
 } 
@@ -6115,12 +6115,12 @@ return err
 
 
 ```
-import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
-import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) ; 
-import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) ; 
-import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) ; 
-import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
-import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) ; 
+import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
+import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) ; 
+import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) ; 
+import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) ; 
+import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
+import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) ; 
 
 public class DeleteUsingDmlReturningSample { 
 
@@ -6134,13 +6134,13 @@ deleteUsingDmlReturningSample ( projectId , instanceId , databaseId );
 
 static void deleteUsingDmlReturningSample ( 
 String projectId , String instanceId , String databaseId ) { 
-try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) spanner = 
-[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
+try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) spanner = 
+[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
 . setProjectId ( projectId ) 
 . build () 
 . getService ()) { 
-final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
-spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
+final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
+spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
 // Delete records from SINGERS table satisfying a 
 // particular condition and returns the SingerId 
 // and FullName column of the deleted records using 
@@ -6148,7 +6148,7 @@ spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java
 // It is also possible to return all columns of all the 
 // deleted records by using ‘THEN RETURN *’. 
 dbClient 
-. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
+. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
 . run ( 
 transaction - > { 
 String sql = 
@@ -6156,7 +6156,7 @@ String sql =
 
 // readWriteTransaction.executeQuery(..) API should be used for executing 
 // DML statements with RETURNING clause. 
-try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
+try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
 while ( resultSet . next ()) { 
 System . out . printf ( "%d %s\n" , resultSet . getLong ( 0 ), resultSet . getString ( 1 )); 
 } 
@@ -6663,12 +6663,12 @@ return err
 
 
 ```
-import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
-import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) ; 
-import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) ; 
-import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) ; 
-import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
-import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) ; 
+import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
+import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) ; 
+import com.google.cloud.spanner.[ResultSet](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) ; 
+import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) ; 
+import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
+import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) ; 
 
 public class PgDeleteUsingDmlReturningSample { 
 
@@ -6682,13 +6682,13 @@ deleteUsingDmlReturningSample ( projectId , instanceId , databaseId );
 
 static void deleteUsingDmlReturningSample ( 
 String projectId , String instanceId , String databaseId ) { 
-try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) spanner = 
-[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
+try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) spanner = 
+[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
 . setProjectId ( projectId ) 
 . build () 
 . getService ()) { 
-final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
-spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
+final [ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) dbClient = 
+spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
 // Delete records from SINGERS table satisfying a 
 // particular condition and returns the SingerId 
 // and FullName column of the deleted records using 
@@ -6696,7 +6696,7 @@ spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java
 // It is also possible to return all columns of all the 
 // deleted records by using ‘RETURNING *’. 
 dbClient 
-. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
+. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
 . run ( 
 transaction - > { 
 String sql = 
@@ -6704,7 +6704,7 @@ String sql =
 
 // readWriteTransaction.executeQuery(..) API should be used for executing 
 // DML statements with RETURNING clause. 
-try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
+try ( [ ResultSet ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ResultSet.html) resultSet = transaction . executeQuery ( [ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . of ( sql ))) { 
 while ( resultSet . next ()) { 
 System . out . printf ( "%d %s\n" , resultSet . getLong ( 0 ), resultSet . getString ( 1 )); 
 } 
@@ -9152,11 +9152,11 @@ Use the `transaction.batchUpdate()` method to execute a list of DML
 
 
 ```
-import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
-import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) ; 
-import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) ; 
-import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
-import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) ; 
+import com.google.cloud.spanner.[DatabaseClient](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) ; 
+import com.google.cloud.spanner.[DatabaseId](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) ; 
+import com.google.cloud.spanner.[Spanner](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) ; 
+import com.google.cloud.spanner.[SpannerOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) ; 
+import com.google.cloud.spanner.[Statement](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) ; 
 import java.util.Arrays ; 
 
 class PgBatchDmlSample { 
@@ -9171,45 +9171,45 @@ batchDml ( projectId , instanceId , databaseId );
 } 
 
 static void batchDml ( String projectId , String instanceId , String databaseId ) { 
-try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Spanner.html) spanner = 
-[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
+try ( [ Spanner ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Spanner.html) spanner = 
+[ SpannerOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.SpannerOptions.html) . newBuilder () 
 . setProjectId ( projectId ) 
 . build () 
 . getService ()) { 
-[ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html) client = 
-spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
+[ DatabaseClient ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html) client = 
+spanner . getDatabaseClient ( [ DatabaseId ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseId.html) . of ( projectId , instanceId , databaseId )); 
 
 // Spanner PostgreSQL supports BatchDML statements. This will batch multiple DML statements 
 // into one request, which reduces the number of round trips that is needed for multiple DML 
 // statements. 
 long [] updateCounts = 
 client 
-. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
+. [ readWriteTransaction ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.DatabaseClient.html#com_google_cloud_spanner_DatabaseClient_readWriteTransaction_com_google_cloud_spanner_Options_TransactionOption____) () 
 . run ( 
 transaction - >
-transaction . [ batchUpdate ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.TransactionContext.html#com_google_cloud_spanner_TransactionContext_batchUpdate_java_lang_Iterable_com_google_cloud_spanner_Statement__com_google_cloud_spanner_Options_UpdateOption____) ( 
+transaction . [ batchUpdate ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.TransactionContext.html#com_google_cloud_spanner_TransactionContext_batchUpdate_java_lang_Iterable_com_google_cloud_spanner_Statement__com_google_cloud_spanner_Options_UpdateOption____) ( 
 Arrays . asList ( 
-[ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . newBuilder ( 
+[ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . newBuilder ( 
 "INSERT INTO Singers (SingerId, FirstName, LastName) " 
 + "VALUES ($1, $2, $3)" ) 
 // Use 'p1' to bind to the parameter with index 1 etc. 
 . bind ( "p1" ) 
-. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( 1L ) 
+. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( 1L ) 
 . bind ( "p2" ) 
-. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( "Alice" ) 
+. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( "Alice" ) 
 . bind ( "p3" ) 
-. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( "Henderson" ) 
+. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( "Henderson" ) 
 . build (), 
-[ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.Statement.html) . newBuilder ( 
+[ Statement ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.Statement.html) . newBuilder ( 
 "INSERT INTO Singers (SingerId, FirstName, LastName) " 
 + "VALUES ($1, $2, $3)" ) 
 // Use 'p1' to bind to the parameter with index 1 etc. 
 . bind ( "p1" ) 
-. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( 2L ) 
+. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( 2L ) 
 . bind ( "p2" ) 
-. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( "Bruce" ) 
+. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( "Bruce" ) 
 . bind ( "p3" ) 
-. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner-jdbc/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( "Allison" ) 
+. [ to ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-spanner/latest/com.google.cloud.spanner.ValueBinder.html#com_google_cloud_spanner_ValueBinder_to_boolean_) ( "Allison" ) 
 . build ()))); 
 long totalUpdateCount = Arrays . stream ( updateCounts ). sum (); 
 System . out . printf ( "Inserted %d singers\n" , totalUpdateCount ); 

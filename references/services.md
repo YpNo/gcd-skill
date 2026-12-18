@@ -255,7 +255,7 @@ Total scraped pages: **494** (Berlin GCD) / **493** (France S3NS).
 |---|---:|---:|---|---|---|
 | Access Context Manager | 8 | 8 | Qualifié SecNumCloud 3.2 | `access-context-manager_tpc-differences.md` | 2026-12-17 |
 | Access Transparency | 7 | 7 | Qualification en cours | — | 2026-12-17 |
-| Agent Platform (Gemini Enterprise Agent Platform) | 6 | 6 | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-16 |
+| Agent Platform (Gemini Enterprise Agent Platform) | 6 | 6 | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-17 |
 | API Keys | 4 | 4 | — | — | 2026-12-17 |
 | Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-17 |
 | BigQuery | 16 | 16 | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-17 |
@@ -275,15 +275,15 @@ Total scraped pages: **494** (Berlin GCD) / **493** (France S3NS).
 | Cloud Quotas | 29 | 29 | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-17 |
 | Cloud Router | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-17 |
 | Cloud Run | 15 | 15 | Qualification en cours | `run_tpc-differences.md` | 2026-12-17 |
-| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-17 |
+| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-18 |
 | Cloud Storage | 10 | 10 | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-17 |
 | Cloud VPN | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-17 |
 | Compute Engine | 12 | 12 | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-17 |
 | Container-Optimized OS | 3 | 3 | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-17 |
 | Filestore | 16 | 16 | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-17 |
 | Gemini platform | 1 | 1 | — | `gemini_platform_tpc-differences.md` | 2026-12-11 |
-| Google Cloud CLI (gcloud SDK) | 2 | 2 | — | — | 2026-12-17 |
-| Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-17 |
+| Google Cloud CLI (gcloud SDK) | 2 | 2 | — | — | 2026-12-18 |
+| Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-18 |
 | IAM | 18 | 18 | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-17 |
 | Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | `composer_tpc-differences.md` | 2026-12-17 |
 | Managed Service for Apache Spark (Dataproc) | 10 | 10 | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-17 |
@@ -310,18 +310,18 @@ The following table summarizes the most recent sovereign cloud release notes ext
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:START -->
 | Date | Product | Type | Summary |
 |---|---|---|---|
+| December 17, 2026 | **Compute Engine** | `Feature` | **Generally available**: You can add a customer-managed encryption key (CMEK) to an existing disk, standard snapshot, or archive snapshot that's protected by a Google-owned and managed key. Adding a CMEK to an existing resource doesn't require downtime. |
+| December 16, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R54) Version updates:** GKE cluster versions have been updated. |
 | December 16, 2026 | **Google Kubernetes Engine** | `Change` | This is an update to the release note about GKE 1.36 availability in the Stable channel published on November 30, 2026. |
 | December 14, 2026 | **Google Kubernetes Engine** | `Feature` | The `reconcileConnections` field on the ServiceAttachment custom resource is generally available in Standard and Autopilot clusters that run GKE version 1.36.0-gke.2459000 or later. Use this field to control whether updates to the Private Service Connect consumer allow and reject lists apply to existing connections as well as new ones. For more information, see [ServiceAttachment fields](https://documentation.s3ns.fr/kubernetes-engine/docs/how-to/internal-load-balancing-across-vpc-net#fields). |
 | December 14, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: VPC Flow Logs adds the `encryption_details` field to report the encryption state of traffic flows. For more information, see EncryptionDetails field format (`/vpc/docs/about-flow-logs-records#encryption-details`). |
+| December 11, 2026 | **Confidential VM** | `Feature` | Support for Intel Trust Domain Extensions (Intel TDX) on C3 (`/compute/docs/general-purpose-machines#c3_series`) standard machine types (`c3-standard-*`), including Google Cloud Attestation (`/confidential-computing/docs/attestation`), is generally available ([GA](https://documentation.s3ns.fr/products#product-launch-stages)) for Confidential VM. |
 | December 11, 2026 | **Google Kubernetes Engine** | `Security` | A privilege escalation vulnerability in Google Kubernetes Engine (GKE) allows a principal with limited permissions to obtain the permissions of a more privileged IAM service account in the same Google Cloud project. |
 | December 11, 2026 | **Google Kubernetes Engine** | `Security` | A vulnerability (CVE-2026-126533) was discovered in Kubernetes `kube-controller-manager` and `client-go`'s metadata client. This vulnerability could enable cluster-wide privilege escalation on GKE Standard and root privilege escalation on GKE Autopilot nodes. |
 | December 11, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: You can use Private Service Connect propagated connections (`/vpc/docs/about-propagated-connections`) with endpoints that access published services (`/vpc/docs/about-accessing-vpc-hosted-services-endpoints`). With propagated connections, consumer VPC spokes connected to the same Network Connectivity Center hub can privately access published services through endpoints in another consumer VPC spoke. |
 | December 10, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R53) Version updates:** GKE cluster versions have been updated. |
 | December 10, 2026 | **Google Kubernetes Engine** | `Feature` | In GKE version 1.37.3-gke.1094000 or later (which includes Cloud Storage FUSE version 4.0 or later), the Cloud Storage FUSE CSI driver enables the gRPC protocol by default to increase data throughput and reduce network overhead when you create a cluster or newly enable the driver for all machine types. On existing clusters that already have the driver enabled and upgrade to version 1.37.3-gke.1094000 or later, the driver enables the gRPC protocol by default on supported [high-performance machine types](https://documentation.s3ns.fr/storage/docs/cloud-storage-fuse/automated-configurations), while standard machine types continue to use the HTTP/1.1 protocol. |
 | December 10, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: Service producers can enable VPC-scoped DNS resolution (`/vpc/docs/about-private-service-connect-interfaces#dns`) for Private Service Connect interfaces. Producer workloads can resolve records in Cloud DNS private zones that are visible to the consumer's VPC network and reach internal resources by using their domain names. |
-| December 09, 2026 | **Google Kubernetes Engine** | `Feature` | Network endpoint group (NEG) pre-provisioning is generally available in GKE version 1.36.2-gke.3104000 or later. You can create empty zonal `GCE_VM_IP_PORT` NEGs in specific zones, or in all zones in a region, when you create a Service, regardless of whether the cluster has nodes in those zones. To pre-provision NEGs, add the `zones` parameter to the `cloud.google.com/neg` Service annotation. Pre-provisioning lets you automate infrastructure deployments, such as attaching NEGs to backend services, without waiting for workloads to deploy. For more information, see Pre-provisioning empty NEGs (`/kubernetes-engine/docs/how-to/standalone-neg#pre-provisioning`). |
-| December 08, 2026 | **Cloud Load Balancing** | `Breaking` | Cloud Load Balancing is enforcing a 180 KiB maximum combined size for client request `Cookie` headers in HTTP/2 requests to the following services: |
-| December 08, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R52) Version updates:** GKE cluster versions have been updated. |
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:END -->
 
 ---

@@ -182,8 +182,8 @@ GPU configurations aren't available.
 
 
 - 
-Deploying Cloud Run functions, Cloud Run
-worker pools, and Cloud Run instances are not available.
+Deploying Cloud Run worker pools and
+Cloud Run instances aren't available.
 
 
 - 

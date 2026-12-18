@@ -1,7 +1,7 @@
 # Insert, update, and delete data using mutations
 
 Source: https://berlin.devsitetest.how/spanner/docs/modify-mutation-api
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 

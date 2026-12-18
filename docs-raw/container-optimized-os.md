@@ -146,6 +146,19 @@ Container-Optimized OS
 
 
 
+
+
+
+
+
+
+
+
+Compute 
+
+
+
+
 # Container-Optimized OS from Google documentation
 
 
