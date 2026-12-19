@@ -1,7 +1,7 @@
 # Mounting file shares on Compute Engine clients
 
 Source: https://berlin.devsitetest.how/filestore/docs/mounting-fileshares
-Last updated: 2026-12-10
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/filestore/docs/tpc-differences) for more details.
 
@@ -1325,5 +1325,5 @@ subdirectory `nfs` is mapped to.
 
 - Learn how to [mount file shares on clients in a remote network](/filestore/docs/remote-mounting).
 
-- [Troubleshoot mounting issues](/filestore/docs/troubleshooting#unable_to_mount_file_share)
+- [Troubleshoot mounting issues](/filestore/docs/mount-issues)
 related to Filestore.

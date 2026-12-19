@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://documentation.s3ns.fr/release-notes
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -2532,32 +2532,6 @@ To see the versions that are available, run the
 
 ## November 23, 2026
 
-**Cloud Load Balancing**
-
-Feature 
-
-
-Support for IPv6-only backends is available in
-[Preview](https://documentation.s3ns.fr/products#product-launch-stages) for regional
-Application Load Balancers and regional proxy Network Load Balancers.
-
-You can route client IPv4 or IPv6 traffic over IPv6 to IPv6-only VM instance
-group backends and zonal network endpoint group (NEG) backends with
-`GCE_VM_IP_PORT` endpoints. To use IPv6-only backends, set the backend service's
-IP address selection policy (`ipAddressSelectionPolicy`) to `IPV6_ONLY`.
-Regional load balancers require a dual-stack (`IPV4_IPV6`)
-proxy-only subnet.
-
-For more information, see the following documentation:
-
-- [IPv6 for Application Load Balancers and proxy Network Load Balancers](/load-balancing/docs/ipv6)
-
-- [Backend services overview](/load-balancing/docs/backend-service#supported-backends-scheme)
-
-- [Proxy-only subnets for Envoy-based load balancers](/load-balancing/docs/proxy-only-subnets#dual_stack_proxy_only)
-
-
-
 **Google Kubernetes Engine**
 
 Change 
@@ -4748,94 +4722,3 @@ Feature
 
 
 Filestore is available in Google Cloud. For more information, see [Filestore differences in Google Cloud versus Google Cloud](/filestore/docs/tpc-differences).
-
-
-
-## October 19, 2026
-
-**Google Cloud Armor**
-
-Security 
-
-
-Security fixes and enhancements to Cloud Armor preconfigured WAF `v33-stable`
-rulesets. For more information, see [Tuning Google Cloud Armor WAF
-rules](/armor/docs/rule-tuning).
-
-The following rulesets have been updated:
-
-- `sqli-v33-stable`
-
-- `xss-v33-stable`
-
-- `lfi-v33-stable`
-
-- `rfi-v33-stable`
-
-- `rce-v33-stable`
-
-- `methodenforcement-v33-stable`
-
-- `scannerdetection-v33-stable`
-
-- `protocolattack-v33-stable`
-
-- `php-v33-stable`
-
-- `sessionfixation-v33-stable`
-
-- `java-v33-stable`
-
-- `nodejs-v33-stable`
-
-
-
-
-Security 
-
-
-Security fixes and enhancements to Cloud Armor preconfigured WAF `stable`
-rulesets for v3.0. For more information, see [Tuning Google Cloud Armor WAF
-rules](/armor/docs/rule-tuning).
-
-The following rulesets have been updated:
-
-- `sqli-stable`
-
-- `xss-stable`
-
-- `lfi-stable`
-
-- `rfi-stable`
-
-- `rce-stable`
-
-- `methodenforcement-stable`
-
-- `scannerdetection-stable`
-
-- `protocolattack-stable`
-
-- `php-stable`
-
-- `sessionfixation-stable`
-
-
-
-**Virtual Private Cloud**
-
-Feature 
-
-
-**General Availability**: VPC Flow Logs adds the following metadata annotations
-and packet drop reasons for Cloud NAT:
-
-- Metadata annotations: `connection.nat_ip`, `connection.nat_port`, and
-`nat_gateway_details`
-
-- Drop reasons: `NAT_ENDPOINT_INDEPENDENT_CONFLICT`, `NAT_OUT_OF_CONNECTIONS`,
-and `NAT_OUT_OF_PORTS`
-
-For more information, see
-[Record format](/vpc/docs/about-flow-logs-records#record_format) and
-[Packet drop reasons](/vpc/docs/about-flow-logs-records#drop-reason).

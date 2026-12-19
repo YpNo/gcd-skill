@@ -1,7 +1,7 @@
 # Create an instance
 
 Source: https://documentation.s3ns.fr/filestore/docs/creating-instances
-Last updated: 2026-12-10
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/filestore/docs/tpc-differences) for more details.
 
@@ -1229,7 +1229,7 @@ services](/filestore/docs/mount-filestore-cloud-run).
 - [See how to retrieve instance details, such as the instance's IP address, so
 that you can access the Filestore file share from clients](/filestore/docs/getting-instance-information#get-instance).
 
-- [Troubleshoot instance creation issues related to Filestore](/filestore/docs/troubleshooting#unable_to_create_an_instance).
+- [Troubleshoot instance creation issues related to Filestore](/filestore/docs/create-instance-issues).
 
 - [Learn more about VPC networks and subnets](/vpc/docs/subnets#valid-ranges).
 

@@ -1,7 +1,7 @@
 # Deployment options and resource model
 
 Source: https://documentation.s3ns.fr/run/docs/resource-model
-Last updated: 2026-12-17
+Last updated: 2026-12-19
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/run/docs/tpc-differences) for more details.
 
@@ -139,8 +139,9 @@ Guides
 
 
 
-This guide describes how Cloud Run handles deployments, broken down
-into three areas:
+Cloud Run runs applications from source code or container images on
+managed serverless infrastructure. To choose the right resource type and
+deployment approach for your workloads, review the following three areas:
 
 - **Deployment types**: *What* you bring to Cloud Run, such as
 source code or container images.

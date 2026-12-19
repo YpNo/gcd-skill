@@ -1,7 +1,7 @@
 # Managed Service for Apache Airflow version list
 
 Source: https://berlin.devsitetest.how/composer/docs/composer-versions
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/composer/docs/tpc-differences) for more details.
 
@@ -144,12 +144,16 @@ Resources
 
 
 
-This page describes the released versions of Managed Airflow images.
+You can review released versions, support dates, and upgrade options for
+Managed Service for Apache Airflow images across product generations, including Gen 3, Gen 2,
+and Legacy Gen 1. For a list of changes in each release and how to subscribe to
+updates, see [Release notes](/composer/docs/release-notes).
 
-## About Managed Service for Apache Airflow images
+## About Managed Airflow images
 
-Managed Service for Apache Airflow images bundle Airflow releases with other common binaries
-and Python libraries. These Docker images are versioned in the following way:
+Managed Airflow images bundle Airflow releases with other common
+binaries and Python libraries. These Docker images are versioned in the
+following way:
 
 - 
 

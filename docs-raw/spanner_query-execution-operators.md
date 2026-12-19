@@ -1,7 +1,7 @@
 # Query execution operators
 
 Source: https://berlin.devsitetest.how/spanner/docs/query-execution-operators
-Last updated: 2026-12-17
+Last updated: 2026-12-19
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -138,12 +138,14 @@ Reference
 
 
 
-This page describes the operators used in Spanner
-[query execution plans](/spanner/docs/query-execution-plans). For information about how to retrieve an execution
-plan for a specific query using the Google Cloud Dedicated console, see
-[Understanding how Spanner executes queries](/spanner/docs/sql-best-practices#how-execute-queries).
+Spanner [query execution plans](/spanner/docs/query-execution-plans) use a tree of operators—including
+leaf, unary, binary, N-ary, and distributed operators—to represent relational
+operations and data access paths.
 
-Execution plans support GoogleSQL-dialect databases and PostgreSQL-dialect databases.
+To inspect a query execution plan in the Google Cloud Dedicated console, see
+[Understand how Spanner executes queries](/spanner/docs/sql-best-practices#how-execute-queries).
+
+Execution plans support both GoogleSQL-dialect databases and PostgreSQL-dialect databases.
 
 
 

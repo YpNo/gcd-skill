@@ -1,7 +1,7 @@
 # Using Google Cloud CLI with Managed Airflow
 
 Source: https://berlin.devsitetest.how/composer/docs/gcloud-installation
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/composer/docs/tpc-differences) for more details.
 
@@ -142,8 +142,10 @@ Reference
 
 
 
-This page describes how to get started using Google Cloud CLI with
-Managed Service for Apache Airflow environments.
+To manage Managed Service for Apache Airflow environments from the command line, you can use the
+Google Cloud CLI. This document shows you how to get started with the
+`gcloud composer` command group by using built-in help and setting your default
+project and location.
 
 ## Before you begin
 

@@ -1,7 +1,7 @@
 # Manage backups
 
 Source: https://berlin.devsitetest.how/bigtable/docs/managing-backups
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigtable/docs/tpc-differences) for more details.
 
@@ -1403,8 +1403,11 @@ more quickly than a standard backup.
 
 ### Console
 
-You can't restore to a different project using the Google Cloud Dedicated console.
-If you need to do so, use the gcloud CLI instead.
+You can't restore to a different project or configure deletion protection or
+an automated backup policy using the Google Cloud Dedicated console. If you need to
+do so, use the gcloud CLI or the
+[`RestoreTable`](/bigtable/docs/reference/admin/rest/v2/projects.instances.tables/restore)
+API method instead.
 
 - 
 
@@ -1444,25 +1447,6 @@ the destination instance must be an Enterprise Plus instance.
 
 Enter a unique ID for the table that is created from the backup.
 You can't change this ID later.
-
-- 
-
-Optional: To prevent the restored table from being deleted, select
-**Enable deletion protection**.
-
-- 
-
-Optional: To enable daily automated backups on the restored table,
-select **Enable automated backup**.
-
-- In the **Retention period** field, to specify a custom retention
-period, enter a value from 3 days up to
-90 days.
-
-- Enterprise Plus edition: in the **Select
-clusters to back up** field, to create daily backups only in
-specific clusters, select the cluster locations, and then click
-**Ok**.
 
 - 
 

@@ -1120,8 +1120,8 @@ variable to `s3nsapis.fr`.
 
 
 ```
-using Google.Api.Gax.ResourceNames ; 
-using Google.Cloud.Asset.V1 ; 
+using [ Google.Api.Gax.ResourceNames ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.html) ; 
+using [ Google.Cloud.Asset.V1 ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.html) ; 
 
 public class ExportAssetsSample 
 { 
@@ -1129,18 +1129,18 @@ public ExportAssetsResponse ExportAssets ( string bucketName , string projectId 
 { 
 string assetDumpFile = $"gs://{bucketName}/my-assets.txt" ; 
 // Create the client 
-AssetServiceClient client = AssetServiceClient . Create (); 
+[ AssetServiceClient ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.AssetServiceClient.html) client = [ AssetServiceClient ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.AssetServiceClient.html) . [ Create ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.AssetServiceClient.html#Google_Cloud_Asset_V1_AssetServiceClient_Create) (); 
 // Build the request 
-ExportAssetsRequest request = new ExportAssetsRequest 
+[ ExportAssetsRequest ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.ExportAssetsRequest.html) request = new [ ExportAssetsRequest ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.ExportAssetsRequest.html)
 { 
-ParentAsResourceName = ProjectName . FromProject ( projectId ), 
-OutputConfig = new OutputConfig 
+ParentAsResourceName = [ ProjectName ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.ProjectName.html) . [ FromProject ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.ProjectName.html#Google_Api_Gax_ResourceNames_ProjectName_FromProject_System_String_) ( projectId ), 
+OutputConfig = new [ OutputConfig ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.OutputConfig.html)
 { 
-GcsDestination = new GcsDestination { Uri = assetDumpFile } 
+GcsDestination = new [ GcsDestination ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.GcsDestination.html) { Uri = assetDumpFile } 
 } 
 }; 
 // Start the long-running export operation 
-var operation = client . ExportAssets ( request ); 
+var operation = client . [ ExportAssets ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.Asset.V1/latest/Google.Cloud.Asset.V1.AssetServiceClient.html#Google_Cloud_Asset_V1_AssetServiceClient_ExportAssets_Google_Cloud_Asset_V1_ExportAssetsRequest_Google_Api_Gax_Grpc_CallSettings_) ( request ); 
 // Wait for it to complete (or fail) 
 operation = operation . PollUntilCompleted (); 
 // Return the result 
@@ -1262,11 +1262,11 @@ asset "cloud.google.com/go/asset/apiv1"
 func main () { 
 ctx := context . Background () 
 projectID := os . Getenv ( "GOOGLE_CLOUD_PROJECT" ) 
-client , err := asset . NewClient ( ctx ) 
+client , err := asset . [ NewClient ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/asset/latest/apiv1.html#cloud_google_com_go_asset_apiv1_Client_NewClient) ( ctx ) 
 if err != nil { 
 log . Fatal ( err ) 
 } 
-defer client . Close () 
+defer client . [ Close ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/asset/latest/apiv1.html#cloud_google_com_go_asset_apiv1_Client_Close) () 
 bucketName := fmt . Sprintf ( "%s-for-assets" , projectID ) 
 assetDumpFile := fmt . Sprintf ( "gs://%s/my-assets.txt" , bucketName ) 
 req := & assetpb . ExportAssetsRequest { 
@@ -1394,25 +1394,25 @@ variable to `s3nsapis.fr`.
 ```
 // Imports the Google Cloud client library 
 
-import com.google.cloud.ServiceOptions ; 
-import com.google.cloud.asset.v1.AssetServiceClient ; 
-import com.google.cloud.asset.v1.ContentType ; 
-import com.google.cloud.asset.v1.ExportAssetsRequest ; 
-import com.google.cloud.asset.v1.ExportAssetsRequest.Builder ; 
-import com.google.cloud.asset.v1.ExportAssetsResponse ; 
-import com.google.cloud.asset.v1.GcsDestination ; 
-import com.google.cloud.asset.v1.OutputConfig ; 
-import com.google.cloud.asset.v1.ProjectName ; 
+import com.google.cloud.[ServiceOptions](https://documentation.s3ns.fr/java/docs/reference/google-cloud-core/latest/com.google.cloud.ServiceOptions.html) ; 
+import com.google.cloud.asset.v1.[AssetServiceClient](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) ; 
+import com.google.cloud.asset.v1.[ContentType](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) ; 
+import com.google.cloud.asset.v1.[ExportAssetsRequest](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) ; 
+import com.google.cloud.asset.v1.[ExportAssetsRequest](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html).Builder ; 
+import com.google.cloud.asset.v1.[ExportAssetsResponse](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsResponse.html) ; 
+import com.google.cloud.asset.v1.[GcsDestination](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.GcsDestination.html) ; 
+import com.google.cloud.asset.v1.[OutputConfig](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) ; 
+import com.google.cloud.asset.v1.[ProjectName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) ; 
 import java.io.IOException ; 
 import java.util.Arrays ; 
 import java.util.concurrent.ExecutionException ; 
-import java.util.concurrent.TimeUnit ; 
+import java.util.concurrent.[TimeUnit](https://documentation.s3ns.fr/java/docs/reference/google-cloud-chronicle/latest/com.google.cloud.chronicle.v1.TimeUnit.html) ; 
 import java.util.concurrent.TimeoutException ; 
 
 public class ExportAssetsExample { 
 
 // Use the default project Id. 
-private static final String projectId = ServiceOptions . getDefaultProjectId (); 
+private static final [ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) projectId = [ ServiceOptions ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-core/latest/com.google.cloud.ServiceOptions.html) . getDefaultProjectId (); 
 
 /** 
 * Export assets for a project. 
@@ -1421,28 +1421,28 @@ private static final String projectId = ServiceOptions . getDefaultProjectId ();
 * @param contentType determines the schema for the table 
 * @param assetTypes a list of asset types to export. if empty, export all. 
 */ 
-public static void exportAssets ( String exportPath , ContentType contentType , String [] assetTypes ) 
+public static void exportAssets ( [ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) exportPath , [ ContentType ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) contentType , [ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) [] assetTypes ) 
 throws IOException , 
 IllegalArgumentException , 
 InterruptedException , 
 ExecutionException , 
 TimeoutException { 
-try ( AssetServiceClient client = AssetServiceClient . create ()) { 
-ProjectName parent = ProjectName . of ( projectId ); 
-OutputConfig outputConfig = 
-OutputConfig . newBuilder () 
-. setGcsDestination ( GcsDestination . newBuilder (). setUri ( exportPath ). build ()) 
+try ( [ AssetServiceClient ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) client = [ AssetServiceClient ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) . create ()) { 
+[ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) parent = [ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) . of ( projectId ); 
+[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) outputConfig = 
+[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) . newBuilder () 
+. setGcsDestination ( [ GcsDestination ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.GcsDestination.html) . newBuilder (). setUri ( exportPath ). build ()) 
 . build (); 
 Builder exportAssetsRequestBuilder = 
-ExportAssetsRequest . newBuilder () 
-. setParent ( parent . toString ()) 
+[ ExportAssetsRequest ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) . newBuilder () 
+. setParent ( [ parent ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html#com_google_cloud_asset_v1_ProjectName_toString__) ()) 
 . setContentType ( contentType ) 
 . setOutputConfig ( outputConfig ); 
 if ( assetTypes . length > 0 ) { 
 exportAssetsRequestBuilder . addAllAssetTypes ( Arrays . asList ( assetTypes )); 
 } 
-ExportAssetsRequest request = exportAssetsRequestBuilder . build (); 
-ExportAssetsResponse response = client . exportAssetsAsync ( request ). get ( 5 , TimeUnit . MINUTES ); 
+[ ExportAssetsRequest ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) request = exportAssetsRequestBuilder . build (); 
+[ ExportAssetsResponse ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsResponse.html) response = client . exportAssetsAsync ( request ). get ( 5 , [ TimeUnit ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-chronicle/latest/com.google.cloud.chronicle.v1.TimeUnit.html) . MINUTES ); 
 System . out . println ( response ); 
 } 
 } 
@@ -1554,8 +1554,8 @@ variable to `s3nsapis.fr`.
 // const dumpFilePath = 'gs://my-bucket/my-assets.txt'; 
 // const contentType = 'RESOURCE'; 
 
-const { AssetServiceClient } = require ( '@google-cloud/asset' ); 
-const client = new AssetServiceClient (); 
+const { AssetServiceClient } = require ( '[@google-cloud/asset](https://documentation.s3ns.fr/nodejs/docs/reference/asset/latest/overview.html)' ); 
+const client = new [ AssetServiceClient ](https://documentation.s3ns.fr/nodejs/docs/reference/asset/latest/overview.html) (); 
 
 async function exportAssets () { 
 const projectId = await client . getProjectId (); 
@@ -1825,16 +1825,16 @@ from google.cloud import asset_v1
 # TODO project_id = 'Your Google Cloud Project ID' 
 # TODO dump_file_path = 'Your asset dump file path' 
 
-client = asset_v1 . AssetServiceClient () 
+client = asset_v1 . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 parent = f "projects/ { project_id } " 
-output_config = asset_v1 . OutputConfig () 
+output_config = asset_v1 . [ OutputConfig ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.OutputConfig.html) () 
 output_config . gcs_destination . uri = dump_file_path 
 request_options = { "parent" : parent , "output_config" : output_config } 
 
 if content_type is not None : 
 request_options [ "content_type" ] = content_type 
 
-response = client . export_assets ( request = request_options ) 
+response = client . [ export_assets ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html#google_cloud_asset_v1_services_asset_service_AssetServiceClient_export_assets) ( request = request_options ) 
 print ( response . result ()) 
 ```
 
@@ -1939,9 +1939,9 @@ variable to `s3nsapis.fr`.
 ```
 require "google/cloud/asset" 
 
-asset_service = Google :: Cloud :: Asset . asset_service 
+asset_service = Google :: Cloud :: [ Asset ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html) . [ asset_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset/latest/Google-Cloud-Asset.html)
 # project_id = 'YOUR_PROJECT_ID' 
-formatted_parent = asset_service . project_path project : project_id 
+formatted_parent = asset_service . [ project_path ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-asset-v1/latest/Google-Cloud-Asset-V1-AssetService-Paths.html) project : project_id 
 # Assets dump file path, e.g.: gs://[YOUR_BUCKET]/[YOUR_ASSETS_FILE] 
 # dump_file_path = 'YOUR_ASSET_DUMP_FILE_PATH' 
 output_config = { 

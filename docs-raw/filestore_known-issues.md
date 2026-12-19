@@ -1,7 +1,7 @@
 # Known issues
 
 Source: https://berlin.devsitetest.how/filestore/docs/known-issues
-Last updated: 2026-12-10
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/filestore/docs/tpc-differences) for more details.
 
@@ -257,4 +257,4 @@ see [Inode usage](/filestore/docs/scale#inode-usage).
 
 - [Operations concurrency](/filestore/docs/operations-concurrency)
 
-- [Troubleshoot performance-related issues](/filestore/docs/troubleshooting)
+- [Troubleshoot performance-related issues](/filestore/docs/troubleshooting-performance-issues)
