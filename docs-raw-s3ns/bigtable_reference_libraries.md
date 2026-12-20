@@ -427,7 +427,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-bigtable" % "2.91.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-bigtable" % "2.92.0" 
 ```
 
 

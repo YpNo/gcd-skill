@@ -232,34 +232,6 @@ Application Load Balancers](/load-balancing/docs/quotas#https-lb-header-limits).
 
 
 
-## November 23, 2026
-
-
-Feature 
-
-
-Support for IPv6-only backends is available in
-[Preview](https://berlin.devsitetest.how/products#product-launch-stages) for regional
-Application Load Balancers and regional proxy Network Load Balancers.
-
-You can route client IPv4 or IPv6 traffic over IPv6 to IPv6-only VM instance
-group backends and zonal network endpoint group (NEG) backends with
-`GCE_VM_IP_PORT` endpoints. To use IPv6-only backends, set the backend service's
-IP address selection policy (`ipAddressSelectionPolicy`) to `IPV6_ONLY`.
-Regional load balancers require a dual-stack (`IPV4_IPV6`)
-proxy-only subnet.
-
-For more information, see the following documentation:
-
-- [IPv6 for Application Load Balancers and proxy Network Load Balancers](/load-balancing/docs/ipv6)
-
-- [Backend services overview](/load-balancing/docs/backend-service#supported-backends-scheme)
-
-- [Proxy-only subnets for Envoy-based load balancers](/load-balancing/docs/proxy-only-subnets#dual_stack_proxy_only)
-
-
-
-
 ## November 06, 2026
 
 
