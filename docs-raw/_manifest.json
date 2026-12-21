@@ -177,7 +177,7 @@
   "/asset-inventory/docs/client-libraries": {
     "title": "Cloud Asset Inventory client libraries",
     "filename": "asset-inventory_client-libraries.md",
-    "size": 19993,
+    "size": 19996,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/client-libraries",
     "last_updated": "2026-12-10"
   },
@@ -191,14 +191,14 @@
   "/asset-inventory/docs/export-cloud-storage": {
     "title": "Export asset metadata to Cloud Storage",
     "filename": "asset-inventory_export-cloud-storage.md",
-    "size": 37989,
+    "size": 37861,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/export-cloud-storage",
     "last_updated": "2026-12-10"
   },
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 32970,
+    "size": 32892,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-10"
   },
@@ -247,7 +247,7 @@
   "/asset-inventory/docs/search-resources": {
     "title": "Search for resources",
     "filename": "asset-inventory_search-resources.md",
-    "size": 51023,
+    "size": 51026,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/search-resources",
     "last_updated": "2026-12-10"
   },
@@ -485,7 +485,7 @@
   "/bigtable/docs/reference/libraries": {
     "title": "Bigtable client libraries",
     "filename": "bigtable_reference_libraries.md",
-    "size": 35214,
+    "size": 35220,
     "url": "https://berlin.devsitetest.how/bigtable/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -1031,21 +1031,21 @@
   "/docs/authentication/client-libraries": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_client-libraries.md",
-    "size": 19954,
+    "size": 19965,
     "url": "https://berlin.devsitetest.how/docs/authentication/client-libraries",
     "last_updated": "2026-12-17"
   },
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
-    "size": 19977,
+    "size": 19988,
     "url": "https://berlin.devsitetest.how/docs/authentication/external/externally-sourced-credentials",
     "last_updated": "2026-12-17"
   },
   "/docs/authentication/get-id-token": {
     "title": "Get an ID token",
     "filename": "authentication_get-id-token.md",
-    "size": 18905,
+    "size": 18941,
     "url": "https://berlin.devsitetest.how/docs/authentication/get-id-token",
     "last_updated": "2026-12-16"
   },
@@ -2109,7 +2109,7 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 90299,
+    "size": 90443,
     "url": "https://berlin.devsitetest.how/iam/docs/granting-changing-revoking-access",
     "last_updated": "2026-12-16"
   },
@@ -2487,7 +2487,7 @@
   "/monitoring/docs/reference/libraries": {
     "title": "Monitoring client libraries",
     "filename": "monitoring_reference_libraries.md",
-    "size": 39042,
+    "size": 39041,
     "url": "https://berlin.devsitetest.how/monitoring/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -2718,9 +2718,9 @@
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 220842,
+    "size": 220643,
     "url": "https://berlin.devsitetest.how/release-notes",
-    "last_updated": "2026-12-20"
+    "last_updated": "2026-12-21"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2886,7 +2886,7 @@
   "/run/docs/release-notes": {
     "title": "Cloud Run release notes",
     "filename": "run_release-notes.md",
-    "size": 1860,
+    "size": 2258,
     "url": "https://berlin.devsitetest.how/run/docs/release-notes",
     "last_updated": "2026-12-18"
   },
@@ -2935,14 +2935,14 @@
   "/secret-manager/docs/add-secret-version": {
     "title": "Add a secret version",
     "filename": "secret-manager_add-secret-version.md",
-    "size": 25157,
+    "size": 25149,
     "url": "https://berlin.devsitetest.how/secret-manager/docs/add-secret-version",
     "last_updated": "2026-12-11"
   },
   "/secret-manager/docs/creating-and-accessing-secrets": {
     "title": "Create a secret",
     "filename": "secret-manager_creating-and-accessing-secrets.md",
-    "size": 25564,
+    "size": 25556,
     "url": "https://berlin.devsitetest.how/secret-manager/docs/creating-and-accessing-secrets",
     "last_updated": "2026-12-11"
   },
@@ -2956,7 +2956,7 @@
   "/secret-manager/docs/reference/libraries": {
     "title": "Secret Manager client libraries",
     "filename": "secret-manager_reference_libraries.md",
-    "size": 34777,
+    "size": 34769,
     "url": "https://berlin.devsitetest.how/secret-manager/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -3082,7 +3082,7 @@
   "/spanner/docs/create-manage-instances": {
     "title": "Create and manage instances",
     "filename": "spanner_create-manage-instances.md",
-    "size": 156600,
+    "size": 156240,
     "url": "https://berlin.devsitetest.how/spanner/docs/create-manage-instances",
     "last_updated": "2026-12-17"
   },
@@ -3180,7 +3180,7 @@
   "/spanner/docs/reference/libraries": {
     "title": "Spanner client libraries",
     "filename": "spanner_reference_libraries.md",
-    "size": 28248,
+    "size": 28266,
     "url": "https://berlin.devsitetest.how/spanner/docs/reference/libraries",
     "last_updated": "2026-12-17"
   },
@@ -3252,7 +3252,7 @@
     "filename": "sql_release-notes.md",
     "size": 65515,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-20"
+    "last_updated": "2026-12-21"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
@@ -3278,7 +3278,7 @@
   "/storage-transfer/docs/libraries": {
     "title": "Storage Transfer Service client libraries",
     "filename": "storage-transfer_libraries.md",
-    "size": 35177,
+    "size": 35174,
     "url": "https://berlin.devsitetest.how/storage-transfer/docs/libraries",
     "last_updated": "2026-12-10"
   },
@@ -3327,7 +3327,7 @@
   "/storage/docs/creating-buckets": {
     "title": "Create a bucket",
     "filename": "storage_creating-buckets.md",
-    "size": 32619,
+    "size": 32630,
     "url": "https://berlin.devsitetest.how/storage/docs/creating-buckets",
     "last_updated": "2026-12-14"
   },
@@ -3376,7 +3376,7 @@
   "/storage/docs/uploading-objects": {
     "title": "Upload objects from a file system",
     "filename": "storage_uploading-objects.md",
-    "size": 46515,
+    "size": 46504,
     "url": "https://berlin.devsitetest.how/storage/docs/uploading-objects",
     "last_updated": "2026-12-14"
   },

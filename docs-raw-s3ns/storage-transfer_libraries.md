@@ -1733,7 +1733,7 @@ bucket_name : gcs_sink_bucket
 status : :ENABLED 
 } 
 
-client = Google :: Cloud :: [ StorageTransfer ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage_transfer-v1/latest/Google-Cloud-StorageTransfer.html) . [ storage_transfer_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage_transfer/latest/Google-Cloud-StorageTransfer.html)
+client = Google :: Cloud :: [ StorageTransfer ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage_transfer/latest/Google-Cloud-StorageTransfer.html) . [ storage_transfer_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage_transfer/latest/Google-Cloud-StorageTransfer.html)
 
 transfer_job_response = client . create_transfer_job transfer_job : transfer_job 
 

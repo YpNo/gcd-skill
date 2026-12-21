@@ -185,6 +185,21 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+## December 18, 2026
+
+
+Feature 
+
+
+[Cloud Run functions](/run/docs/deploy-functions),
+[service deployments from source](/run/docs/deploying-source-code) using
+Cloud Build,
+[language runtimes](/run/docs/configuring/services/runtime-base-images), and
+[automatic base image updates](/run/docs/configuring/services/automatic-base-image-updates)
+are available in your Google Cloud Dedicated universe.
+
+
+
 ## August 28, 2026
 
 

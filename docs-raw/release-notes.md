@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://berlin.devsitetest.how/release-notes
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -4714,16 +4714,3 @@ Change
 - 1.36 to [1.36.4-gke.2046003](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-4-gke-2046003)
 
 - 1.37 to [1.37.1-gke.1552000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-1552000)
-
-
-
-
-## October 21, 2026
-
-**Bigtable**
-
-Feature 
-
-
-Bigtable is now available in Google Cloud. For more information, see
-[Bigtable in Google Cloud versus Google Cloud](/bigtable/docs/tpc-differences).

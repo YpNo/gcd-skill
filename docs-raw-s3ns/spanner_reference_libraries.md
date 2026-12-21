@@ -444,7 +444,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-spanner" % "6.130.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-spanner" % "6.131.0" 
 ```
 
 
@@ -1574,7 +1574,7 @@ require "google/cloud/spanner"
 project_id = "YOUR_PROJECT_ID" 
 
 # Instantiates a client 
-spanner = Google :: Cloud :: [ Spanner ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-spanner/latest/Google-Cloud-Spanner.html) . new project : project_id 
+spanner = Google :: Cloud :: [ Spanner ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-spanner-admin-database-v1/latest/Google-Cloud-Spanner.html) . new project : project_id 
 
 # Your Cloud Spanner instance ID 
 instance_id = "my-instance" 
