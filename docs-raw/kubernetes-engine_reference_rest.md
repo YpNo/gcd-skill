@@ -1,7 +1,7 @@
 # Kubernetes Engine API
 
 Source: https://berlin.devsitetest.how/kubernetes-engine/docs/reference/rest
-Last updated: 2026-09-02
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/kubernetes-engine/docs/tpc-differences) for more details.
 
@@ -151,6 +151,8 @@ Builds and manages container-based applications, powered by the open source Kube
 
 - [REST Resource: v1beta1.projects.locations](#v1beta1.projects.locations)
 
+- [REST Resource: v1beta1.projects.locations.acceleratorNetworkProfiles](#v1beta1.projects.locations.acceleratorNetworkProfiles)
+
 - [REST Resource: v1beta1.projects.locations.clusters](#v1beta1.projects.locations.clusters)
 
 - [REST Resource: v1beta1.projects.locations.clusters.nodePools](#v1beta1.projects.locations.clusters.nodePools)
@@ -293,6 +295,55 @@ Returns configuration info about the Google Cloud Dedicated Kubernetes Engine se
 
 Zonal clusters are not supported.
 Fetches locations that offer Google Cloud Dedicated Kubernetes Engine. | 
+|
+
+
+
+
+
+
+## REST Resource: [v1beta1.projects.locations.acceleratorNetworkProfiles](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles)
+
+
+
+
+
+
+
+
+
+| 
+Methods | 
+|
+
+
+
+| 
+
+`[create](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles/create)` | 
+
+The method `google.container.v1beta1.ClusterManager.CreateAcceleratorNetworkProfile` is not available in Google Cloud Dedicated in Germany. | 
+|
+
+| 
+
+`[delete](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles/delete)` | 
+
+The method `google.container.v1beta1.ClusterManager.DeleteAcceleratorNetworkProfile` is not available in Google Cloud Dedicated in Germany. | 
+|
+
+| 
+
+`[get](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles/get)` | 
+
+The method `google.container.v1beta1.ClusterManager.GetAcceleratorNetworkProfile` is not available in Google Cloud Dedicated in Germany. | 
+|
+
+| 
+
+`[list](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles/list)` | 
+
+The method `google.container.v1beta1.ClusterManager.ListAcceleratorNetworkProfiles` is not available in Google Cloud Dedicated in Germany. | 
 |
 
 

@@ -10,7 +10,7 @@ All products share these platform-wide constraints:
 - **No Cloud Shell:** Install `gcloud` and CLI tools locally or on a sovereign cloud VM.
 
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:START -->
-> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-18`.
+> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-21`.
 
 <details>
 <summary>Tracked <code>tpc-differences</code> inventory (42 guides)</summary>
@@ -21,7 +21,7 @@ All products share these platform-wide constraints:
 | Agent Platform (Gemini Enterprise Agent Platform) | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-11 | `82272ec58b` |
 | Artifact Registry | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-10 | `881c6a448e` |
 | BigQuery | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-10 | `40eb9066e7` |
-| Bigtable | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-11 | `4cb336924f` |
+| Bigtable | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-21 | `4cb336924f` |
 | Cloud Armor | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-10 | `5a62e9796d` |
 | Cloud Asset Inventory | — | `asset-inventory_tpc-differences.md` | 2026-12-10 | `8b17425588` |
 | Cloud Billing | — | `billing_tpc-differences.md` | 2026-12-10 | `c908f78403` |
@@ -34,7 +34,7 @@ All products share these platform-wide constraints:
 | Cloud Monitoring | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-12-18 | `64c4c68e30` |
 | Cloud NAT | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-12-10 | `355f0cd2d2` |
 | Cloud NGFW | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-10 | `b038ad3e50` |
-| Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-15 | `8ab8f5aa35` |
+| Cloud Quotas | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-21 | `8ab8f5aa35` |
 | Cloud Router | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-10 | `539f8b73c2` |
 | Cloud Run | Qualification en cours | `run_tpc-differences.md` | 2026-12-18 | `ec587dfbb9` |
 | Cloud SQL | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-17 | `04e0837d24` |
@@ -44,10 +44,10 @@ All products share these platform-wide constraints:
 | Container-Optimized OS | Qualifié SecNumCloud 3.2 | `container-optimized-os_tpc-differences.md` | 2026-12-10 | `e4ae3ed663` |
 | Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-10 | `63ca06de02` |
 | Gemini platform | — | `gemini_platform_tpc-differences.md` | 2026-12-11 | `82272ec58b` |
-| Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-16 | `2829d0a06a` |
+| Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-21 | `5db2a03498` |
 | IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-16 | `b8139f9fcd` |
-| Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-16 | `8b00656c51` |
-| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-15 | `4fd95170bf` |
+| Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-21 | `8b00656c51` |
+| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-21 | `4fd95170bf` |
 | Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-10 | `2dbc42433d` |
 | Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-10 | `4208565439` |
 | Pub/Sub | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-10 | `d649238759` |
@@ -772,7 +772,7 @@ Google Accounts, Google Groups, and Cloud Identity are unavailable.
 - Performance HPA profile, VPA InPlaceOrRecreate mode
 
 <!-- AUTO-SYNC:UPSTREAM-DIFFS:kubernetes-engine:START -->
-**Latest upstream documentation updates (`2026-12-16`):**
+**Latest upstream documentation updates (`2026-12-21`):**
 - **GKE modes:** Only GKE Autopilot clusters are available. GKE Standard clusters are unavailable.
 - **Storage:** Only Hyperdisk Balanced storage types are available. Other storage types are unavailable.
 - **Compute Engine virtual machines:** Only the C3 and A3 machine series are available. Other machine types are unavailable.
@@ -812,7 +812,7 @@ Google Accounts, Google Groups, and Cloud Identity are unavailable.
 - **Workloads — Image streaming:** Image streaming is unavailable.
 - **Insights and observability — Logging and monitoring:** Workload metrics are unavailable.
 - **Insights and observability — Google Cloud Observability:** All Google Cloud Observability integrations and dashboards are unavailable.
-- **Insights and observability — Cluster notifications:** Cluster notifications are unavailable.
+- **Insights and observability — Cluster notifications:** Direct [cluster notifications](https://documentation.s3ns.fr/kubernetes-engine/docs/concepts/cluster-notifications) to Pub/Sub and log-based alerts in Cloud Logging are unavailable. GKE sends cluster notifications to Cloud Logging by default. To forward notification logs to Pub/Sub, configure a [Cloud Logging sink](https://documentation.s3ns.fr/logging/docs/export/configure_export_v2).
 - **Insights and observability — Google Cloud Managed Service for Prometheus:** Google Cloud Managed Service for Prometheus is unavailable.
 - **AI/ML features — Ray Operator:** The Ray Operator for GKE is unavailable.
 - **Resource management — Config Sync:** Config Sync is available with only the [manual installation method](https://documentation.s3ns.fr/kubernetes-engine/config-sync/docs/how-to/installing-kubectl). Because the GKE Hub (Fleet) API is unavailable, the following management and observability features are not supported: - Fleet-level defaults and fleet packages (`ConfigDelivery`). - Centralized management through the Config Sync dashboard in the Cloud de Confiance console. - Integrated dashboards and Cloud Monitoring metrics in the Cloud de Confiance console. You can use local Prometheus scraping (port 8675) for metrics and alerting instead.

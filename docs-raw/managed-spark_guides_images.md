@@ -1,7 +1,7 @@
 # Create a Managed Service for Apache Spark custom image
 
 Source: https://berlin.devsitetest.how/managed-spark/docs/guides/images
-Last updated: 2026-12-15
+Last updated: 2026-12-22
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/managed-spark/docs/tpc-differences) for more details.
 
@@ -190,37 +190,13 @@ Managed Service for Apache Spark Service Agent service account (see
 
 - 
 
-**Using secure boot MOK (Machine Owner Key) secrets:**
-To enable
-[secure boot](https://github.com/cjac/custom-images/blob/secure-boot-readme-20241009/examples/secure-boot/README.md)
-with your Managed Service for Apache Spark custom image, do the following:
-
-- 
-
-Enable the
-[Secret Manager API (`secretmanager.googleapis.com`](/secret-manager/docs/configuring-secret-manager). Managed Service for Apache Spark generates and manages a key pair
-using the [Secret Manager](/secret-manager/docs/overview) service.
-
-- 
-
-Add the
-[`--service-account=" SERVICE_ACCOUNT" ` flag](https://github.com/GoogleCloudDataproc/custom-images/blob/main/README.md#optional-arguments)
-to the `generate_custom_image.py` command when you
-[generate a custom image](#generate_a_custom_image).
-Note: You must grant to the service account the Secret Manager Viewer role (`roles/secretmanager.viewer`)
-on the project and the Secret Manager Accessor role (`roles/secretmanager.secretAccessor`)
-on' the public and private secrets.
-
-For more information with examples, see the `README.md` and other files
-within the
-[examples/secure-boot directory](https://github.com/GoogleCloudDataproc/custom-images/blob/main/examples/secure-boot/) of the `GoogleCloudDataproc/custom-images` repository on GitHub.
-
-**To disable secure boot:** By default, the Managed Service for Apache Spark custom image
-scripts generate and manage a key pair using [Secret Manager](/secret-manager/docs/overview)
-when run from a Managed Service for Apache Spark cluster. If you don't want to use
-secure-boot with your custom image, include the `--trusted-cert="" `
-(empty flag value) to the `generate_custom_image.py` command when you
-[generate your custom image](#generate_a_custom_image).
+**Disabling secure boot MOK setup:** By default, `generate_custom_image.py`
+configures secure boot Machine Owner Key (MOK) secrets. To disable default
+secure boot MOK setup in Google Cloud Dedicated,
+pass `--trusted-cert=""` when you
+[generate your custom image](#generate_a_custom_image). Passing
+`--trusted-cert=""` also disables Shielded VM Secure Boot on the
+temporary image-building VM.
 
 ## Before you begin
 
@@ -706,18 +682,38 @@ that points to your [Cloud Storage bucket](#create-a-cloud-storage-bucket-in-you
 similar images together, and can be used when creating a cluster as a pointer to
 the most recent image in the family. For example, `custom-2-2-debian12`.
 
-- `--no-smoke-test`: This is an optional flag that disables smoke testing the
-newly built custom image. The smoke test creates a Managed Service for Apache Spark test
-cluster with the newly built image, runs a small job, and then deletes the
-cluster at the end of the test. The smoke test runs by default to verify
-that the newly built custom image can create a functional Managed Service for Apache Spark
-cluster. Disabling this step by using the `--no-smoke-test` flag speeds up
-the custom image build process, but its use is not recommended.
+- `--no-smoke-test`: Disables smoke testing
+the newly built custom image. The smoke test creates a
+Managed Service for Apache Spark test cluster with the newly built image, runs a
+small job, and then deletes the cluster at the end of the test. The smoke
+test runs by default to verify that the newly built custom image can create a
+functional Managed Service for Apache Spark cluster.
+
+In
+Google Cloud Dedicated, `--no-smoke-test` is
+required because Managed Service for Apache Spark workflow templates aren't
+supported.
 
 - `--subnet`: The subnetwork to use to create the VM
 that builds the custom Managed Service for Apache Spark image. If your project is part of
 a [shared VPC](/vpc/docs/shared-vpc), you must specify the full subnetwork URL
 in the following format: `projects/ HOST_PROJECT_ID /regions/ REGION /subnetworks/ SUBNET `.
+
+When you run `generate_custom_image.py` in
+Google Cloud Dedicated, include the following flags:
+
+- `--machine-type`: specify a
+[supported machine type](/managed-spark/docs/tpc-differences#hardware-and-os-differences)
+instead of the default `n1-standard-1` machine type.
+
+- `--trusted-cert=""`: disable default secure boot MOK setup and
+Shielded VM Secure Boot on the temporary image-building VM.
+
+- `--no-smoke-test`: disable the smoke test, because
+Managed Service for Apache Spark workflow templates aren't supported.
+
+- `--universe-domain=apis-berlin-build0.goog`:
+specify the Google Cloud Dedicated universe domain.
 
 For a listing of available optional flags, see
 [Optional Arguments](https://github.com/GoogleCloudDataproc/custom-images#optional-arguments)
@@ -735,7 +731,7 @@ config:
 gceClusterConfig:
 zoneUri: ZONE 
 masterConfig:
-imageUri: **https://www.googleapis.com/compute/beta/projects/ PROJECT_ID /global/images/ CUSTOM_IMAGE_NAME **
+imageUri: **https://compute.apis-berlin-build0.goog/compute/beta/projects/ PROJECT_ID /global/images/ CUSTOM_IMAGE_NAME **
 ...
 
 INFO:__main__:Successfully built Dataproc custom image: CUSTOM_IMAGE_NAME 
@@ -766,7 +762,7 @@ image used to create the custom image.
 
 ```
 gcloud compute images describe ${BASE_DATAPROC_IMAGE} \
-    --project cloud-dataproc \
+    --project eu0-system:cloud-dataproc \
     --format="value(labels.goog-dataproc-version)"
 ```
 
@@ -796,7 +792,7 @@ This URI can be specified in one of three ways:
 
 - Full URI: 
 
-`https://www.googleapis.com/compute/beta/projects/ PROJECT_ID /global/images/ `gs://`BUCKET_NAME` `
+`https://compute.apis-berlin-build0.goog/compute/beta/projects/ PROJECT_ID /global/images/ CUSTOM_IMAGE_NAME `
 
 - Partial URI: `projects/ PROJECT_ID /global/images/ CUSTOM_IMAGE_NAME `
 
@@ -807,7 +803,7 @@ the most recent image within the image family.
 
 - Full URI: 
 
-`https://www.googleapis.com/compute/beta/projects/ PROJECT_ID /global/images/family/ CUSTOM_IMAGE_FAMILY_NAME/var>`
+`https://compute.apis-berlin-build0.goog/compute/beta/projects/ PROJECT_ID /global/images/family/ CUSTOM_IMAGE_FAMILY_NAME `
 
 - Partial URI: `projects/ PROJECT_ID /global/images/family/ CUSTOM_IMAGE_FAMILY_NAME `
 
@@ -841,7 +837,7 @@ Output snippet:
 ```
 ...
 name: CUSTOM_IMAGE_NAME 
-selfLink: https://www.googleapis.com/compute/v1/projects/ PROJECT_ID /global/images/ CUSTOM_IMAGE_NAME 
+selfLink: https://compute.apis-berlin-build0.goog/compute/v1/projects/ PROJECT_ID /global/images/ CUSTOM_IMAGE_NAME 
 ...
 ```
 
