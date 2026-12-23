@@ -163,28 +163,28 @@
   "/asset-inventory/docs/asset-names": {
     "title": "Asset names",
     "filename": "asset-inventory_asset-names.md",
-    "size": 65479,
+    "size": 65492,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/asset-names",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-23"
   },
   "/asset-inventory/docs/asset-types": {
     "title": "Asset types",
     "filename": "asset-inventory_asset-types.md",
     "size": 63521,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/asset-types",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-23"
   },
   "/asset-inventory/docs/client-libraries": {
     "title": "Cloud Asset Inventory client libraries",
     "filename": "asset-inventory_client-libraries.md",
-    "size": 19950,
+    "size": 20099,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/client-libraries",
     "last_updated": "2026-12-10"
   },
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 97105,
+    "size": 97256,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-10"
   },
@@ -198,7 +198,7 @@
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 32933,
+    "size": 32550,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-10"
   },
@@ -247,7 +247,7 @@
   "/asset-inventory/docs/search-resources": {
     "title": "Search for resources",
     "filename": "asset-inventory_search-resources.md",
-    "size": 50649,
+    "size": 50798,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/search-resources",
     "last_updated": "2026-12-10"
   },
@@ -2200,14 +2200,14 @@
   "/kms/docs/creating-keys": {
     "title": "Create a key",
     "filename": "kms_creating-keys.md",
-    "size": 164638,
+    "size": 164578,
     "url": "https://documentation.s3ns.fr/kms/docs/creating-keys",
     "last_updated": "2026-12-10"
   },
   "/kms/docs/destroy-restore": {
     "title": "Destroy and restore key versions",
     "filename": "kms_destroy-restore.md",
-    "size": 38996,
+    "size": 38976,
     "url": "https://documentation.s3ns.fr/kms/docs/destroy-restore",
     "last_updated": "2026-12-10"
   },
@@ -2235,7 +2235,7 @@
   "/kms/docs/retrieve-public-key": {
     "title": "Retrieve a public key",
     "filename": "kms_retrieve-public-key.md",
-    "size": 22375,
+    "size": 22365,
     "url": "https://documentation.s3ns.fr/kms/docs/retrieve-public-key",
     "last_updated": "2026-12-10"
   },
@@ -2298,9 +2298,9 @@
   "/kubernetes-engine/docs/release-notes": {
     "title": "GKE release notes",
     "filename": "kubernetes-engine_release-notes.md",
-    "size": 1580589,
+    "size": 1584837,
     "url": "https://documentation.s3ns.fr/kubernetes-engine/docs/release-notes",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-22"
   },
   "/kubernetes-engine/docs/tpc-differences": {
     "title": "GKE in Cloud de Confiance versus Google Cloud",
@@ -2354,7 +2354,7 @@
   "/logging/docs/reference/libraries": {
     "title": "Logging client libraries",
     "filename": "logging_reference_libraries.md",
-    "size": 27557,
+    "size": 27600,
     "url": "https://documentation.s3ns.fr/logging/docs/reference/libraries",
     "last_updated": "2026-12-16"
   },
@@ -2403,9 +2403,9 @@
   "/managed-spark/docs": {
     "title": "Managed Service for Apache Spark documentation",
     "filename": "managed-spark.md",
-    "size": 3815,
+    "size": 3824,
     "url": "https://documentation.s3ns.fr/managed-spark/docs",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-22"
   },
   "/managed-spark/docs/gcloud-installation": {
     "title": "gcloud CLI",
@@ -2713,7 +2713,7 @@
     "filename": "release-notes.md",
     "size": 219475,
     "url": "https://documentation.s3ns.fr/release-notes",
-    "last_updated": "2026-12-22"
+    "last_updated": "2026-12-23"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -3245,14 +3245,14 @@
     "filename": "sql_release-notes.md",
     "size": 65448,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-22"
+    "last_updated": "2026-12-23"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
     "filename": "sql_tpc-differences.md",
     "size": 7359,
     "url": "https://documentation.s3ns.fr/sql/docs/tpc-differences",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-22"
   },
   "/storage-transfer/docs": {
     "title": "Storage Transfer Service",

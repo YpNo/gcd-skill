@@ -1823,7 +1823,7 @@ variable to `s3nsapis.fr`.
 
 
 ```
-from google.cloud import asset_v1 
+from google.cloud import [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest)
 
 # TODO scope = 'Scope of the search' 
 # TODO query = 'Query statement' 
@@ -1831,7 +1831,7 @@ from google.cloud import asset_v1
 # TODO page_size = Size of each result page 
 # TODO order_by = 'Fields to sort the results' 
 
-client = asset_v1 . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = [ asset_v1 ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 response = client . [ search_all_resources ](https://documentation.s3ns.fr/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html#google_cloud_asset_v1_services_asset_service_AssetServiceClient_search_all_resources) ( 
 request = { 
 "scope" : scope , 
