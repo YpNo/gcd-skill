@@ -1,7 +1,7 @@
 # Google Cloud CLI - Release Notes
 
 Source: https://documentation.s3ns.fr/sdk/docs/release-notes
-Last updated: 2026-12-18
+Last updated: 2026-12-24
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/sdk/docs/tpc-differences) for more details.
 
@@ -140,6 +140,44 @@ Resources
 
 
 Copyright 2014-2026 Google Inc. All rights reserved.
+
+Subscribe to these release notes at [https://groups.google.com/forum/#!forum/google-cloud-sdk-announce](https://groups.google.com/forum/#!forum/google-cloud-sdk-announce).
+
+## 596.0.2 (2026-12-23)
+
+### Anthos
+
+- Updated `nomos` to 1.26.1-rc.1, rebuilt with Go 1.26.12.
+
+### Cloud Bigtable
+
+- Updated `cbt` to 1.25.14, rebuilt with Go 1.26.12.
+
+### Cloud Bigtable Emulator
+
+- Rebuilt Cloud Bigtable Emulator (`cbtemulator`) with Go 1.26.12.
+
+### Cloud SQL
+
+- Updated `cloud-sql-proxy` packaged component to use 2.28.4 of the Cloud SQL
+Proxy.
+
+### Cloud Spanner
+
+- Updated `spanner-migration-tool` to 4.0.11.
+
+### Cloud Spanner Emulator
+
+- Updated Cloud Spanner emulator to v1.5.63. For more information, see
+[https://github.com/GoogleCloudPlatform/cloud-spanner-emulator](https://github.com/GoogleCloudPlatform/cloud-spanner-emulator).
+
+### Cloud Storage
+
+- Rebuilt `gcloud-crc32c` (1.0.2) with Go 1.27.5.
+
+### Kubernetes Engine
+
+- Updated `gke-gcloud-auth-plugin` to 0.5.23, rebuilt with Go 1.27.5.
 
 Subscribe to these release notes at [https://groups.google.com/forum/#!forum/google-cloud-sdk-announce](https://groups.google.com/forum/#!forum/google-cloud-sdk-announce).
 

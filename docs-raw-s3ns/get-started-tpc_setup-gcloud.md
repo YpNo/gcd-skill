@@ -1,7 +1,7 @@
 # Set up the Google Cloud CLI for Cloud de Confiance
 
 Source: https://documentation.s3ns.fr/docs/get-started-tpc/setup-gcloud
-Last updated: 2026-12-18
+Last updated: 2026-12-24
 
 - 
 
@@ -159,7 +159,7 @@ Linux 64-bit
 | 
 [google-cloud-cli-linux-x86_64.tar.gz](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-linux-x86_64.tar.gz) | 
 87.9 MB | 
-77015f376a25d58a628cb6ccffd7f3341a62a09739d1a42689820a9e2c996eec | 
+1463a5740280ca7c2a039a914e038878a3b551e21d05bdde320cb7e05b9bbd8e | 
 |
 
 | 
@@ -169,7 +169,7 @@ Linux 64-bit
 | 
 [google-cloud-cli-linux-arm.tar.gz](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-linux-arm.tar.gz) | 
 85.7 MB | 
-df309ba08d44cfbe285636084bb0cfe6bb55ca0e1e13f670507bfa6865eabaa0 | 
+20fa7c022f76f3c67f7370aae26d472892cd16599757d8c5ce4f8957fe4f88bf | 
 |
 
 | 
@@ -179,7 +179,7 @@ Linux 32-bit
 | 
 [google-cloud-cli-linux-x86.tar.gz](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-linux-x86.tar.gz) | 
 55.6 MB | 
-f68ffd974b1f90da2da2a4ffc09b722d275a3253a129002a47303c268b8b4f03 | 
+0beddee22e8b07a95fc9a1434924341e9195b6da391771c2db4d07efd7b319e3 | 
 |
 
 
