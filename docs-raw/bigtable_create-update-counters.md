@@ -1,7 +1,7 @@
 # Quickstart: Create and update counters in Bigtable
 
 Source: https://berlin.devsitetest.how/bigtable/docs/create-update-counters
-Last updated: 2026-12-21
+Last updated: 2026-12-25
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigtable/docs/tpc-differences) for more details.
 
@@ -662,15 +662,15 @@ cbt ls counters_quickstart_table
 ```
 
 
-The shell displays output similar to the following:
+The output is similar to the following:
 
 
 ```
-Family Name GC Policy
------------ ---------
-max_family 
-min_family 
-sum_family 
+Family Name GC Policy Value Type
+----------- --------- ----------
+max_family {"aggregateType":{"inputType":{"int64Type":{"encoding":{"bigEndianBytes":{}}}},"max":{}}}
+min_family {"aggregateType":{"inputType":{"int64Type":{"encoding":{"bigEndianBytes":{}}}},"min":{}}}
+sum_family {"aggregateType":{"inputType":{"int64Type":{"encoding":{"bigEndianBytes":{}}}},"sum":{}}}
 ```
 
 

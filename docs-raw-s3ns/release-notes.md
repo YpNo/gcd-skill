@@ -1,7 +1,7 @@
 # Google Cloud release notes
 
 Source: https://documentation.s3ns.fr/release-notes
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -4403,16 +4403,6 @@ Change
 
 
 ## October 26, 2026
-
-**Compute Engine**
-
-Security 
-
-
-A vulnerability (CVE-2026-85299) about incorrect authorization in
-Compute Engine was discovered and has been addressed. For more information,
-see the
-[GCP-2026-073 security bulletin](/compute/docs/security-bulletins#gcp-2026-073). 
 
 **Google Kubernetes Engine**
 
