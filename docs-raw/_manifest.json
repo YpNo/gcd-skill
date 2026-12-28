@@ -184,7 +184,7 @@
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 98200,
+    "size": 98049,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-10"
   },
@@ -198,7 +198,7 @@
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 33276,
+    "size": 33195,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-10"
   },
@@ -359,7 +359,7 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 80138,
+    "size": 80129,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
@@ -387,7 +387,7 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42572,
+    "size": 42575,
     "url": "https://berlin.devsitetest.how/bigquery/docs/quickstarts/quickstart-client-libraries",
     "last_updated": "2026-12-10"
   },
@@ -1570,7 +1570,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 135311,
+    "size": 135009,
     "url": "https://berlin.devsitetest.how/docs/quotas/reference/libraries",
     "last_updated": "2026-12-15"
   },
@@ -2109,7 +2109,7 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 90299,
+    "size": 90443,
     "url": "https://berlin.devsitetest.how/iam/docs/granting-changing-revoking-access",
     "last_updated": "2026-12-16"
   },
@@ -2718,9 +2718,9 @@
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 195855,
+    "size": 177519,
     "url": "https://berlin.devsitetest.how/release-notes",
-    "last_updated": "2026-12-27"
+    "last_updated": "2026-12-28"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2935,7 +2935,7 @@
   "/secret-manager/docs/add-secret-version": {
     "title": "Add a secret version",
     "filename": "secret-manager_add-secret-version.md",
-    "size": 25157,
+    "size": 25149,
     "url": "https://berlin.devsitetest.how/secret-manager/docs/add-secret-version",
     "last_updated": "2026-12-11"
   },
@@ -3082,7 +3082,7 @@
   "/spanner/docs/create-manage-instances": {
     "title": "Create and manage instances",
     "filename": "spanner_create-manage-instances.md",
-    "size": 156600,
+    "size": 156360,
     "url": "https://berlin.devsitetest.how/spanner/docs/create-manage-instances",
     "last_updated": "2026-12-17"
   },
@@ -3180,7 +3180,7 @@
   "/spanner/docs/reference/libraries": {
     "title": "Spanner client libraries",
     "filename": "spanner_reference_libraries.md",
-    "size": 28266,
+    "size": 28256,
     "url": "https://berlin.devsitetest.how/spanner/docs/reference/libraries",
     "last_updated": "2026-12-17"
   },
@@ -3252,7 +3252,7 @@
     "filename": "sql_release-notes.md",
     "size": 65515,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-27"
+    "last_updated": "2026-12-28"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
@@ -3348,7 +3348,7 @@
   "/storage/docs/reference/libraries": {
     "title": "Cloud Storage client libraries",
     "filename": "storage_reference_libraries.md",
-    "size": 22580,
+    "size": 22591,
     "url": "https://berlin.devsitetest.how/storage/docs/reference/libraries",
     "last_updated": "2026-12-14"
   },
@@ -3369,14 +3369,14 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 38034,
+    "size": 38045,
     "url": "https://berlin.devsitetest.how/storage/docs/troubleshooting",
     "last_updated": "2026-12-18"
   },
   "/storage/docs/uploading-objects": {
     "title": "Upload objects from a file system",
     "filename": "storage_uploading-objects.md",
-    "size": 46504,
+    "size": 46515,
     "url": "https://berlin.devsitetest.how/storage/docs/uploading-objects",
     "last_updated": "2026-12-14"
   },

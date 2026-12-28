@@ -184,7 +184,7 @@
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 97480,
+    "size": 97329,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-10"
   },
@@ -198,7 +198,7 @@
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 32933,
+    "size": 32852,
     "url": "https://documentation.s3ns.fr/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-10"
   },
@@ -359,7 +359,7 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 79860,
+    "size": 79851,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
@@ -387,7 +387,7 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42425,
+    "size": 42428,
     "url": "https://documentation.s3ns.fr/bigquery/docs/quickstarts/quickstart-client-libraries",
     "last_updated": "2026-12-10"
   },
@@ -1563,7 +1563,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 134912,
+    "size": 134610,
     "url": "https://documentation.s3ns.fr/docs/quotas/reference/libraries",
     "last_updated": "2026-12-15"
   },
@@ -2102,7 +2102,7 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 89922,
+    "size": 90066,
     "url": "https://documentation.s3ns.fr/iam/docs/granting-changing-revoking-access",
     "last_updated": "2026-12-16"
   },
@@ -2711,9 +2711,9 @@
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 194815,
+    "size": 176587,
     "url": "https://documentation.s3ns.fr/release-notes",
-    "last_updated": "2026-12-27"
+    "last_updated": "2026-12-28"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2928,7 +2928,7 @@
   "/secret-manager/docs/add-secret-version": {
     "title": "Add a secret version",
     "filename": "secret-manager_add-secret-version.md",
-    "size": 25016,
+    "size": 25008,
     "url": "https://documentation.s3ns.fr/secret-manager/docs/add-secret-version",
     "last_updated": "2026-12-11"
   },
@@ -3075,7 +3075,7 @@
   "/spanner/docs/create-manage-instances": {
     "title": "Create and manage instances",
     "filename": "spanner_create-manage-instances.md",
-    "size": 155913,
+    "size": 155673,
     "url": "https://documentation.s3ns.fr/spanner/docs/create-manage-instances",
     "last_updated": "2026-12-17"
   },
@@ -3173,7 +3173,7 @@
   "/spanner/docs/reference/libraries": {
     "title": "Spanner client libraries",
     "filename": "spanner_reference_libraries.md",
-    "size": 28207,
+    "size": 28197,
     "url": "https://documentation.s3ns.fr/spanner/docs/reference/libraries",
     "last_updated": "2026-12-17"
   },
@@ -3245,7 +3245,7 @@
     "filename": "sql_release-notes.md",
     "size": 65448,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-27"
+    "last_updated": "2026-12-28"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
@@ -3341,7 +3341,7 @@
   "/storage/docs/reference/libraries": {
     "title": "Cloud Storage client libraries",
     "filename": "storage_reference_libraries.md",
-    "size": 22508,
+    "size": 22519,
     "url": "https://documentation.s3ns.fr/storage/docs/reference/libraries",
     "last_updated": "2026-12-14"
   },
@@ -3362,14 +3362,14 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 37907,
+    "size": 37918,
     "url": "https://documentation.s3ns.fr/storage/docs/troubleshooting",
     "last_updated": "2026-12-18"
   },
   "/storage/docs/uploading-objects": {
     "title": "Upload objects from a file system",
     "filename": "storage_uploading-objects.md",
-    "size": 46262,
+    "size": 46273,
     "url": "https://documentation.s3ns.fr/storage/docs/uploading-objects",
     "last_updated": "2026-12-14"
   },

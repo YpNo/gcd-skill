@@ -3091,14 +3091,14 @@ variable to `s3nsapis.fr`.
 
 import com.google.cloud.[ServiceOptions](https://documentation.s3ns.fr/java/docs/reference/google-cloud-core/latest/com.google.cloud.ServiceOptions.html) ; 
 import com.google.cloud.asset.v1.[AssetServiceClient](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) ; 
-import com.google.cloud.asset.v1.[BigQueryDestination](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.BigQueryDestination.html) ; 
+import com.google.cloud.asset.v1.[BigQueryDestination](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BigQueryDestination.html) ; 
 import com.google.cloud.asset.v1.[ContentType](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) ; 
 import com.google.cloud.asset.v1.[ExportAssetsRequest](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) ; 
 import com.google.cloud.asset.v1.[ExportAssetsRequest](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html).Builder ; 
 import com.google.cloud.asset.v1.[ExportAssetsResponse](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsResponse.html) ; 
-import com.google.cloud.asset.v1.[OutputConfig](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) ; 
+import com.google.cloud.asset.v1.[OutputConfig](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) ; 
 import com.google.cloud.asset.v1.[PartitionSpec](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.PartitionSpec.html) ; 
-import com.google.cloud.asset.v1.[ProjectName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) ; 
+import com.google.cloud.asset.v1.[ProjectName](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) ; 
 import java.io.IOException ; 
 import java.util.Arrays ; 
 import java.util.concurrent.ExecutionException ; 
@@ -3121,14 +3121,14 @@ public static void exportBigQuery ( [ String ](https://documentation.s3ns.fr/jav
 [ ContentType ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ContentType.html) contentType , [ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) [] assetTypes , boolean isPerType ) 
 throws IOException , IllegalArgumentException , InterruptedException , ExecutionException { 
 try ( [ AssetServiceClient ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) client = [ AssetServiceClient ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.AssetServiceClient.html) . create ()) { 
-[ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) parent = [ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html) . of ( projectId ); 
-[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) outputConfig ; 
+[ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) parent = [ ProjectName ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html) . of ( projectId ); 
+[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) outputConfig ; 
 // Outputs to per-type BigQuery table. 
 if ( isPerType ) { 
 outputConfig = 
-[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) . newBuilder () 
+[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) . newBuilder () 
 . setBigqueryDestination ( 
-[ BigQueryDestination ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.BigQueryDestination.html) . newBuilder () 
+[ BigQueryDestination ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BigQueryDestination.html) . newBuilder () 
 . setDataset ( bigqueryDataset ) 
 . setTable ( bigqueryTable ) 
 . setForce ( true ) 
@@ -3141,9 +3141,9 @@ outputConfig =
 . build (); 
 } else { 
 outputConfig = 
-[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.OutputConfig.html) . newBuilder () 
+[ OutputConfig ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.OutputConfig.html) . newBuilder () 
 . setBigqueryDestination ( 
-[ BigQueryDestination ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-aiplatform/latest/com.google.cloud.aiplatform.v1.BigQueryDestination.html) . newBuilder () 
+[ BigQueryDestination ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.BigQueryDestination.html) . newBuilder () 
 . setDataset ( bigqueryDataset ) 
 . setTable ( bigqueryTable ) 
 . setForce ( true ) 
@@ -3151,7 +3151,7 @@ outputConfig =
 . build (); 
 } 
 Builder exportAssetsRequestBuilder = [ ExportAssetsRequest ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ExportAssetsRequest.html) . newBuilder () 
-. setParent ( [ parent ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-accessapproval/latest/com.google.cloud.accessapproval.v1.ProjectName.html#com_google_cloud_accessapproval_v1_ProjectName_toString__) ()). setContentType ( contentType ). setOutputConfig ( outputConfig ); 
+. setParent ( [ parent ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-firestore/latest/com.google.cloud.firestore.pipeline.expressions.Expression.html#com_google_cloud_firestore_pipeline_expressions_Expression_parent__) . [ toString ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-asset/latest/com.google.cloud.asset.v1.ProjectName.html#com_google_cloud_asset_v1_ProjectName_toString__) ()). setContentType ( contentType ). setOutputConfig ( outputConfig ); 
 if ( assetTypes . length > 0 ) { 
 exportAssetsRequestBuilder . addAllAssetTypes ( Arrays . asList ( assetTypes )); 
 } 
