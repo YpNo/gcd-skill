@@ -415,9 +415,9 @@
   "/bigquery/docs/tpc-differences": {
     "title": "BigQuery in Google Cloud Dedicated versus Google Cloud",
     "filename": "bigquery_tpc-differences.md",
-    "size": 5966,
+    "size": 5930,
     "url": "https://berlin.devsitetest.how/bigquery/docs/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-28"
   },
   "/bigquery/docs/troubleshoot-quotas": {
     "title": "Troubleshoot quota and limit errors",
@@ -1451,9 +1451,9 @@
   "/docs/quotas/api-overview": {
     "title": "Cloud Quotas API overview",
     "filename": "quotas_api-overview.md",
-    "size": 15195,
+    "size": 15496,
     "url": "https://berlin.devsitetest.how/docs/quotas/api-overview",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/apis": {
     "title": "APIs and reference",
@@ -1479,9 +1479,9 @@
   "/docs/quotas/configure-vpc-service-controls": {
     "title": "Configure VPC Service Controls for Cloud Quotas",
     "filename": "quotas_configure-vpc-service-controls.md",
-    "size": 3446,
+    "size": 3536,
     "url": "https://berlin.devsitetest.how/docs/quotas/configure-vpc-service-controls",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/custom-constraints": {
     "title": "Use custom organization policies",
@@ -1493,16 +1493,16 @@
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
     "filename": "quotas_development-environment.md",
-    "size": 2593,
+    "size": 2684,
     "url": "https://berlin.devsitetest.how/docs/quotas/development-environment",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/gcloud-cli-examples": {
     "title": "Manage quotas using the gcloud CLI",
     "filename": "quotas_gcloud-cli-examples.md",
-    "size": 22475,
+    "size": 22381,
     "url": "https://berlin.devsitetest.how/docs/quotas/gcloud-cli-examples",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
@@ -1521,9 +1521,9 @@
   "/docs/quotas/known-issues": {
     "title": "Known issues",
     "filename": "quotas_known-issues.md",
-    "size": 5940,
+    "size": 5939,
     "url": "https://berlin.devsitetest.how/docs/quotas/known-issues",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/monitor": {
     "title": "Set up quota alerts and monitoring",
@@ -1535,9 +1535,9 @@
   "/docs/quotas/overview": {
     "title": "Cloud Quotas overview",
     "filename": "quotas_overview.md",
-    "size": 10246,
+    "size": 10523,
     "url": "https://berlin.devsitetest.how/docs/quotas/overview",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/permissions": {
     "title": "Quota permissions",
@@ -1556,9 +1556,9 @@
   "/docs/quotas/quota-project": {
     "title": "Quota project overview",
     "filename": "quotas_quota-project.md",
-    "size": 6574,
+    "size": 6189,
     "url": "https://berlin.devsitetest.how/docs/quotas/quota-project",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/quotas": {
     "title": "Quotas and system limits",
@@ -1591,9 +1591,9 @@
   "/docs/quotas/set-quota-project": {
     "title": "Set the quota project",
     "filename": "quotas_set-quota-project.md",
-    "size": 9395,
+    "size": 9394,
     "url": "https://berlin.devsitetest.how/docs/quotas/set-quota-project",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/set-up-quota-alerts": {
     "title": "Set up quota alerts and monitoring",
@@ -1605,23 +1605,23 @@
   "/docs/quotas/terminology": {
     "title": "Quota and system limit terminology",
     "filename": "quotas_terminology.md",
-    "size": 4055,
+    "size": 4052,
     "url": "https://berlin.devsitetest.how/docs/quotas/terminology",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/terraform-support-for-cloud-quotas": {
     "title": "Terraform support for Cloud Quotas",
     "filename": "quotas_terraform-support-for-cloud-quotas.md",
-    "size": 3715,
+    "size": 3392,
     "url": "https://berlin.devsitetest.how/docs/quotas/terraform-support-for-cloud-quotas",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/tpc-differences": {
     "title": "Cloud Quotas in Google Cloud Dedicated versus Google Cloud",
     "filename": "quotas_tpc-differences.md",
-    "size": 3437,
+    "size": 3363,
     "url": "https://berlin.devsitetest.how/docs/quotas/tpc-differences",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/troubleshoot": {
     "title": "Troubleshoot quota errors",
@@ -1640,9 +1640,9 @@
   "/docs/quotas/view-ongoing-rollouts": {
     "title": "View ongoing rollouts",
     "filename": "quotas_view-ongoing-rollouts.md",
-    "size": 6812,
+    "size": 6984,
     "url": "https://berlin.devsitetest.how/docs/quotas/view-ongoing-rollouts",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/security": {
     "title": "Security",
@@ -2648,14 +2648,14 @@
   "/pubsub/docs/access-control": {
     "title": "Access control with Identity and Access Management",
     "filename": "pubsub_access-control.md",
-    "size": 115170,
+    "size": 115152,
     "url": "https://berlin.devsitetest.how/pubsub/docs/access-control",
     "last_updated": "2026-12-10"
   },
   "/pubsub/docs/create-topic": {
     "title": "Create a topic",
     "filename": "pubsub_create-topic.md",
-    "size": 24850,
+    "size": 24847,
     "url": "https://berlin.devsitetest.how/pubsub/docs/create-topic",
     "last_updated": "2026-12-10"
   },
@@ -2718,9 +2718,9 @@
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 177519,
+    "size": 176764,
     "url": "https://berlin.devsitetest.how/release-notes",
-    "last_updated": "2026-12-28"
+    "last_updated": "2026-12-29"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2942,7 +2942,7 @@
   "/secret-manager/docs/creating-and-accessing-secrets": {
     "title": "Create a secret",
     "filename": "secret-manager_creating-and-accessing-secrets.md",
-    "size": 25556,
+    "size": 25564,
     "url": "https://berlin.devsitetest.how/secret-manager/docs/creating-and-accessing-secrets",
     "last_updated": "2026-12-11"
   },
@@ -2956,7 +2956,7 @@
   "/secret-manager/docs/reference/libraries": {
     "title": "Secret Manager client libraries",
     "filename": "secret-manager_reference_libraries.md",
-    "size": 34769,
+    "size": 34777,
     "url": "https://berlin.devsitetest.how/secret-manager/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -3082,7 +3082,7 @@
   "/spanner/docs/create-manage-instances": {
     "title": "Create and manage instances",
     "filename": "spanner_create-manage-instances.md",
-    "size": 156360,
+    "size": 156240,
     "url": "https://berlin.devsitetest.how/spanner/docs/create-manage-instances",
     "last_updated": "2026-12-17"
   },
@@ -3252,7 +3252,7 @@
     "filename": "sql_release-notes.md",
     "size": 65515,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-28"
+    "last_updated": "2026-12-29"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
@@ -3369,9 +3369,9 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 38045,
+    "size": 42753,
     "url": "https://berlin.devsitetest.how/storage/docs/troubleshooting",
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-28"
   },
   "/storage/docs/uploading-objects": {
     "title": "Upload objects from a file system",
