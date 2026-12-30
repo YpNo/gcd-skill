@@ -10,7 +10,7 @@ All products share these platform-wide constraints:
 - **No Cloud Shell:** Install `gcloud` and CLI tools locally or on a sovereign cloud VM.
 
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:START -->
-> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-28`.
+> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-29`.
 
 <details>
 <summary>Tracked <code>tpc-differences</code> inventory (42 guides)</summary>
@@ -45,7 +45,7 @@ All products share these platform-wide constraints:
 | Filestore | Qualification en cours | `filestore_tpc-differences.md` | 2026-12-10 | `63ca06de02` |
 | Gemini platform | — | `gemini_platform_tpc-differences.md` | 2026-12-11 | `82272ec58b` |
 | Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-21 | `5db2a03498` |
-| IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-16 | `b8139f9fcd` |
+| IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-29 | `b8139f9fcd` |
 | Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-21 | `8b00656c51` |
 | Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-26 | `4fd95170bf` |
 | Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-10 | `2dbc42433d` |
