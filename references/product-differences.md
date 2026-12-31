@@ -10,7 +10,7 @@ All products share these platform-wide constraints:
 - **No Cloud Shell:** Install `gcloud` and CLI tools locally or on a sovereign cloud VM.
 
 <!-- AUTO-SYNC:TPC-DIFFERENCES-INDEX:START -->
-> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-29`.
+> **Auto-synced coverage:** 42 product-specific `tpc-differences` guides tracked across Berlin (`docs-raw/`) and S3NS (`docs-raw-s3ns/`), latest upstream update `2026-12-30`.
 
 <details>
 <summary>Tracked <code>tpc-differences</code> inventory (42 guides)</summary>
@@ -47,7 +47,7 @@ All products share these platform-wide constraints:
 | Google Kubernetes Engine (GKE) | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-21 | `5db2a03498` |
 | IAM | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-29 | `b8139f9fcd` |
 | Managed Airflow (Cloud Composer 3) | Qualification en cours | `composer_tpc-differences.md` | 2026-12-21 | `8b00656c51` |
-| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-26 | `4fd95170bf` |
+| Managed Service for Apache Spark (Dataproc) | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-30 | `fb09edf609` |
 | Network Service Tiers | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-10 | `2dbc42433d` |
 | Organization Policy | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-10 | `4208565439` |
 | Pub/Sub | Qualifié SecNumCloud 3.2 | `pubsub_tpc-differences.md` | 2026-12-10 | `d649238759` |
@@ -896,6 +896,39 @@ Google Accounts, Google Groups, and Cloud Identity are unavailable.
   - Enhanced Flexibility Mode (EFM)
   - Workflow templates
   - Granular IAM and Kerberos / secure multi-tenancy
+
+<!-- AUTO-SYNC:UPSTREAM-DIFFS:managed-spark:START -->
+**Latest upstream documentation updates (`2026-12-30`):**
+- Managed Service for Apache Spark serverless (formerly known as Cloud de Confiance by S3NS for Serverless for Apache Spark) is unavailable in Cloud de Confiance.
+- Managed Service for Apache Spark cluster optional OSS components are unavailable in Cloud de Confiance.
+- Managed Service for Apache Spark cluster autoscaling is unavailable in Cloud de Confiance.
+- **Hardware and OS — Machine types:** Only `m3`, `c3-highcpu`, `c3-highmem`, `c3-standard`, and `a3` machine types are supported.
+- **Hardware and OS — GPUs:** Only NVIDIA H100 SXM GPUs are supported.
+- **Hardware and OS — Secondary workers:** Preemptible and spot VMs are not supported.
+- **Hardware and OS — Flexible VMs:** Flexible VMs are not supported.
+- **Hardware and OS — Local solid state drives:** Local SSDs are not supported.
+- **Hardware and OS — Persistent boot disks:** Only hyperdisk boot disks are supported.
+- **Hardware and OS — Cluster image versions:** Only `2.3-debian12` and `2.3-ubuntu22` [image versions](https://documentation.s3ns.fr/managed-spark/docs/concepts/versioning/image-version-lists#supported-image-versions) are supported. Rocky Linux, ML, and ARM images aren't supported.
+- **Hardware and OS — Kubernetes clusters:** Kubernetes clusters are not supported.
+- **Integrations — Optional OSS components:** Managed Service for Apache Spark cluster optional OSS components, and cluster properties related to these components, are not supported.
+- **Integrations — Notebooks:** Notebooks, such as Jupyter, are not supported.
+- **Integrations — Knowledge Catalog:** Knowledge Catalog, including data lineage, is not supported.
+- **Integrations — Pub/Sub Lite Lite:** Pub/Sub Lite Lite is not supported.
+- **Security and access control — Personal cluster authentication:** Personal cluster authentication is not supported.
+- **Security and access control — Granular IAM:** Granular IAM is not supported.
+- **Security and access control — Secure multi-tenancy clusters:** Secure multi-tenancy clusters using service accounts or Kerberos is not supported.
+- **Network — Default network:** A default network is not automatically created in a project. [Users must create a VPC network in a project](https://documentation.s3ns.fr/managed-spark/docs/tpc-differences#network-differences).
+- **Workflows and tools — Initialization actions:** Initialization actions are not supported.
+- **Workflows and tools — Autoscaling:** Autoscaling is not supported.
+- **Workflows and tools — Component Gateway:** The Managed Service for Apache Spark Component Gateway is not supported. | Connecting through the Managed Service for Apache Spark Component Gateway to cluster web interfaces is not supported. | Workforce access to the Managed Service for Apache Spark Component Gateway is not supported.
+- **Workflows and tools — Workflow orchestration:** Managed Service for Apache Airflow is supported without workflow templates, and other workflow tools, such as Managed Service for Apache Spark workflow templates, Cloud Scheduler, and Cloud Functions, are not supported.
+- **Workflows and tools — Custom constraints:** Custom constraints in organization policies are not supported. | Fleet management with custom organization policies with custom constraints is not supported.
+- **Workflows and tools — Persistent History Server:** Persistent History Server (PHS) is not supported.
+- **Workflows and tools — Enhanced Flexibility Mode:** Enhanced Flexibility Mode (EFM) is not supported.
+- **Workflows and tools — MCP server:** The MCP server is not supported.
+- **Insights and observability — Managed Service for Apache Spark cluster metrics:** `dataproc.googleapis` metrics are available, but Managed Service for Apache Spark serverless and custom metrics are not available.
+- **Insights and observability — Metric dashboards and alerts:** Managed Service for Apache Spark metric dashboards and metric alerts are not available.
+<!-- AUTO-SYNC:UPSTREAM-DIFFS:managed-spark:END -->
 
 ---
 

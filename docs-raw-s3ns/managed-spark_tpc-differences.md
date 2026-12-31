@@ -1,7 +1,7 @@
 # Managed Service for Apache Spark in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/managed-spark/docs/tpc-differences
-Last updated: 2026-12-26
+Last updated: 2026-12-30
 
 - 
 
@@ -235,7 +235,9 @@ Only hyperdisk boot disks are supported.
 | 
 **Cluster image versions**
 | 
-Only [2.3+ image versions](/managed-spark/docs/concepts/versioning/dataproc-version-clusters#supported-dataproc-image-versions) are supported.
+Only `2.3-debian12` and `2.3-ubuntu22`
+[image versions](/managed-spark/docs/concepts/versioning/image-version-lists#supported-image-versions)
+are supported. Rocky Linux, ML, and ARM images aren't supported.
 | 
 |
 

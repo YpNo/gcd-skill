@@ -1,7 +1,7 @@
 # Lexical structure and syntax in GoogleSQL
 
 Source: https://documentation.s3ns.fr/spanner/docs/reference/standard-sql/lexical
-Last updated: 2026-12-17
+Last updated: 2026-12-30
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/spanner/docs/tpc-differences) for more details.
 
@@ -1498,17 +1498,18 @@ prefix allows for multiple engines to define hints with the same `hint_name`.
 This is important if you need to suggest different engine-specific
 execution strategies or different engines support different hints.
 
-You can assign [identifiers](#identifiers) and
-[literals](#literals) to hints.
+You can assign [literals](#literals) or
+[identifiers](#identifiers) to hints:
 
-- Identifiers are useful for hints that are meant to act like enums.
-You can use an identifier to avoid using a quoted string.
-In the resolved AST, identifier hints are represented as string literals,
-so `@{hint="abc"}` is the same as `@{hint=abc}`. Identifier hints can also
-be used for hints that take a table name or column
-name as a single identifier.
+- **Literals**: You can assign literal values, such as strings, numbers, or
+boolean values. You can also assign `NULL` literals, which are inferred as
+integers.
 
-- NULL literals are allowed and are inferred as integers.
+- **Identifiers**: You can assign identifiers, which are useful for hints that
+act like enums. Use an identifier to avoid quoting a string. In the resolved
+AST, identifier hints are represented as string literals, so
+`@{hint="abc"}` is the same as `@{hint=abc}`. You can also use identifiers
+for hints that take a table name or column name as a single identifier.
 
 Hints are meant to apply only to the node they are attached to,
 and not to a larger scope.

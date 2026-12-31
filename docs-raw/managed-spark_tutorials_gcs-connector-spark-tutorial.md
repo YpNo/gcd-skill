@@ -1,7 +1,7 @@
 # Use the Cloud Storage connector with Apache Spark
 
 Source: https://berlin.devsitetest.how/managed-spark/docs/tutorials/gcs-connector-spark-tutorial
-Last updated: 2026-12-10
+Last updated: 2026-12-30
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/managed-spark/docs/tpc-differences) for more details.
 
@@ -354,6 +354,7 @@ Service Usage Admin role (`roles/serviceusage.serviceUsageAdmin`).
 
 
 
+
 - 
 
 
@@ -367,8 +368,8 @@ Create a service account:
 
 
 
-- 
 
+- 
 Ensure that you have the Create Service Accounts IAM role
 (`roles/iam.serviceAccountCreator`) and the Project IAM Admin role
 (`roles/resourcemanager.projectIamAdmin`). [Learn how to grant
@@ -455,6 +456,8 @@ Click **Done** to finish creating the service account.
 
 
 Do not close your browser window. You will use it in the next step.
+
+
 
 
 

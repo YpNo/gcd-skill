@@ -65,9 +65,9 @@
   "/api-keys/docs/quotas": {
     "title": "Quotas and limits",
     "filename": "api-keys_quotas.md",
-    "size": 1480,
+    "size": 2126,
     "url": "https://berlin.devsitetest.how/api-keys/docs/quotas",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/api-keys/docs/reference/rest": {
     "title": "API Keys API Documentation",
@@ -191,14 +191,14 @@
   "/asset-inventory/docs/export-cloud-storage": {
     "title": "Export asset metadata to Cloud Storage",
     "filename": "asset-inventory_export-cloud-storage.md",
-    "size": 37992,
+    "size": 38088,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/export-cloud-storage",
     "last_updated": "2026-12-10"
   },
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 33276,
+    "size": 33195,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-10"
   },
@@ -359,7 +359,7 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 80129,
+    "size": 80138,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
@@ -1115,9 +1115,9 @@
   "/docs/authentication/token-types": {
     "title": "Token types",
     "filename": "authentication_token-types.md",
-    "size": 30978,
+    "size": 29904,
     "url": "https://berlin.devsitetest.how/docs/authentication/token-types",
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
   },
   "/docs/authentication/tokens": {
     "title": "Tokens overview",
@@ -1570,7 +1570,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 135311,
+    "size": 135009,
     "url": "https://berlin.devsitetest.how/docs/quotas/reference/libraries",
     "last_updated": "2026-12-15"
   },
@@ -1915,14 +1915,14 @@
     "filename": "filestore_create-instance-console.md",
     "size": 10048,
     "url": "https://berlin.devsitetest.how/filestore/docs/create-instance-console",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/filestore/docs/create-instance-gcloud": {
     "title": "Quickstart: Create a Filestore instance by using the gcloud CLI",
     "filename": "filestore_create-instance-gcloud.md",
     "size": 12940,
     "url": "https://berlin.devsitetest.how/filestore/docs/create-instance-gcloud",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/filestore/docs/creating-instances": {
     "title": "Create an instance",
@@ -2109,7 +2109,7 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 90299,
+    "size": 90443,
     "url": "https://berlin.devsitetest.how/iam/docs/granting-changing-revoking-access",
     "last_updated": "2026-12-29"
   },
@@ -2223,7 +2223,7 @@
     "filename": "kms_importing-a-key.md",
     "size": 94098,
     "url": "https://berlin.devsitetest.how/kms/docs/importing-a-key",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/kms/docs/reference/rest": {
     "title": "Cloud Key Management Service (KMS) API",
@@ -2305,7 +2305,7 @@
   "/kubernetes-engine/docs/release-notes": {
     "title": "GKE release notes",
     "filename": "kubernetes-engine_release-notes.md",
-    "size": 1587822,
+    "size": 1591282,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/release-notes",
     "last_updated": "2026-12-22"
   },
@@ -2361,7 +2361,7 @@
   "/logging/docs/reference/libraries": {
     "title": "Logging client libraries",
     "filename": "logging_reference_libraries.md",
-    "size": 27773,
+    "size": 27727,
     "url": "https://berlin.devsitetest.how/logging/docs/reference/libraries",
     "last_updated": "2026-12-16"
   },
@@ -2405,7 +2405,7 @@
     "filename": "logging_write-query-log-entries-gcloud.md",
     "size": 11920,
     "url": "https://berlin.devsitetest.how/logging/docs/write-query-log-entries-gcloud",
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-30"
   },
   "/managed-spark/docs": {
     "title": "Managed Service for Apache Spark documentation",
@@ -2426,14 +2426,14 @@
     "filename": "managed-spark_guides_images.md",
     "size": 23171,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/guides/images",
-    "last_updated": "2026-12-26"
+    "last_updated": "2026-12-30"
   },
   "/managed-spark/docs/quickstarts/update-cluster-console": {
     "title": "Quickstart: Create a cluster by using the Google Cloud Dedicated console",
     "filename": "managed-spark_quickstarts_update-cluster-console.md",
     "size": 8967,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/quickstarts/update-cluster-console",
-    "last_updated": "2026-12-26"
+    "last_updated": "2026-12-30"
   },
   "/managed-spark/docs/reference/libraries": {
     "title": "Dataproc client libraries",
@@ -2459,9 +2459,9 @@
   "/managed-spark/docs/tpc-differences": {
     "title": "Managed Service for Apache Spark in Google Cloud Dedicated versus Google Cloud",
     "filename": "managed-spark_tpc-differences.md",
-    "size": 6994,
+    "size": 7058,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/tpc-differences",
-    "last_updated": "2026-12-26"
+    "last_updated": "2026-12-30"
   },
   "/managed-spark/docs/tutorials/bigquery-connector-mapreduce-example": {
     "title": "Write a MapReduce job with the BigQuery connector",
@@ -2473,9 +2473,9 @@
   "/managed-spark/docs/tutorials/gcs-connector-spark-tutorial": {
     "title": "Use the Cloud Storage connector with Apache Spark",
     "filename": "managed-spark_tutorials_gcs-connector-spark-tutorial.md",
-    "size": 22413,
+    "size": 22416,
     "url": "https://berlin.devsitetest.how/managed-spark/docs/tutorials/gcs-connector-spark-tutorial",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/monitoring/docs": {
     "title": "Cloud Monitoring documentation",
@@ -2671,19 +2671,19 @@
     "filename": "pubsub_publish-receive-messages-console.md",
     "size": 8005,
     "url": "https://berlin.devsitetest.how/pubsub/docs/publish-receive-messages-console",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/pubsub/docs/publish-receive-messages-gcloud": {
     "title": "Quickstart: Publish and receive messages in Pub/Sub by using the gcloud CLI",
     "filename": "pubsub_publish-receive-messages-gcloud.md",
     "size": 4105,
     "url": "https://berlin.devsitetest.how/pubsub/docs/publish-receive-messages-gcloud",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/pubsub/docs/publisher": {
     "title": "Publish messages to topics",
     "filename": "pubsub_publisher.md",
-    "size": 73017,
+    "size": 73008,
     "url": "https://berlin.devsitetest.how/pubsub/docs/publisher",
     "last_updated": "2026-12-10"
   },
@@ -2720,7 +2720,7 @@
     "filename": "release-notes.md",
     "size": 176764,
     "url": "https://berlin.devsitetest.how/release-notes",
-    "last_updated": "2026-12-30"
+    "last_updated": "2026-12-31"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2942,7 +2942,7 @@
   "/secret-manager/docs/creating-and-accessing-secrets": {
     "title": "Create a secret",
     "filename": "secret-manager_creating-and-accessing-secrets.md",
-    "size": 25564,
+    "size": 25556,
     "url": "https://berlin.devsitetest.how/secret-manager/docs/creating-and-accessing-secrets",
     "last_updated": "2026-12-11"
   },
@@ -3014,7 +3014,7 @@
     "filename": "service-usage_enable-disable.md",
     "size": 17852,
     "url": "https://berlin.devsitetest.how/service-usage/docs/enable-disable",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-30"
   },
   "/service-usage/docs/list-services": {
     "title": "List services",
@@ -3056,7 +3056,7 @@
     "filename": "service-usage_set-up-development-environment.md",
     "size": 4447,
     "url": "https://berlin.devsitetest.how/service-usage/docs/set-up-development-environment",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/service-usage/docs/tpc-differences": {
     "title": "Service Usage in Google Cloud Dedicated versus Google Cloud",
@@ -3082,7 +3082,7 @@
   "/spanner/docs/create-manage-instances": {
     "title": "Create and manage instances",
     "filename": "spanner_create-manage-instances.md",
-    "size": 156240,
+    "size": 156540,
     "url": "https://berlin.devsitetest.how/spanner/docs/create-manage-instances",
     "last_updated": "2026-12-17"
   },
@@ -3091,7 +3091,7 @@
     "filename": "spanner_create-query-database-console.md",
     "size": 15185,
     "url": "https://berlin.devsitetest.how/spanner/docs/create-query-database-console",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-30"
   },
   "/spanner/docs/dataflow-connector": {
     "title": "Import, export, and modify data using Dataflow",
@@ -3133,7 +3133,7 @@
     "filename": "spanner_graph_set-up.md",
     "size": 39362,
     "url": "https://berlin.devsitetest.how/spanner/docs/graph/set-up",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-30"
   },
   "/spanner/docs/import-export-csv": {
     "title": "Import and export data in CSV format",
@@ -3180,7 +3180,7 @@
   "/spanner/docs/reference/libraries": {
     "title": "Spanner client libraries",
     "filename": "spanner_reference_libraries.md",
-    "size": 28256,
+    "size": 28328,
     "url": "https://berlin.devsitetest.how/spanner/docs/reference/libraries",
     "last_updated": "2026-12-17"
   },
@@ -3215,9 +3215,9 @@
   "/spanner/docs/reference/standard-sql/lexical": {
     "title": "Lexical structure and syntax in GoogleSQL",
     "filename": "spanner_reference_standard-sql_lexical.md",
-    "size": 30446,
+    "size": 30556,
     "url": "https://berlin.devsitetest.how/spanner/docs/reference/standard-sql/lexical",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-30"
   },
   "/spanner/docs/release-notes": {
     "title": "Spanner release notes",
@@ -3252,7 +3252,7 @@
     "filename": "sql_release-notes.md",
     "size": 65515,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-30"
+    "last_updated": "2026-12-31"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
@@ -3336,7 +3336,7 @@
     "filename": "storage_discover-object-storage-console.md",
     "size": 8483,
     "url": "https://berlin.devsitetest.how/storage/docs/discover-object-storage-console",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-30"
   },
   "/storage/docs/json_api": {
     "title": "Cloud Storage JSON API overview",
@@ -3369,7 +3369,7 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 42753,
+    "size": 42742,
     "url": "https://berlin.devsitetest.how/storage/docs/troubleshooting",
     "last_updated": "2026-12-28"
   },
