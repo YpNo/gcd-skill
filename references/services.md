@@ -257,14 +257,14 @@ Total scraped pages: **494** (Berlin GCD) / **493** (France S3NS).
 | Access Transparency | 7 | 7 | Qualification en cours | — | 2026-12-17 |
 | Agent Platform (Gemini Enterprise Agent Platform) | 6 | 6 | Qualification en cours | `gemini-enterprise-agent-platform_tpc-differences.md` | 2026-12-29 |
 | API Keys | 4 | 4 | — | — | 2026-12-30 |
-| Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-17 |
-| BigQuery | 16 | 16 | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-28 |
-| Bigtable | 14 | 14 | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-25 |
+| Artifact Registry | 6 | 6 | Qualifié SecNumCloud 3.2 | `artifact-registry_tpc-differences.md` | 2026-12-30 |
+| BigQuery | 16 | 16 | Qualifié SecNumCloud 3.2 | `bigquery_tpc-differences.md` | 2026-12-31 |
+| Bigtable | 14 | 14 | Qualification en cours | `bigtable_tpc-differences.md` | 2026-12-30 |
 | Cloud Armor | 3 | 3 | Qualifié SecNumCloud 3.2 | `armor_tpc-differences.md` | 2026-12-17 |
-| Cloud Asset Inventory | 17 | 17 | — | `asset-inventory_tpc-differences.md` | 2026-12-23 |
+| Cloud Asset Inventory | 17 | 17 | — | `asset-inventory_tpc-differences.md` | 2026-12-30 |
 | Cloud Billing | 7 | 7 | — | `billing_tpc-differences.md` | 2026-12-17 |
-| Cloud Build | 14 | 14 | — | `build_tpc-differences.md` | 2026-12-17 |
-| Cloud DNS | 8 | 8 | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-18 |
+| Cloud Build | 14 | 14 | — | `build_tpc-differences.md` | 2026-12-30 |
+| Cloud DNS | 8 | 8 | Qualifié SecNumCloud 3.2 | `dns_tpc-differences.md` | 2026-12-30 |
 | Cloud Interconnect | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_interconnect_tpc-differences.md` | 2026-12-17 |
 | Cloud KMS | 8 | 8 | Qualifié SecNumCloud 3.2 | `kms_tpc-differences.md` | 2026-12-30 |
 | Cloud Load Balancing | 3 | 3 | Qualifié SecNumCloud 3.2 | `load-balancing_tpc-differences.md` | 2026-12-17 |
@@ -272,10 +272,10 @@ Total scraped pages: **494** (Berlin GCD) / **493** (France S3NS).
 | Cloud Monitoring | 4 | 4 | Qualifié SecNumCloud 3.2 | `monitoring_tpc-differences.md` | 2026-12-18 |
 | Cloud NAT | 3 | 3 | Qualifié SecNumCloud 3.2 | `nat_tpc-differences.md` | 2026-12-17 |
 | Cloud NGFW | 3 | 3 | Qualifié SecNumCloud 3.2 | `firewall_tpc-differences.md` | 2026-12-17 |
-| Cloud Quotas | 29 | 29 | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-29 |
+| Cloud Quotas | 29 | 29 | Qualification en cours | `quotas_tpc-differences.md` | 2026-12-30 |
 | Cloud Router | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_router_tpc-differences.md` | 2026-12-17 |
 | Cloud Run | 15 | 15 | Qualification en cours | `run_tpc-differences.md` | 2026-12-19 |
-| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2026-12-31 |
+| Cloud SQL | 3 | 3 | Qualifié SecNumCloud 3.2 | `sql_tpc-differences.md` | 2027-01-01 |
 | Cloud Storage | 10 | 10 | Qualifié SecNumCloud 3.2 | `storage_tpc-differences.md` | 2026-12-30 |
 | Cloud VPN | 2 | 2 | Qualifié SecNumCloud 3.2 | `network-connectivity_vpn_concepts_tpc-differences.md` | 2026-12-17 |
 | Compute Engine | 12 | 12 | Qualifié SecNumCloud 3.2 | `compute_tpc-differences.md` | 2026-12-23 |
@@ -285,7 +285,7 @@ Total scraped pages: **494** (Berlin GCD) / **493** (France S3NS).
 | Google Cloud CLI (gcloud SDK) | 2 | 2 | — | — | 2026-12-24 |
 | Google Kubernetes Engine (GKE) | 9 | 9 | Qualifié SecNumCloud 3.2 | `kubernetes-engine_tpc-differences.md` | 2026-12-22 |
 | IAM | 18 | 18 | Qualifié SecNumCloud 3.2 | `iam_tpc-differences.md` | 2026-12-29 |
-| Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | `composer_tpc-differences.md` | 2026-12-21 |
+| Managed Airflow (Cloud Composer 3) | 18 | 18 | Qualification en cours | `composer_tpc-differences.md` | 2026-12-30 |
 | Managed Service for Apache Spark (Dataproc) | 10 | 10 | Qualification en cours | `managed-spark_tpc-differences.md` | 2026-12-30 |
 | Network Service Tiers | 3 | 3 | Qualifié SecNumCloud 3.2 | `network-tiers_tpc-differences.md` | 2026-12-17 |
 | Organization Policy | 3 | 3 | Qualifié SecNumCloud 3.2 | `organization-policy_tpc-differences.md` | 2026-12-17 |
@@ -296,7 +296,7 @@ Total scraped pages: **494** (Berlin GCD) / **493** (France S3NS).
 | Service Usage | 9 | 9 | Qualifié SecNumCloud 3.2 | `service-usage_tpc-differences.md` | 2026-12-30 |
 | Spanner | 25 | 25 | — | `spanner_tpc-differences.md` | 2026-12-30 |
 | Storage Transfer Service | 8 | 8 | Qualification en cours | `storage-transfer_tpc-differences.md` | 2026-12-10 |
-| Terraform | 32 | 32 | — | `terraform_tpc-differences.md` | 2026-12-17 |
+| Terraform | 32 | 32 | — | `terraform_tpc-differences.md` | 2026-12-30 |
 | VPC | 7 | 7 | Qualifié SecNumCloud 3.2 | `vpc_tpc-differences.md` | 2026-12-21 |
 | VPC Service Controls | 3 | 3 | Qualifié SecNumCloud 3.2 | `vpc-service-controls_tpc-differences.md` | 2026-12-17 |
 <!-- AUTO-SYNC:DISCOVERED-PRODUCTS-TABLE:END -->
@@ -310,6 +310,7 @@ The following table summarizes the most recent sovereign cloud release notes ext
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:START -->
 | Date | Product | Type | Summary |
 |---|---|---|---|
+| December 30, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R56) Version updates:** GKE cluster versions have been updated. |
 | December 23, 2026 | **Google Kubernetes Engine** | `Security` | A local privilege escalation and container escape vulnerability (CVE-2026-145930) has been discovered in the Linux kernel `net/tls` subsystem. An attacker with code execution inside an unprivileged container can overwrite in-memory page-cache pages of read-only files, leading to privilege escalation within the container, cross-container compromise on shared nodes, or container breakout to host node root. |
 | December 22, 2026 | **Google Kubernetes Engine** | `Change` | **(2026-R55) Version updates:** GKE cluster versions have been updated. |
 | December 18, 2026 | **Cloud Run** | `Feature` | Cloud Run functions (`/run/docs/deploy-functions`), service deployments from source (`/run/docs/deploying-source-code`) using Cloud Build, language runtimes (`/run/docs/configuring/services/runtime-base-images`), and automatic base image updates (`/run/docs/configuring/services/automatic-base-image-updates`) are available in your Google Cloud Dedicated universe. |
@@ -321,7 +322,6 @@ The following table summarizes the most recent sovereign cloud release notes ext
 | December 11, 2026 | **Confidential VM** | `Feature` | Support for Intel Trust Domain Extensions (Intel TDX) on C3 (`/compute/docs/general-purpose-machines#c3_series`) standard machine types (`c3-standard-*`), including Google Cloud Attestation (`/confidential-computing/docs/attestation`), is generally available ([GA](https://documentation.s3ns.fr/products#product-launch-stages)) for Confidential VM. |
 | December 11, 2026 | **Google Kubernetes Engine** | `Security` | A privilege escalation vulnerability in Google Kubernetes Engine (GKE) allows a principal with limited permissions to obtain the permissions of a more privileged IAM service account in the same Google Cloud project. |
 | December 11, 2026 | **Google Kubernetes Engine** | `Security` | A vulnerability (CVE-2026-126533) was discovered in Kubernetes `kube-controller-manager` and `client-go`'s metadata client. This vulnerability could enable cluster-wide privilege escalation on GKE Standard and root privilege escalation on GKE Autopilot nodes. |
-| December 11, 2026 | **Virtual Private Cloud** | `Feature` | **General Availability**: You can use Private Service Connect propagated connections (`/vpc/docs/about-propagated-connections`) with endpoints that access published services (`/vpc/docs/about-accessing-vpc-hosted-services-endpoints`). With propagated connections, consumer VPC spokes connected to the same Network Connectivity Center hub can privately access published services through endpoints in another consumer VPC spoke. |
 <!-- AUTO-SYNC:RECENT-RELEASE-NOTES:END -->
 
 ---

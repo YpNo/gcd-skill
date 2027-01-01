@@ -123,7 +123,7 @@
     "filename": "artifact-registry_quickstarts.md",
     "size": 11445,
     "url": "https://berlin.devsitetest.how/artifact-registry/docs/quickstarts",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/artifact-registry/docs/reference/rest": {
     "title": "Artifact Registry API",
@@ -184,21 +184,21 @@
   "/asset-inventory/docs/export-bigquery": {
     "title": "Export asset metadata to BigQuery",
     "filename": "asset-inventory_export-bigquery.md",
-    "size": 98049,
+    "size": 97822,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/export-bigquery",
     "last_updated": "2026-12-10"
   },
   "/asset-inventory/docs/export-cloud-storage": {
     "title": "Export asset metadata to Cloud Storage",
     "filename": "asset-inventory_export-cloud-storage.md",
-    "size": 38088,
+    "size": 37992,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/export-cloud-storage",
     "last_updated": "2026-12-10"
   },
   "/asset-inventory/docs/get-asset-history": {
     "title": "Get asset histories",
     "filename": "asset-inventory_get-asset-history.md",
-    "size": 33195,
+    "size": 32892,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/get-asset-history",
     "last_updated": "2026-12-10"
   },
@@ -247,7 +247,7 @@
   "/asset-inventory/docs/search-resources": {
     "title": "Search for resources",
     "filename": "asset-inventory_search-resources.md",
-    "size": 51177,
+    "size": 51026,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/search-resources",
     "last_updated": "2026-12-10"
   },
@@ -263,7 +263,7 @@
     "filename": "asset-inventory_view-assets.md",
     "size": 6516,
     "url": "https://berlin.devsitetest.how/asset-inventory/docs/view-assets",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/assured-workloads/access-transparency/docs": {
     "title": "Access Transparency documentation",
@@ -326,7 +326,7 @@
     "filename": "bigquery_bq-command-line-tool.md",
     "size": 9395,
     "url": "https://berlin.devsitetest.how/bigquery/docs/bq-command-line-tool",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/controlling-costs": {
     "title": "Estimate and control costs",
@@ -340,7 +340,7 @@
     "filename": "bigquery_create-machine-learning-model.md",
     "size": 38606,
     "url": "https://berlin.devsitetest.how/bigquery/docs/create-machine-learning-model",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/custom-quotas": {
     "title": "Create custom query quotas",
@@ -359,14 +359,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 80138,
+    "size": 80141,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 138907,
+    "size": 138910,
     "url": "https://berlin.devsitetest.how/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-21"
   },
@@ -375,7 +375,7 @@
     "filename": "bigquery_quickstarts_load-data-bq.md",
     "size": 9399,
     "url": "https://berlin.devsitetest.how/bigquery/docs/quickstarts/load-data-bq",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/quickstarts/query-public-dataset-console": {
     "title": "Try BigQuery using the sandbox",
@@ -408,7 +408,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 161646,
+    "size": 161652,
     "url": "https://berlin.devsitetest.how/bigquery/docs/tables",
     "last_updated": "2026-12-21"
   },
@@ -422,9 +422,9 @@
   "/bigquery/docs/troubleshoot-quotas": {
     "title": "Troubleshoot quota and limit errors",
     "filename": "bigquery_troubleshoot-quotas.md",
-    "size": 85069,
+    "size": 87407,
     "url": "https://berlin.devsitetest.how/bigquery/docs/troubleshoot-quotas",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-31"
   },
   "/bigtable/docs": {
     "title": "Bigtable documentation",
@@ -452,14 +452,14 @@
     "filename": "bigtable_create-instance-write-data-cbt-cli.md",
     "size": 8128,
     "url": "https://berlin.devsitetest.how/bigtable/docs/create-instance-write-data-cbt-cli",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-30"
   },
   "/bigtable/docs/create-update-counters": {
     "title": "Quickstart: Create and update counters in Bigtable",
     "filename": "bigtable_create-update-counters.md",
     "size": 14849,
     "url": "https://berlin.devsitetest.how/bigtable/docs/create-update-counters",
-    "last_updated": "2026-12-25"
+    "last_updated": "2026-12-30"
   },
   "/bigtable/docs/managing-backups": {
     "title": "Manage backups",
@@ -585,14 +585,14 @@
     "filename": "build_automate-builds.md",
     "size": 11974,
     "url": "https://berlin.devsitetest.how/build/docs/automate-builds",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/build/docs/build-push-docker-image": {
     "title": "Quickstart: Build and push a Docker image with Cloud Build",
     "filename": "build_build-push-docker-image.md",
     "size": 11315,
     "url": "https://berlin.devsitetest.how/build/docs/build-push-docker-image",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/build/docs/building/build-containers": {
     "title": "Build container images",
@@ -634,7 +634,7 @@
     "filename": "build_deploy-containerized-application-cloud-run.md",
     "size": 7503,
     "url": "https://berlin.devsitetest.how/build/docs/deploy-containerized-application-cloud-run",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/build/docs/deploying-builds/deploy-cloud-run": {
     "title": "Deploying to Cloud Run using Cloud Build",
@@ -746,7 +746,7 @@
     "filename": "composer_latest_run-apache-airflow-dag.md",
     "size": 12414,
     "url": "https://berlin.devsitetest.how/composer/docs/latest/run-apache-airflow-dag",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-30"
   },
   "/composer/docs/latest/save-load-snapshots": {
     "title": "Save and load environment snapshots",
@@ -942,7 +942,7 @@
     "filename": "dns_set-up-dns-records-domain-name.md",
     "size": 9151,
     "url": "https://berlin.devsitetest.how/dns/docs/set-up-dns-records-domain-name",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/dns/docs/tpc-differences": {
     "title": "Cloud DNS in Google Cloud Dedicated versus Google Cloud",
@@ -1082,7 +1082,7 @@
     "filename": "authentication_set-up-adc-attached-service-account.md",
     "size": 4274,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-attached-service-account",
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
   },
   "/docs/authentication/set-up-adc-cloud-dev-environment": {
     "title": "Set up ADC for a cloud-based development environment",
@@ -1488,7 +1488,7 @@
     "filename": "quotas_custom-constraints.md",
     "size": 26072,
     "url": "https://berlin.devsitetest.how/docs/quotas/custom-constraints",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-30"
   },
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
@@ -1677,7 +1677,7 @@
     "filename": "terraform_authentication.md",
     "size": 9131,
     "url": "https://berlin.devsitetest.how/docs/terraform/authentication",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/docs/terraform/basic-commands": {
     "title": "Basic Terraform commands",
@@ -1845,7 +1845,7 @@
     "filename": "terraform_resource-management_managing-infrastructure-as-code.md",
     "size": 28762,
     "url": "https://berlin.devsitetest.how/docs/terraform/resource-management/managing-infrastructure-as-code",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/docs/terraform/resource-management/store-state": {
     "title": "Store Terraform state in a Cloud Storage bucket",
@@ -2718,9 +2718,9 @@
   "/release-notes": {
     "title": "Google Cloud release notes",
     "filename": "release-notes.md",
-    "size": 176764,
+    "size": 183243,
     "url": "https://berlin.devsitetest.how/release-notes",
-    "last_updated": "2026-12-31"
+    "last_updated": "2027-01-01"
   },
   "/resource-manager/docs": {
     "title": "Resource Manager documentation",
@@ -2956,7 +2956,7 @@
   "/secret-manager/docs/reference/libraries": {
     "title": "Secret Manager client libraries",
     "filename": "secret-manager_reference_libraries.md",
-    "size": 34777,
+    "size": 34769,
     "url": "https://berlin.devsitetest.how/secret-manager/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -3082,7 +3082,7 @@
   "/spanner/docs/create-manage-instances": {
     "title": "Create and manage instances",
     "filename": "spanner_create-manage-instances.md",
-    "size": 156540,
+    "size": 156750,
     "url": "https://berlin.devsitetest.how/spanner/docs/create-manage-instances",
     "last_updated": "2026-12-17"
   },
@@ -3103,7 +3103,7 @@
   "/spanner/docs/dml-tasks": {
     "title": "Insert, update, and delete data using data manipulation language (DML)",
     "filename": "spanner_dml-tasks.md",
-    "size": 222910,
+    "size": 223395,
     "url": "https://berlin.devsitetest.how/spanner/docs/dml-tasks",
     "last_updated": "2026-12-17"
   },
@@ -3180,7 +3180,7 @@
   "/spanner/docs/reference/libraries": {
     "title": "Spanner client libraries",
     "filename": "spanner_reference_libraries.md",
-    "size": 28328,
+    "size": 28336,
     "url": "https://berlin.devsitetest.how/spanner/docs/reference/libraries",
     "last_updated": "2026-12-17"
   },
@@ -3252,7 +3252,7 @@
     "filename": "sql_release-notes.md",
     "size": 65515,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-31"
+    "last_updated": "2027-01-01"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
@@ -3369,7 +3369,7 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 42742,
+    "size": 42753,
     "url": "https://berlin.devsitetest.how/storage/docs/troubleshooting",
     "last_updated": "2026-12-28"
   },

@@ -1577,16 +1577,16 @@ variable to `apis-berlin-build0.goog`.
 
 
 ```
-from google.cloud import [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest)
+from google.cloud import asset_v1 
 
 # TODO project_id = 'Your Google Cloud Project ID' 
 # TODO asset_names = 'Your asset names list, e.g.: 
 # ["//storage.googleapis.com/[BUCKET_NAME]",]' 
 
-client = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ AssetServiceClient ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
+client = asset_v1 . [ AssetServiceClient ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html) () 
 parent = f "projects/ { project_id } " 
-content_type = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ ContentType ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.ContentType.html) . RESOURCE 
-read_time_window = [ asset_v1 ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest) . [ TimeWindow ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.TimeWindow.html) () 
+content_type = asset_v1 . [ ContentType ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.ContentType.html) . RESOURCE 
+read_time_window = asset_v1 . [ TimeWindow ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.types.TimeWindow.html) () 
 response = client . [ batch_get_assets_history ](https://berlin.devsitetest.how/python/docs/reference/cloudasset/latest/google.cloud.asset_v1.services.asset_service.AssetServiceClient.html#google_cloud_asset_v1_services_asset_service_AssetServiceClient_batch_get_assets_history) ( 
 request = { 
 "parent" : parent , 
