@@ -1754,7 +1754,7 @@ require "google/cloud/secret_manager"
 # 
 def quickstart project_id :, secret_id : 
 # Create the Secret Manager client. 
-client = Google :: Cloud :: [ SecretManager ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html) . [ secret_manager_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html)
+client = Google :: Cloud :: [ SecretManager ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager-v1beta1/latest/Google-Cloud-SecretManager.html) . [ secret_manager_service ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager/latest/Google-Cloud-SecretManager.html)
 
 # Build the parent name from the project. 
 parent = "projects/ #{ project_id } " 
